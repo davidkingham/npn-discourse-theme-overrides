@@ -51,26 +51,11 @@
 }
 
 
-//.npn-join-button-wrapper a:hover {
-//    background-color: #e0c764;
-//}
-
-//.npn-join-button:hover {
-//    /* Optional: Add a hover effect */
-//    background-color: #e0c764; /* Slightly darker */
-//}
-
-//#create-topic {
-//    background: var(--tertiary);
-//    color: var(--secondary);
-//}
-
 .d-modal.json-schema-editor-modal .je-ready button .d-icon, .d-modal.json-schema-editor-modal .je-ready .json-editor-btn-add .d-icon {
     color: var(--primary-very-low);
 }
 
 .topic-navigation .topic-navigation-outlet {
-    //margin-left: -96px;
     margin-top: -20px;
 }
 
@@ -124,18 +109,6 @@ div[class^=category-title-header] .category-title-contents h1 {
 td, th {
     padding: 0.5em;
 }
-
-//a.linkify-word.no-track-link {
-//    text-decoration: underline;
-//}
-
-//#create-topic {
-//    display: none;
-//}
-
-//.custom-header-links {
-//    display: none;
-//}
 
 .badge-category__wrapper .badge-category .d-icon {
     color: var(--primary-high);
@@ -212,21 +185,6 @@ div[class^=category-title-header] {
    display: block;
 }
 
-//.tag-box,
-//.discourse-tags,
-//.topic-list .link-bottom-line,
-//.extra-info-wrapper .topic-header-extra {
-//    .discourse-tag.box[data-tag-name="editors-pick"] {
-//      color: var(--secondary) !important;
-//      background-color: var(--tertiary);
-//      &:hover {
-//        color: var(--secondary);
-//        background-color: var(--tertiary);
-//      }
-//    }
-//  }
-
-
 .sidebar-section-link-wrapper {
      .sidebar-section-link {
          &[data-link-name="all-categories"] {
@@ -234,10 +192,6 @@ div[class^=category-title-header] {
          }
      }  
 }
-
-//.categories-list .category .category-description {
-//    float: left;
-//}
 
 .category-logo.aspect-image {
     margin: .5em 0em;
@@ -247,9 +201,6 @@ div[class^=category-title-header] {
     color: var(--primary-very-high);
 }
 
-//.sidebar-section[data-section-name="tags"] {
-//  display: none
-//}
 .sidebar-section[data-section-name="categories"] {
   order: -1;
 }
@@ -257,10 +208,6 @@ div[class^=category-title-header] {
 .sidebar-custom-sections {
   order: -1;
 }
-
-//div[class^=category-title-header] {
-//    margin-top: 40px;
-//}
 
 .discourse-no-touch .topic-body .actions .fade-out {
     background: var(--primary-low);
@@ -345,10 +292,6 @@ aside.quote blockquote {
     box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 1px, rgba(0, 0, 0, 0.07) 0px 2px 2px, rgba(0, 0, 0, 0.07) 0px 4px 4px, rgba(0, 0, 0, 0.07) 0px 8px 8px, rgba(0, 0, 0, 0.07) 0px 16px 16px;
 }
 
-//.post-notice {
-//    margin-bottom: 5px;
-//}
-
 .discourse-tag.box,
 .select-kit.combo-box .select-kit-header,
 .select-kit.multi-select .multi-select-header {
@@ -424,24 +367,10 @@ div[class^="category-title-header"] .category-title-contents {
 	font-size: 1em;
 }
 
-//.cooked img:not(.thumbnail) {
-//    padding-bottom: 10px;
-//    padding-top: 10px;
-//}
-
 .categories-list .category h3 .d-icon {
     height: 1em !important;
     width: 1em !important;
 }
-
-//@media screen and (min-width: 1000px) {
-//    .d-editor-button-bar .upload.btn::after {
-//        content: "Add Image";
-//        position: relative;
-//        left: 8px;
-//        padding-right: 8px;
-//    }
-//}
 
 .d-editor-button-bar .upload.btn {
     margin-bottom: 2px;
@@ -454,36 +383,15 @@ div[class^="category-title-header"] .category-title-contents {
     min-width: 120px !important;
 }
 
-//.image-source-link:after {
-//    content:'You may only download this image to demonstrate post-processing techniques'; 
-//    visibility: visible;
-//    display: block;
-//    color: #F8F9FA;
-//    font-style: italic;
-//}
-
 .custom-header-links {
     padding: 3px;
     border-radius: 5px;
 }
 
 
-//.category-title-header .category-title-contents {
-//    max-width: 700px !important;
-//    text-align: left;
-//    padding: 15px !important;
-//}
-
 .top-menu .submenu-link {
     padding: .7em 1em !important;
 }
-
-//.group-info .group-details-button button:first-child {
-//    background: #78B657;
-//    color: white;
-//}
-
-
 
 .avatar-flair.rounded {
     right: 0px !important;
