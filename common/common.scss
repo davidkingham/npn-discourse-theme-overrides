@@ -62,3 +62,17 @@ a.mention-group:hover {
     }
   }
 }
+
+// While someone types on a phone, Discourse slides the text up over the title
+// and category, plus a third of the page header. That last part covers the
+// composer's title bar, which is also switched off, so minimize and close can't
+// be pressed. Here the text stops below the title bar, which stays on.
+#reply-control.has-composer-fields {
+  .d-editor-textarea-wrapper {
+    --header-offset: 0px;
+  }
+
+  .reply-to > * {
+    pointer-events: auto;
+  }
+}
