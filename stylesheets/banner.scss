@@ -14,11 +14,11 @@
   line-height: 1.5;
 
   @include viewport.from(sm) {
-    font-size: 1.25em;
+    font-size: 1.111em; // the same as posts
   }
 
   @include viewport.until(sm) {
-    font-size: 16px;
+    font-size: 1em;
   }
 
   // The cross that closes it.

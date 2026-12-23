@@ -23,7 +23,7 @@
   // The heading says Nature Photographers Network. The one from the component's
   // settings is hidden, and this one takes its place.
   .first-box .heading {
-    font-size: 18px;
+    font-size: var(--font-up-1);
     visibility: hidden;
 
     &::after {

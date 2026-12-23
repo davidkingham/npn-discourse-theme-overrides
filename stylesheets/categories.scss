@@ -128,7 +128,7 @@ body.navigation-categories ol.category-breadcrumb {
   // The headings "Category", "Topics" and "Latest": green and larger.
   th {
     color: var(--tertiary);
-    font-size: large;
+    font-size: var(--font-up-1);
   }
 
   // No colored line beside each category.

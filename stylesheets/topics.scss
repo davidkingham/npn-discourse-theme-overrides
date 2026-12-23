@@ -14,12 +14,12 @@
   line-height: 1.5;
 }
 
-// The size of the words and of the six kinds of headings. On a tablet or computer
-// they follow the text size that a member picks, and on phones they're fixed.
+// The size of the words and of the six kinds of headings. They're in proportion to
+// the size in text-size.scss, and so they follow the text size that a member picks.
 @include viewport.from(sm) {
   .cooked,
   .d-editor-preview {
-    font-size: 1.25em;
+    font-size: 1.111em; // 20px at the normal size
 
     h1 {
       font-size: 1.95em;
@@ -48,42 +48,44 @@
 
   // The topic's own title.
   #topic-title h1 {
-    font-size: 1.95em;
+    font-size: 1.75em;
   }
 }
 
+// On a phone, and in a narrow window. "html" makes these stronger than the fixed sizes
+// that the old component "Global" has in the same place.
 @include viewport.until(sm) {
-  .cooked,
-  .d-editor-preview {
-    font-size: 16px;
+  html .cooked,
+  html .d-editor-preview {
+    font-size: 1em;
 
     h1 {
-      font-size: 30px;
+      font-size: 1.6em;
     }
 
     h2 {
-      font-size: 24px;
+      font-size: 1.4em;
     }
 
     h3 {
-      font-size: 22px;
+      font-size: 1.25em;
     }
 
     h4 {
-      font-size: 20px;
+      font-size: 1.15em;
     }
 
     h5 {
-      font-size: 18px;
+      font-size: 1.05em;
     }
 
     h6 {
-      font-size: 16px;
+      font-size: 1em;
     }
   }
 
-  #topic-title h1 {
-    font-size: 30px;
+  html #topic-title h1 {
+    font-size: 1.6em;
   }
 }
 
@@ -176,8 +178,8 @@ pre > code {
 }
 
 @include viewport.until(sm) {
-  .names span {
-    font-size: 16px;
+  html .names span {
+    font-size: 1rem;
   }
 }
 

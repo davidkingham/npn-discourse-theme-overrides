@@ -1,0 +1,252 @@
+// How large the words are, on every screen.
+//
+// Discourse draws nearly everything in proportion to one size, the one on the
+// "html" element. So this sets that size, and the rest of the forum follows. Posts
+// are a little larger than the rest on a computer. That's in topics.scss.
+//
+// Each block has five sizes, for the five choices that a member has under
+// Preferences, Interface, Text size. The middle one is Normal, for everyone who
+// hasn't picked one. These take the place of the sizes in the settings of the
+// component "Google Fonts", so changing them there does nothing.
+
+// COMPUTERS AND TABLETS. Sizes in "em" follow the browser's own text size. The
+// numbers in pixels are for a browser that nobody has changed.
+:root {
+  --base-font-size-smallest: 0.875em; // 14px
+  --base-font-size-smaller: 1em; // 16px
+  --base-font-size: 1.125em; // 18px
+  --base-font-size-larger: 1.25em; // 20px
+  --base-font-size-largest: 1.375em; // 22px
+}
+
+// A phone, held upright or on its side. "pointer: coarse" means that it's used with
+// a finger, so a narrow window on a computer doesn't count.
+@mixin on-phones {
+  @media (pointer: coarse) and (width < 40rem),
+    (pointer: coarse) and (height < 30rem) {
+    @content;
+  }
+}
+
+// PHONES THAT AREN'T FROM APPLE. The tag in common/head_tag.html lets Chrome on
+// Android change these with the phone's text size setting.
+@include on-phones {
+  :root {
+    --base-font-size-smallest: 0.8125em; // 13px
+    --base-font-size-smaller: 0.9375em; // 15px
+    --base-font-size: 1.0625em; // 17px, like the text in an iPhone's own apps
+    --base-font-size-larger: 1.25em; // 20px
+    --base-font-size-largest: 1.375em; // 22px
+  }
+}
+
+// IPHONES. Safari follows the text size in the iPhone's settings only when a page
+// takes its size from one of Apple's own text styles. "font" is the only property
+// that can, and it brings Apple's typeface and spacing with it, so the lines under
+// it put the forum's own back. At the iPhone's normal setting, the five styles are
+// 13, 15, 17, 20 and 22px, the same as above.
+//
+// The first test finds Apple's browsers and the second leaves out the Mac, where
+// the same style is only 13px.
+@mixin apple-text($style) {
+  font: $style;
+  font-family: var(--font-family);
+  font-variant-ligatures: none;
+  font-weight: 400;
+  line-height: var(--line-height-large);
+}
+
+@supports (font: -apple-system-body) and (-webkit-touch-callout: none) {
+  @include on-phones {
+    html {
+      @include apple-text(-apple-system-body);
+
+      &.text-size-smallest {
+        @include apple-text(-apple-system-footnote);
+      }
+
+      &.text-size-smaller {
+        @include apple-text(-apple-system-subheadline);
+      }
+
+      &.text-size-larger {
+        @include apple-text(-apple-system-title3);
+      }
+
+      &.text-size-largest {
+        @include apple-text(-apple-system-title2);
+      }
+    }
+  }
+}
+
+@include on-phones {
+  // THE TYPEFACE. The small letters of Alegreya and Alegreya Sans are low: 0.46 of
+  // the text size, where most typefaces for screens have 0.5 to 0.55. So they look
+  // about a sixth smaller than their size says. This draws every typeface with small
+  // letters of 0.52. Boxes and spaces stay as they are. (It comes after the rules
+  // above, because "font" would take it away again.)
+  html[class] {
+    font-size-adjust: 0.52;
+  }
+
+  // Browsers give these a font of their own, which leaves out the line above.
+  button,
+  input,
+  select,
+  textarea {
+    font-size-adjust: inherit;
+  }
+
+  // THE BARS. They have a fixed place and no room to spare, so like the bars in
+  // Apple's own apps they stay as they are. The header first: the logo, the buttons,
+  // the icons, and the title of the topic you're in. The menus that open from it do
+  // get larger.
+  .d-header {
+    max-height: 56px;
+  }
+
+  .d-header .title,
+  .d-header .header-buttons,
+  .d-header .header-sidebar-toggle,
+  .d-header .extra-info-wrapper,
+  .d-header-icons {
+    font-size: min(1em, 16px);
+  }
+
+  // The bar at the bottom, from the component "Discourse Tab Bar". Its words grow
+  // as far as all six fit beside each other.
+  .d-tab-bar {
+    font-size: min(1em, 4.4vw, 19px);
+  }
+
+  // The top and the bottom of the Critique Workspace, from the plugin
+  // discourse-npn-critique-reply. This leaves more room for the photograph.
+  .npn-critique-reply-modal :is(.d-modal__header, .d-modal__footer) {
+    font-size: min(1em, 17px);
+  }
+
+  // The buttons under the reply box, to leave room for writing.
+  #reply-control .save-or-cancel {
+    font-size: min(1em, 20px);
+  }
+
+  // TOO WIDE FOR THE SCREEN. Many things have a width in proportion to the text, or keep
+  // their words on one line. At large sizes on a small phone, these ran past the edge.
+  // Now they stop there, and what doesn't fit goes on to a second line.
+  html input,
+  html .select-kit,
+  html .select-kit-header,
+  .category-breadcrumb,
+  .category-breadcrumb li,
+  .groups-header-filters {
+    max-width: 100%;
+  }
+
+  // The cards of the badges and the groups, and those under Submit, which are from the
+  // plugin discourse-npn-submissions.
+  .badge-group-list,
+  .groups-boxes,
+  .npn-chooser__cards {
+    grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr));
+  }
+
+  // The full name on a post.
+  html .topic-meta-data .names .full-name {
+    flex-shrink: 1;
+  }
+
+  // The same name, the place on a photograph's card, the people on a member's Summary,
+  // the dates above the Top list, and the buttons about a revised photograph.
+  html .topic-meta-data .names .full-name,
+  html .topic-meta-data .names .full-name a,
+  .location-label .btn,
+  html .user-info .user-detail .name-line .username-wrapper .username,
+  html .user-info .user-detail .name-line .name-wrapper,
+  .top-lists .select-kit-header,
+  .top-lists .selected-name,
+  .top-lists .top-date-string,
+  .badge-card .badge-link,
+  .revised-image-banner__actions .btn,
+  html .cooked a.mention {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .location-label .btn {
+    text-align: left;
+  }
+
+  .topic-item-stats,
+  .groups-header-filters,
+  .revised-image-banner__actions,
+  .npn-photo-form__summary {
+    flex-wrap: wrap;
+  }
+
+  .user-info .username-wrapper {
+    min-width: 0;
+  }
+
+  .summary-user-list li {
+    height: auto;
+    min-height: 45px;
+  }
+
+  // The name above a quote, and the name of a category at the top of its page.
+  aside.quote .title,
+  .category-title-name h1 {
+    overflow-wrap: anywhere;
+  }
+
+  // The table of categories on a member's Summary slides sideways.
+  .summary-category-list {
+    overflow-x: auto;
+  }
+}
+
+// The menu bar at the top, on a tablet or a phone on its side. The five headings stay
+// on one line, so their size stops where they fill the screen. (Narrow screens have a
+// menu button there.)
+@media (pointer: coarse) and (width >= 40rem) {
+  .top-menu .menu-item-container {
+    font-size: min(1em, 2.6vw);
+  }
+}
+
+// The place on a photograph's card, on a computer. It ran past the edge of narrow
+// cards. Now what doesn't fit ends with three dots.
+.location-label .btn {
+  max-width: 100%;
+
+  .label-text {
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+
+// PHOTOGRAPHS IN THE TOPIC LISTS. The component "Topic List Thumbnails" keeps 76px
+// under each photograph for the words, whatever their size. Larger words took the
+// rest from the photograph. With one column, a card can be as high as its words need.
+@media (pointer: coarse) and (width < 37.5rem) {
+  html .topic-thumbnails-masonry {
+    display: block;
+    height: auto;
+
+    .topic-list-body {
+      display: block;
+    }
+
+    .topic-list-item {
+      position: relative;
+      top: auto;
+      width: 100%;
+      height: auto;
+      margin-bottom: var(--masonry-grid-spacing);
+    }
+
+    .topic-list-thumbnail {
+      height: calc(var(--masonry-height) - 76px);
+    }
+  }
+}

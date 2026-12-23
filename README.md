@@ -19,6 +19,7 @@ on the copy of the forum, so I couldn't prove that they're needed or not.
 
 | File | What it's for |
 |--|--|
+| `text-size.scss` | How large the words are, on phones and computers. Start here to make everything larger or smaller. |
 | `header.scss` | The menu bar, the logo, the icons at the top right |
 | `create-post.scss` | The Create Post button and its menu |
 | `sidebar.scss` | The list at the left |
@@ -55,6 +56,7 @@ The rest come from the forum's color settings for light and dark mode.
 | `npn-draft-after-a-drop.gjs` | Stops a false "Draft is being edited in another window" after that |
 | `npn-list-place.gjs` | Brings people back to the photograph they opened when they go Back to a list. It's for the masonry layout of Topic List Thumbnails. |
 | `npn-icon-retry.gjs` | Asks for the icons again when they didn't load |
+| `npn-text-limits.gjs` | Keeps the text on a phone between 16 and 28 pixels when it follows the phone's own setting |
 | `npn-footer-icon.gjs` | Draws the Instagram icon in the footer |
 
 If one of them breaks after a Discourse update, the others and the forum carry on,
@@ -66,6 +68,9 @@ connection, are in `locales/en.yml`.
 **Two settings** are on the component's page in the forum's admin: `create_post_menu`
 turns the Create Post menu on, and `admin_account` is the username that gets the red
 warning. `settings.yml` says more about them.
+
+`common/head_tag.html` is one line that lets Chrome on Android follow the phone's text
+size.
 
 `not-loaded/` keeps the code of old components for their history. Discourse doesn't
 read it.
