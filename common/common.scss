@@ -49,7 +49,10 @@ a.mention-group:hover {
 // the button is only a pencil, so it looks switched off next to its green half,
 // and the menu's green heading can't be read on the grey.
 .mobile-view {
-  #create-topic,
+  #create-topic {
+    background: var(--npn-new-topic-green) !important;
+  }
+
   .custom-header-links .top-level-links .custom-header-link {
     background: var(--tertiary) !important;
   }

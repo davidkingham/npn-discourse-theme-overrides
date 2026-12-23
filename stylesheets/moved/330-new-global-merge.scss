@@ -80,17 +80,31 @@ body.navigation-topics #create-topic {
   border: 1px solid var(--primary-600);
   color: #ffffff;
   font-weight: 600;
-//  font-weight: 650;
 }
 
-/* Hover: slight tone shift, no depth */
-#create-topic:hover {
-  background: var(--primary-600);
+/* New Topic, for example on Categories. White on the old grey was hard to read
+   (2.3 to 1 in light mode, and 4.5 is the usual minimum). This is the green of
+   Create Post in the header, a little darker than the theme's green, and white
+   reads well on it (5.4 to 1). The arrow beside it, which opens your drafts, is
+   the other half of the same button, so it gets the same green. */
+:root {
+  --npn-new-topic-green: color-mix(in srgb, var(--tertiary) 86%, #000);
 }
 
-/* Active: subtle press without shadow */
-#create-topic:active {
-  background: var(--primary-700);
+#create-topic,
+.topic-drafts-menu-trigger {
+  background: var(--npn-new-topic-green) !important;
+  border: 1px solid var(--npn-new-topic-green);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* A bit darker under the mouse and while it's pressed. */
+#create-topic:hover,
+#create-topic:active,
+.topic-drafts-menu-trigger:hover,
+.topic-drafts-menu-trigger:active {
+  background: color-mix(in srgb, var(--npn-new-topic-green) 85%, #000) !important;
 }
 
 /* Lock text + icon color */
