@@ -1,0 +1,175 @@
+@use "lib/viewport";
+
+// Lists of topics: the front page, a category, a tag, a member's topics, and the
+// rows of photographs. How the photographs are laid out is up to the component
+// "Topic List Thumbnails". Category pages have a file of their own, categories.scss.
+
+// ---------------------------------------------------------------------------
+// The tabs above a list, like Latest, New and Unread
+// ---------------------------------------------------------------------------
+
+// Green under the mouse.
+.nav-pills > li > a:hover {
+  background-color: var(--tertiary);
+  color: var(--primary-200);
+}
+
+// Visitors who aren't signed in don't get the third tab. On the page of a tag, for
+// example, that's Created.
+html.anon .list-controls .nav > li:nth-child(3) {
+  display: none;
+}
+
+// ---------------------------------------------------------------------------
+// Photographs in a list
+// ---------------------------------------------------------------------------
+
+// Each photograph and its title are one card, with a thin line around it and round
+// corners. "Masonry" is the layout that the forum uses. "Grid" is another choice
+// in the component's settings, and it would look the same.
+.topic-thumbnails-masonry,
+.topic-thumbnails-grid {
+  tr {
+    border: 1px solid var(--primary-low) !important;
+    border-radius: 10px;
+  }
+
+  .topic-list-item,
+  &.topic-list .posters {
+    border-radius: 10px;
+  }
+
+  // The photograph fills the top of the card, so only its upper corners are round.
+  .topic-list-thumbnail {
+    border-radius: 9.3px 9.3px 0 0;
+  }
+}
+
+// ---------------------------------------------------------------------------
+// The rows of a list
+// ---------------------------------------------------------------------------
+
+// Round corners on the title's part of a row, which you see under the mouse.
+.topic-list .topic-list-data:first-of-type {
+  border-radius: 10px;
+}
+
+// The number of views isn't shown.
+.topic-list .views {
+  display: none;
+}
+
+// On phones, the number of replies isn't either.
+@include viewport.until(sm) {
+  .num.posts {
+    display: none;
+  }
+}
+
+// A little room above the tags under a title.
+.topic-list-item .discourse-tags .discourse-tag {
+  margin-top: 0.2em;
+}
+
+// Discourse puts a colored ring around the first photo in a row when that member was
+// also the last one to post. Here it has none.
+.topic-list .posters a:first-child .avatar.latest:not(.single) {
+  border: none;
+  box-shadow: none;
+}
+
+// In the lists of someone's posts, on their Activity page, a little less room beside
+// the photo.
+.avatar-wrapper {
+  margin-right: -5px;
+}
+
+// The green line between what's new since your last visit and the rest.
+.topic-list .topic-list-item-separator td {
+  border-bottom: 1px solid var(--tertiary);
+}
+
+// The bar "See 3 new or updated topics" covers the whole width of the list. The
+// extra bit hides a sliver at its right side.
+.show-more {
+  width: 100.3%;
+}
+
+// ---------------------------------------------------------------------------
+// The blue marks for new and unread
+// ---------------------------------------------------------------------------
+
+:root {
+  --notification-accent: #4d9cc6;
+}
+
+// The number of posts you haven't read. White on the plain blue is hard to read, so
+// it gets the darker one.
+.badge-notification.unread-posts,
+.badge-notification.new-posts {
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--notification-accent) 75%, #000);
+  box-shadow: 0 2px 6px rgb(0 0 0 / 0.28);
+  color: #fff;
+  font-weight: 800;
+  line-height: inherit;
+}
+
+.badge-notification.unread-posts {
+  font-weight: 900;
+}
+
+// The dot beside a topic you haven't opened yet.
+.badge-notification.new-topic::before {
+  background: var(--notification-accent) !important;
+}
+
+// The words "2 unread" and "1 new" in the rows on Categories. They have no blue
+// behind them, and Discourse's pale grey was hard to read there.
+.category-list .category__badges .badge-notification {
+  color: var(--primary-high);
+}
+
+// ---------------------------------------------------------------------------
+// The weekly-challenge tag
+// ---------------------------------------------------------------------------
+
+// The colors of this tag and of editors-pick are in the settings of the component
+// "Tag Icons". This makes the blue of weekly-challenge a bit darker, so its white
+// words are easier to read. If you change the color in those settings, this follows.
+.discourse-tag--tag-icons-style.box[data-tag-name="weekly-challenge"],
+.d-header
+  .extra-info-wrapper
+  .discourse-tag--tag-icons-style.box[data-tag-name="weekly-challenge"] {
+  background-color: color-mix(in srgb, var(--color1) 85%, #000);
+}
+
+// ---------------------------------------------------------------------------
+// The row "Recent Editors' Picks" on the front page and in Image Critiques. It
+// comes from the component "Featured Tiles", which chooses the topics.
+// ---------------------------------------------------------------------------
+
+.featured-tiles-container {
+  gap: 1em;
+  padding-top: 5px;
+  padding-bottom: 20px;
+  background-color: transparent !important;
+
+  .featured-tile {
+    border: 1px solid var(--primary-medium) !important;
+    border-radius: 10px;
+
+    .topic-tile-thumbnail {
+      border-radius: 10px;
+    }
+  }
+}
+
+// Its heading. The component has none, so this writes it. Tag pages and phones don't
+// get it. They don't have the row either.
+@include viewport.from(sm) {
+  body:not(.tags-page) .featured-tiles > div:not(:empty)::before {
+    content: "Recent Editors' Picks";
+    font-size: 1.5em;
+  }
+}

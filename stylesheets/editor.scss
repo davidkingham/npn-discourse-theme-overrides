@@ -1,0 +1,55 @@
+// The editor, where you write a post, a reply or a message. The text sizes of its
+// preview are in topics.scss.
+
+// ---------------------------------------------------------------------------
+// The row of buttons above the text
+// ---------------------------------------------------------------------------
+
+.d-editor-button-bar button.btn {
+  border-radius: 5px;
+}
+
+// The light bulb, which opens Ideas for Critique, is green so that it stands out.
+// The script npn-light-bulb adds the button.
+.d-editor-button-bar .fal-lightbulb-on {
+  padding: 4px;
+  background: var(--tertiary);
+  color: var(--primary-very-low) !important;
+}
+
+// Upload is a bit wider than the others.
+.d-editor-button-bar .upload.btn {
+  width: 40px;
+  margin-top: 2px;
+  margin-bottom: 2px;
+  padding: 5px 12px;
+}
+
+// The button for code isn't shown. Hardly anyone needs it here.
+.code.btn {
+  display: none;
+}
+
+// The button that suggests a title, from Discourse's own AI helper, has no
+// background.
+.suggestion-button {
+  background: transparent;
+}
+
+// ---------------------------------------------------------------------------
+// Phones
+// ---------------------------------------------------------------------------
+
+// While someone types on a phone, Discourse slides the text up over the title
+// and category, plus a third of the page header. That last part covers the
+// editor's title bar, which is also switched off, so minimize and close can't
+// be pressed. Here the text stops below the title bar, which stays on.
+#reply-control.has-composer-fields {
+  .d-editor-textarea-wrapper {
+    --header-offset: 0px;
+  }
+
+  .reply-to > * {
+    pointer-events: auto;
+  }
+}

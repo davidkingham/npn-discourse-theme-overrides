@@ -1,0 +1,335 @@
+@use "lib/viewport";
+
+// The page of a topic: its title, the posts and what's around them. The lists of
+// topics are in topic-lists.scss, and the full-size photographs in
+// photo-viewer.scss.
+
+// ---------------------------------------------------------------------------
+// The text of posts. The same goes for the preview while you write.
+// ---------------------------------------------------------------------------
+
+.cooked,
+.d-editor-preview {
+  padding: 20px !important;
+  line-height: 1.5;
+}
+
+// The size of the words and of the six kinds of headings. On a tablet or computer
+// they follow the text size that a member picks, and on phones they're fixed.
+@include viewport.from(sm) {
+  .cooked,
+  .d-editor-preview {
+    font-size: 1.25em;
+
+    h1 {
+      font-size: 1.95em;
+    }
+
+    h2 {
+      font-size: 1.4em;
+    }
+
+    h3 {
+      font-size: 1.3em;
+    }
+
+    h4 {
+      font-size: 1.2em;
+    }
+
+    h5 {
+      font-size: 1.1em;
+    }
+
+    h6 {
+      font-size: 1em;
+    }
+  }
+
+  // The topic's own title.
+  #topic-title h1 {
+    font-size: 1.95em;
+  }
+}
+
+@include viewport.until(sm) {
+  .cooked,
+  .d-editor-preview {
+    font-size: 16px;
+
+    h1 {
+      font-size: 30px;
+    }
+
+    h2 {
+      font-size: 24px;
+    }
+
+    h3 {
+      font-size: 22px;
+    }
+
+    h4 {
+      font-size: 20px;
+    }
+
+    h5 {
+      font-size: 18px;
+    }
+
+    h6 {
+      font-size: 16px;
+    }
+  }
+
+  #topic-title h1 {
+    font-size: 30px;
+  }
+}
+
+// Links have a thin line under them, so you can tell them from other words without
+// seeing the color. Words that the component "Auto linkify words" turns into links
+// don't, and neither do names.
+.cooked a:not(.linkify-word):not(.mention):not(.mention-group) {
+  color: var(--d-link-color);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+
+  &:hover {
+    color: var(--d-hover-link-color);
+  }
+}
+
+// Someone's name, like @name, gets darker under the mouse. Its other colors are in
+// common/color_definitions.scss.
+a.mention,
+a.mention-group {
+  background: var(--mention-bg);
+
+  &:hover {
+    background: var(--mention-hover-bg);
+  }
+}
+
+// Room under a photograph, so the words after it don't touch it. In the preview it
+// has some above it too.
+.cooked,
+.d-editor-preview {
+  img:not(.thumbnail):not(.ytp-thumbnail-image):not(.emoji) {
+    padding-bottom: 20px;
+  }
+}
+
+.d-editor-preview img {
+  padding-top: 1.2em;
+}
+
+// Quotes have round corners at the right. A quote with someone's name above it is
+// made of two parts, and each gets one.
+blockquote {
+  border-radius: 0 10px 10px 0;
+}
+
+aside.quote {
+  .title {
+    border-radius: 0 10px 0 0;
+  }
+
+  blockquote {
+    border-radius: 0 0 10px;
+  }
+}
+
+// A grey background behind bits of code.
+p > code,
+li > code,
+pre > code {
+  background: var(--primary-low);
+}
+
+// ---------------------------------------------------------------------------
+// The top of a post: names, badges and notices
+// ---------------------------------------------------------------------------
+
+// The name and what's beside it. The words are larger on a tablet or computer.
+@include viewport.from(sm) {
+  .names span {
+    font-size: 1.2em;
+  }
+
+  // Not on the card that opens from a name.
+  .user-card .first-row .names span,
+  .group-card .first-row .names span {
+    font-size: 1em;
+  }
+
+  // The kind of membership, like Full Member: a pale green label.
+  .names .user-title,
+  .names .user-title a {
+    padding: 0 6px;
+    border-radius: 5px;
+    background: var(--tertiary-very-low);
+    color: var(--primary-high);
+    font-size: 1em;
+  }
+}
+
+@include viewport.until(sm) {
+  .names span {
+    font-size: 16px;
+  }
+}
+
+// Icons beside a name, like a moderator's shield.
+.names .fa {
+  font-size: 1em;
+}
+
+// A notice above a post, for example that someone is new here or came back after a
+// while. The arrow points down at the post. On the first post it's a dot in a circle.
+.post-notice {
+  padding: 10px;
+  border-radius: 10px;
+
+  p::before {
+    margin-right: 0.5rem;
+    color: var(--tertiary);
+    content: "\2B07\FE0E";
+  }
+}
+
+#post_1 .post-notice p::before {
+  content: "\29BF\FE0E";
+}
+
+// Posts by moderators have a colored background. This gives it round corners.
+.moderator .regular > .cooked {
+  border-radius: 10px;
+}
+
+// ---------------------------------------------------------------------------
+// The buttons under a post, and the reactions
+// ---------------------------------------------------------------------------
+
+// A button in the row under a post, after you press it or reach it with the keyboard.
+nav.post-controls .actions button:focus,
+nav.post-controls .actions button:active {
+  background: var(--primary-medium);
+}
+
+.discourse-no-touch .topic-body .actions .fade-out {
+  background: var(--primary-low);
+}
+
+// The name of a reaction, which shows above it under the mouse: white on green.
+.pickable-reaction:hover::after {
+  border: 1px solid var(--secondary) !important;
+  background: var(--tertiary) !important;
+  color: var(--secondary) !important;
+}
+
+// ---------------------------------------------------------------------------
+// Finding your way in a topic
+// ---------------------------------------------------------------------------
+
+// The timeline at the right, with a green line and handle.
+.timeline-container .topic-timeline {
+  .timeline-controls {
+    margin-top: 25px;
+  }
+
+  .timeline-scrollarea {
+    border-color: var(--tertiary);
+  }
+
+  .timeline-handle {
+    background-color: var(--tertiary);
+  }
+}
+
+// What's at the top of that column, like the table of contents of an article, sits a
+// little higher.
+.topic-navigation .topic-navigation-outlet {
+  margin-top: -20px;
+}
+
+// The Next Topic button, from the component "Topic Next Button": green, with pale
+// words. Phones don't get it.
+.topic-next-button {
+  border-radius: 5px;
+  background-color: var(--tertiary) !important;
+  color: var(--primary-very-low) !important;
+
+  &.btn .d-icon {
+    background-color: var(--tertiary) !important;
+  }
+
+  .d-icon-chevron-right {
+    color: var(--secondary) !important;
+  }
+}
+
+@include viewport.until(sm) {
+  .topic-navigation .topic-navigation-outlet .topic-next-button {
+    display: none;
+  }
+
+  // The number of the post you're at sits at the bottom edge of the screen. Visitors
+  // have a bar with Sign Up there, so theirs stays above it. The word "body" makes
+  // this rule stronger than the one it replaces, which comes from another component.
+  html:not(.anon) body #topic-progress-wrapper:not(.docked) {
+    bottom: 0;
+  }
+}
+
+// The line "last visit", between the posts you've read and the new ones, in green.
+.small-action.topic-post-visited .topic-post-visited-line {
+  border-bottom: 1px solid var(--tertiary);
+
+  .topic-post-visited-message {
+    color: var(--tertiary);
+  }
+}
+
+// When a link takes you to a post, its background lights up and fades away. This
+// makes it grey. Discourse makes it green.
+@keyframes background-fade-highlight {
+  0% {
+    background-color: var(--primary-low);
+  }
+
+  100% {
+    background-color: transparent;
+  }
+}
+
+// The heading above the suggested topics, at the end.
+#suggested-topics-title {
+  @include viewport.from(sm) {
+    font-size: 2em;
+  }
+
+  @include viewport.until(sm) {
+    margin-bottom: 20px;
+    margin-left: 10px;
+    font-size: 1.5em;
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Events, for example a webinar
+// ---------------------------------------------------------------------------
+
+.discourse-post-event {
+  // The month above the day, in green.
+  .event-date .month {
+    color: var(--tertiary);
+  }
+
+  // Who's coming, and the buttons Going and Interested, aren't shown.
+  .event-invitees,
+  .event-actions {
+    display: none;
+  }
+}

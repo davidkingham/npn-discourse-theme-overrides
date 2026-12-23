@@ -1,12 +1,9 @@
 import { apiInitializer } from "discourse/lib/api";
 
 // Decides who sees Download and Original image in the full-size photo viewer.
-// The page gets a mark, and the rule in moved/51-hide-elements.scss hides the
+// The page gets a mark, and the rule in stylesheets/photo-viewer.scss hides the
 // two buttons where the mark is. This makes copying a photograph harder. It
 // can't prevent it, because every photograph on a page has been sent already.
-//
-// It doesn't wait for the old component 51, because that one has no effect on
-// today's viewer.
 export default apiInitializer((api) => {
   const user = api.getCurrentUser();
 

@@ -1,0 +1,135 @@
+@use "lib/viewport";
+
+// Buttons, text fields and other small parts that show up all over the forum.
+// Create Post in the header has its own file, create-post.scss.
+
+// ---------------------------------------------------------------------------
+// Main buttons, like Reply, Save and Sign Up
+// ---------------------------------------------------------------------------
+
+// Green comes from the theme. Here they get white, bold words, a white icon and a
+// thin grey border.
+.btn-primary {
+  border: 1px solid var(--primary-600);
+  color: #fff;
+  font-weight: 600;
+
+  .d-icon {
+    color: #fff;
+    fill: #fff;
+  }
+}
+
+.discourse-no-touch .btn-primary:hover {
+  background: var(--tertiary-hover) !important;
+}
+
+// ---------------------------------------------------------------------------
+// New Topic, for example on Categories
+// ---------------------------------------------------------------------------
+
+:root {
+  --npn-new-topic-green: color-mix(in srgb, var(--tertiary) 86%, #000);
+}
+
+// The same green as Create Post in the header. The arrow beside it, which opens
+// your drafts, is the other half of the same button.
+#create-topic,
+.topic-drafts-menu-trigger {
+  border: 1px solid var(--npn-new-topic-green);
+  background: var(--npn-new-topic-green) !important;
+
+  &:hover,
+  &:active {
+    background: color-mix(
+      in srgb,
+      var(--npn-new-topic-green) 85%,
+      #000
+    ) !important;
+  }
+}
+
+// Its words and icon stay white, also under the mouse.
+#create-topic > span,
+#create-topic .d-icon {
+  color: #fff !important;
+  fill: #fff !important;
+}
+
+// It's not on the front page or the other lists of all topics. Create Post in the
+// header does that job there.
+body.navigation-topics #create-topic {
+  display: none !important;
+}
+
+// On phones it only shows on category and tag pages.
+@include viewport.until(sm) {
+  body:not([class*="category-"]) .list-controls .container #create-topic {
+    display: none;
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Fields, choices and notices
+// ---------------------------------------------------------------------------
+
+// Round corners on text fields, on the lists you choose from, and on tags.
+input:is(
+    [type="text"],
+    [type="password"],
+    [type="email"],
+    [type="url"],
+    [type="tel"],
+    [type="search"],
+    [type="number"],
+    [type="date"],
+    [type="datetime-local"],
+    [type="month"],
+    [type="week"],
+    [type="time"],
+    [type="color"]
+  ),
+.select-kit.combo-box .select-kit-header,
+.select-kit.multi-select .multi-select-header,
+.discourse-tag.box {
+  border-radius: 5px;
+}
+
+// Notices, like "You have no unread topics" or a warning in the admin: round
+// corners and a soft shadow.
+.alert {
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow:
+    0 1px 1px rgb(0 0 0 / 0.07),
+    0 2px 2px rgb(0 0 0 / 0.07),
+    0 4px 4px rgb(0 0 0 / 0.07),
+    0 8px 8px rgb(0 0 0 / 0.07),
+    0 16px 16px rgb(0 0 0 / 0.07);
+
+  &.alert-info {
+    padding-left: 20px !important;
+  }
+}
+
+// On phones, the cross that closes a notice sits a little higher, in its corner.
+@include viewport.until(sm) {
+  .alert .close {
+    top: -11px;
+  }
+}
+
+// Room inside the cells of a table that has no looks of its own. Tables in posts and
+// lists have theirs from Discourse.
+td,
+th {
+  padding: 0.5em;
+}
+
+// The circle that turns while something loads: a thin green arc.
+.spinner {
+  width: 35px;
+  height: 35px;
+  border: none;
+  box-shadow: inset 0 1px 1px var(--tertiary);
+}
