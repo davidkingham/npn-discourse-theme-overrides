@@ -59,7 +59,7 @@ body:has(.npn-create-post-trigger) {
   }
 
   &:focus-visible {
-    outline: 2px solid var(--tertiary);
+    outline: 2px solid var(--primary);
     outline-offset: 2px;
   }
 
@@ -112,7 +112,7 @@ body:has(.npn-create-post-trigger) {
     }
 
     &:focus-visible {
-      outline: 2px solid var(--tertiary);
+      outline: 2px solid var(--primary);
       outline-offset: -2px;
     }
   }

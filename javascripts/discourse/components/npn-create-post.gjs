@@ -2,6 +2,7 @@ import Component from "@glimmer/component";
 import { tracked } from "@glimmer/tracking";
 import { action } from "@ember/object";
 import { service } from "@ember/service";
+import { modifier } from "ember-modifier";
 import DMenu from "discourse/float-kit/components/d-menu";
 import { ajax } from "discourse/lib/ajax";
 import { wantsNewWindow } from "discourse/lib/intercept-click";
@@ -23,12 +24,37 @@ const CHOICES = [
   },
 ];
 
+// What a second click lands on: the button, or on phones the dimmed page that
+// has come up over it. A click there closes the menu.
+const CLOSERS =
+  ".npn-create-post-trigger, .npn-create-post-content + .d-modal__backdrop";
+
+// Clicks or taps in quick succession count as one, so a double click leaves the
+// menu open. A second click after a moment still closes it.
+const ignoreRepeatedClicks = modifier(() => {
+  let last = -Infinity;
+
+  const onClick = (event) => {
+    if (event.target.closest?.(CLOSERS)) {
+      const now = performance.now();
+      if (now - last < 500) {
+        event.stopPropagation();
+      }
+      last = now;
+    }
+  };
+
+  document.addEventListener("click", onClick, true);
+  return () => document.removeEventListener("click", onClick, true);
+});
+
 const text = (key, options) => i18n(themePrefix(`create_post.${key}`), options);
 
 // Create Post in the header. Discourse's own DMenu does the opening, closing,
 // keyboard and placing, and turns it into a sheet on phones. Three of its
 // options keep it under the button in a short window, where it scrolls:
-// constrainHeightToViewport, crossAxisShift and visibilityOptimizer.
+// constrainHeightToViewport, crossAxisShift and visibilityOptimizer. Autofocus
+// starts the keyboard on the first choice, which is its only way into the sheet.
 export default class NpnCreatePost extends Component {
   @service currentUser;
 
@@ -80,6 +106,7 @@ export default class NpnCreatePost extends Component {
     {{#if this.canPost}}
       <DMenu
         @ariaLabel={{text "button"}}
+        @autofocus={{true}}
         @constrainHeightToViewport={{true}}
         @crossAxisShift={{false}}
         @icon="fal-plus"
@@ -88,6 +115,7 @@ export default class NpnCreatePost extends Component {
         @modalForMobile={{true}}
         @onShow={{this.loadThisWeek}}
         @visibilityOptimizer="none"
+        {{ignoreRepeatedClicks}}
       >
         <:trigger>{{dIcon "fal-chevron-down"}}</:trigger>
         <:content as |menu|>
