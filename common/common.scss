@@ -62,3 +62,40 @@ a.mention-group:hover {
     }
   }
 }
+
+// The "New Global - Merge" component gives the icons at the right of the header
+// this color. The three bars at the left aren't in its rule, and Discourse's own
+// color for them is fainter in dark mode. The selector is Discourse's, so its
+// colors for hover and keyboard focus still win.
+.header-sidebar-toggle button .d-icon {
+  color: var(--primary-medium);
+}
+
+// While someone types on a phone, Discourse slides the text up over the title
+// and category, plus a third of the page header. That last part covers the
+// composer's title bar, which is also switched off, so minimize and close can't
+// be pressed. Here the text stops below the title bar, which stays on.
+#reply-control.has-composer-fields {
+  .d-editor-textarea-wrapper {
+    --header-offset: 0px;
+  }
+
+  .reply-to > * {
+    pointer-events: auto;
+  }
+}
+
+// These parts were made in the forum's admin, each as its own component. They
+// are kept word for word, under their old number and name. They come last, in
+// the order the forum loaded them, because some of them undo others.
+//
+// They also have to load after the forum's other components. Discourse sorts
+// those by name, so on the forum this component's name starts with "zz".
+@import "moved/341-admin-indicator";
+@import "moved/12-global";
+@import "moved/342-header-submenus-modify";
+@import "moved/51-hide-elements";
+@import "moved/107-hide-elements-admin";
+@import "moved/330-new-global-merge";
+@import "moved/338-notification-contrast";
+@import "moved/171-topic-thumbnails-modify";

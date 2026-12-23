@@ -1,0 +1,1271 @@
+
+
+
+.badge-category__wrapper .badge-category.--style-icon .d-icon {
+    color: var(--primary-high);
+}
+
+.btn-custom-header-dropdown-mobile .btn .d-icon {
+    color: var(--tertiary);
+}
+
+.btn-custom-header-dropdown-mobile .btn:hover {
+    background: none;
+    color: var(--primary-high);
+}
+
+.anon .d-header .header-buttons:has(.custom-header-links) .auth-buttons {
+    margin-left: .5em;
+}
+
+.anon .btn-custom-header-dropdown-mobile .btn {
+    display: none;
+}
+
+.published-page {
+  &.image-critiques-join-npn.topic-45808.site-tips {
+    a:nth-child(2)
+      {
+        color: var(--primary-very-low);
+        background: var(--tertiary);
+        padding: 20px 40px;
+        border-radius: 10px;
+      }
+    a:nth-child(2):hover
+      {
+        background: var(--primary-high);
+      }
+  h2 {
+      margin-top: 60px;
+     }
+    .published-page-author {
+        display: none;
+    }
+    .published-page-header .published-page-header-wrapper .published-page-logo {
+        display: none;
+    }
+    .published-page-content-wrapper {
+        margin-top: 0em;
+    }
+  }
+}
+
+
+//.npn-join-button-wrapper a:hover {
+//    background-color: #e0c764;
+//}
+
+//.npn-join-button:hover {
+//    /* Optional: Add a hover effect */
+//    background-color: #e0c764; /* Slightly darker */
+//}
+
+#create-topic > svg {
+    color: var(--primary-very-low);
+}
+
+//#create-topic {
+//    background: var(--tertiary);
+//    color: var(--secondary);
+//}
+
+body.custom-wizard .btn .d-icon, .d-modal.json-schema-editor-modal .je-ready button .d-icon, .d-modal.json-schema-editor-modal .je-ready .json-editor-btn-add .d-icon {
+    color: var(--primary-very-low);
+}
+
+.topic-navigation .topic-navigation-outlet {
+    //margin-left: -96px;
+    margin-top: -20px;
+}
+
+
+
+/* Style the arrow icon */
+div.field-description > details > summary {
+details summary::-webkit-details-marker {
+  display: none; /* Remove default arrow in webkit browsers */
+}
+
+details summary::before {
+  content: '►'; /* Custom right-pointing arrow */
+  font-size: 12px; /* Adjust size as needed */
+  margin-right: 5px; /* Space between arrow and text */
+  display: inline-block; /* Allow for rotation */
+  transform-origin: center; /* Important: Set the rotation origin */
+  transition: transform 0.2s ease-in-out; /* Smooth rotation with easing */
+  transform: rotate(0deg) !important; /* Start from 0 degrees */
+}
+
+details[open] summary::before {
+  transform: rotate(90deg); /* Now it will rotate exactly 90 degrees */
+}
+
+/* Style the paragraph above the toggle */
+details + p {
+    margin-top: -5px;
+}
+}
+
+
+
+
+.post-notice p::before {
+  content: "\2B07\FE0E";
+  color: var(--tertiary);
+  margin-right: .5rem;
+}
+
+#post_1 .post-notice p::before {
+  content: "\29BF\FE0E";
+}
+
+
+
+.category-header div[class^=category-title-header] {
+	//width: 780px;
+	border: none;
+	border-radius: 0px 10px 10px 0px;
+	padding-left: 10px;
+	padding-right: 15px;
+	border-left: 6px solid var(--tertiary) !important;
+}
+
+.category-header-widget .category-logo.aspect-image, .category-header-widget .category-logo.aspect-image>img {
+	margin: 0px;
+}
+
+
+//.topic-list .topic-list-data:last-of-type {
+//    display: none;
+//}
+
+// border radius for thumbnails
+.topic-list-item .author,
+.topic-thumbnails-masonry .topic-list-item,
+.topic-list .topic-list-data:first-of-type,
+.topic-thumbnails-grid.topic-list .posters, .topic-thumbnails-masonry.topic-list .posters {
+	border-radius: 10px;
+}
+
+.topic-thumbnails-list .topic-list-thumbnail.landscape .main-thumbnail, .topic-thumbnails-grid .topic-list-thumbnail.landscape .main-thumbnail, .topic-thumbnails-masonry .topic-list-thumbnail.landscape .main-thumbnail, .topic-thumbnails-minimal .topic-list-thumbnail.landscape .main-thumbnail, .topic-thumbnails-blog-style-grid .topic-list-thumbnail.landscape .main-thumbnail,
+.topic-thumbnails-grid .topic-list-thumbnail, .topic-thumbnails-masonry .topic-list-thumbnail {
+	border-radius: 9.3px 9.3px 0px 0px;
+}
+
+//end of thumbnails
+
+.nav-pills>li>a:hover {
+    background-color: var(--primary-medium);
+}
+
+div[class^=category-title-header] .category-title-contents h1 {
+    color: var(--primary) !important;
+}
+
+.category-title-contents .category-title-description {
+    color: var(--primary) !important;
+}
+
+body.custom-wizard .wizard-column .wizard-progress .screen {
+    border: 1px solid var(--secondary) !important;
+}
+
+.d-editor-button-bar > :nth-child(5),
+.d-editor-button-bar > :nth-child(5) button.btn,
+.d-editor-button-bar > :nth-child(5) .select-kit.dropdown-select-box .dropdown-select-box-header {
+  background: var(--tertiary);
+  color: var(--primary-very-low) !important;
+  padding: 4px;
+}
+
+.d-editor-button-bar button.btn {
+    border-radius: 5px;
+}
+
+
+
+td, th {
+    padding: 0.5em;
+}
+
+#chatbot-btn:not(:hover):not(:active):not(:focus) .d-icon, #chatbot-btn:not(:hover):not(:active):not(:focus) .avatar {
+    margin: 0px 7px 0px 9px;
+}
+
+#chatbot-btn:hover {
+    width: 270px;
+}
+
+//a.linkify-word.no-track-link {
+//    text-decoration: underline;
+//}
+
+//.topic-list-item .author {
+//    background-color: transparent !important;
+//}
+
+//#create-topic {
+//    display: none;
+//}
+
+//.custom-header-links {
+//    display: none;
+//}
+
+//.featured-tiles>div:not(:empty)::before {
+//    content: "Recent Editors' Picks - <a href='https://community.naturephotographers.network/tag/editors-pick?order=created'>See more...</a>" !important;
+//}
+
+#chatbot-btn {
+    display: none;
+}
+
+body.group-administrators #chatbot-btn {
+    display: inline-flex;
+}
+
+.badge-category__wrapper .badge-category .d-icon {
+    color: var(--primary-high);
+}
+
+
+
+.pickable-reaction {
+    &:hover:after {
+      background: var(--tertiary) !important;
+      color: var(--secondary) !important;
+      border: 1px solid var(--secondary) !important;
+    }
+}
+
+
+
+#reply-control .reply-to .composer-action-title .action-title .topic-link, #reply-control .reply-to .composer-action-title .action-title .user-link, #reply-control .reply-to .composer-action-title .action-title .post-link .a {
+    color: var(--primary-high-or-secondary-low);
+}
+
+.cooked img:not(.thumbnail):not(.ytp-thumbnail-image):not(.emoji), .d-editor-preview img:not(.thumbnail):not(.ytp-thumbnail-image):not(.emoji) {
+    padding-bottom: 20px;
+}
+
+.featured-banner-link>div {
+    align-items: start;
+}
+
+.suggestion-button {
+    background: transparent;
+}
+
+
+.category-title-header {
+    background-color: var(--primary-800) !important;
+}
+//.topic-list-item .author {
+//    background-color: var(--primary-very-low) !important;
+//}
+
+.topic-list-item .author {
+    background: var(--primary-very-low) !important;
+}
+
+body.category-discussions .topic-list-item .author,
+body.category-light-club .topic-list-item .author,
+body.category-npn-team-moderators .topic-list-item .author,
+body.category-npn-team-staff .topic-list-item .author,
+body.category-site-discussions .topic-list-item .author,
+body.category-site-discussions-site-feedback .topic-list-item .author,
+body.category-site-discussions-site-support .topic-list-item .author,
+body.category-site-discussions-site-tips .topic-list-item .author,
+body.category-site-discussions-announcements .topic-list-item .author,
+body.category-site-discussions-site-features .topic-list-item .author,
+body.category-site-discussions-regulars .topic-list-item .author,
+body.category-site-discussions-mentors .topic-list-item .author {
+    background: transparent !important;
+}
+
+
+div[class^=category-title-header] {
+    border-bottom: 1px solid var(--primary-low);
+    background: var(--primary-very-low) !important;
+}
+
+// Sidebar icon color
+.sidebar-section-link-wrapper .sidebar-section-link-prefix.icon, .sidebar-section-link-wrapper .sidebar-section-link-prefix.span {
+   color: var(--primary-very-high) !important;
+}
+
+// * sidebar background color *
+
+#main-outlet-wrapper {
+    .sidebar-wrapper {
+       background-color: var(--header_background);
+    }
+}
+
+// * sidebar footer background color *
+
+.sidebar-footer-wrapper .sidebar-footer-container {
+    background-color: var(--header_background);
+}
+
+.sidebar-footer-wrapper .sidebar-footer-container:before {
+    background: none;
+}
+
+.sidebar-section-link-wrapper .sidebar-section-link-prefix .prefix-span {
+    display: none;
+}
+
+.sidebar__panel-switch-button:last-of-type {
+    margin-right: 15px;
+    margin-left: 15px;
+}
+
+.custom-footer {
+    background: var(--header_background);
+    border-top: 1px solid var(--primary-low);
+}
+
+.custom-footer .flexbox {
+    color: var(--tertiary);
+}
+
+.custom-footer .first-box .blurb {
+    color: var(--primary);
+}
+
+.custom-footer .third-box .small-link {
+    color: var(--tertiary);
+}
+
+.custom-footer .footer-section-link-wrapper a {
+    color: var(--tertiary);
+}
+
+.custom-footer .first-box .heading {
+   font-size: 18px;
+   visibility: hidden;
+}
+
+.custom-footer .first-box .heading::after {
+   content: "Nature Photographers Network";
+   visibility: visible;
+   display: block;
+}
+
+.move-up {
+    z-index: 199;
+}
+
+//.tag-box,
+//.discourse-tags,
+//.topic-list .link-bottom-line,
+//.extra-info-wrapper .topic-header-extra {
+//    .discourse-tag.box[data-tag-name="editors-pick"] {
+//      color: var(--secondary) !important;
+//      background-color: var(--tertiary);
+//      &:hover {
+//        color: var(--secondary);
+//        background-color: var(--tertiary);
+//      }
+//    }
+//  }
+
+
+.sidebar-section-link-wrapper {
+     .sidebar-section-link {
+         &[data-link-name="all-categories"] {
+         display: none;
+         }
+     }  
+}
+
+.below-site-header-outlet.welcome-link-banner-connector .welcome-wrapper {
+    margin-bottom: -30px;
+}
+
+.d-lightbox__main-image {
+    max-width: 90%;
+    max-height: 95%;
+}
+
+.d-lightbox__footer {
+    margin-left: 20px;
+}
+
+.d-lightbox .btn-flat .d-icon, .d-lightbox .json-editor-btn-collapse .d-icon {
+    color: whitesmoke;
+}
+
+
+
+.d-lightbox__backdrop {
+    background-image: none;
+    filter: none;
+}
+
+//.categories-list .category .category-description {
+//    float: left;
+//}
+
+.category-logo.aspect-image {
+    margin: .5em 0em;
+}
+
+.custom-header-links .headerLink {
+    display: none;
+}
+
+.anon .custom-header-links .headerLink {
+    display: block;
+}
+
+.custom-header-links .headerLink {
+    padding: 5px;
+    border-radius: 5px;
+}
+
+
+
+body.category-light-club {
+    background-size: 20%;
+}
+
+
+
+body.custom-wizard .d-editor .d-editor-input,
+body.custom-wizard input, body.custom-wizard select, body.custom-wizard textarea {
+    background: var(--primary-very-low);
+}
+
+
+
+.categories-list .category .category-description {
+    color: var(--primary-very-high);
+}
+
+.sidebar-section-content {
+  display: flex;
+  flex-direction: column;
+  .sidebar-more-section-links-details {
+    order: +1;
+  }
+}
+//.sidebar-section[data-section-name="tags"] {
+//  display: none
+//}
+.sidebar-section[data-section-name="categories"] {
+  display: flex;
+  flex-direction: column;
+  order: -1;
+}
+
+.sidebar-section[data-section-name="tags"] {
+  display: flex;
+  flex-direction: column;
+  order: 0;
+}
+
+.sidebar-section[data-section-name="chat-channels"] {
+  display: flex;
+  flex-direction: column;
+  order: -1;
+}
+
+.sidebar-custom-sections {
+  display: flex;
+  flex-direction: column;
+  order: -1;
+}
+
+//div[class^=category-title-header] {
+//    margin-top: 40px;
+//}
+
+.discourse-no-touch .topic-body .actions .fade-out {
+    background: var(--primary-low);
+}
+
+nav.post-controls .actions button.d-hover, nav.post-controls .actions button:focus, nav.post-controls .actions button:active {
+    background: var(--primary-medium);
+}
+
+body.custom-wizard .wizard-column .wizard-step-banner {
+    margin-top: 1em;
+}
+
+body.custom-wizard .wizard-column .wizard-progress .black {
+    background: var(--primary);
+}
+
+body.custom-wizard .wizard-column .wizard-progress .screen {
+    border: none;
+}
+
+body.custom-wizard .wizard-column .wizard-progress {
+    border: none;
+}
+
+.cooked, .d-editor-preview, #banner {
+    padding: 20px !important;
+}
+
+.category-title-header .category-title-name {
+    padding: 10px 20px 0;
+}
+
+.category-about-url {
+    padding: 0 30px 20px;
+}
+
+div[class^=category-title-header] .category-title-description a, div[class^=category-title-header] .category-title-description a:visited {
+    text-decoration: none;
+}
+
+.d-header .header-buttons {
+    margin-top: 0px;
+}
+
+.list-controls .nav-pills .navigation-toggle {
+    border-radius: 5px;
+}
+
+body.custom-wizard .wizard-column .wizard-progress .screen {
+    background: transparent;
+}
+
+body.custom-wizard .d-editor-textarea-wrapper textarea {
+    background: var(--secondary);
+}
+
+body.custom-wizard .d-editor .d-editor-input {
+    border: 1px solid var(--primary-medium);
+    border-top: none;
+}
+
+body.custom-wizard .d-editor-button-bar {
+    border: 1px solid var(--primary-medium);
+    border-bottom: 1px solid var(--primary-low);
+    background: var(--secondary);
+}
+
+.discourse-no-touch a.lightbox:hover {
+    border-radius: 0px;
+}
+
+body.custom-wizard .d-editor-textarea-wrapper, body.custom-wizard .d-editor-preview-wrapper {
+    border: none;
+}
+
+body.custom-wizard .wizard-column h1.wizard-step-title p {
+    margin: 0;
+}
+
+.field-error-description {
+    font-style: italic;
+    font-weight: bold;
+}
+
+body.custom-wizard .wizard-field .field-description img {
+    height: auto;
+    width: auto; //allows images in html in a wizard field to display at their actual size
+}
+
+blockquote {
+    border-radius: 0px 10px 10px 0px;
+}
+
+.user-card .first-row .usercard-controls button, .group-card .first-row .usercard-controls button {
+    border-radius: 5px;
+}
+
+.sidebar-section-wrapper .sidebar-section-header-text {
+    font-weight: bold;
+}
+
+.d-editor-preview img {
+    padding-top: 1.2em;
+}
+
+body.custom-wizard .d-editor-preview-wrapper {
+    padding: 30px;
+}
+
+body.custom-wizard .wizard-field {
+    margin-bottom: 0px;
+}
+
+div[class^="category-title-header"] {
+    padding-top: 0px !important;
+}
+
+//.wizard-column .wizard-step-footer button.wizard-btn.done:after {
+//    visibility: visible;
+    //position: absolute;
+//    top: 0;
+//    left: 0;
+//    content: "Continue...";
+//    background-color: #65A185;
+//    padding: 10px 30px;
+//    cursor: pointer;
+//    border-radius: 3px;
+//    color: white;
+//}
+
+
+body.custom-wizard .wizard-column .wizard-progress span {
+    z-index: 14;
+}
+
+
+
+body.custom-wizard .wizard-column .wizard-footer {
+    display: none;
+}
+
+.tag-title-header .tag-title-contents h1 {
+    text-transform: capitalize;
+}
+
+.tag-title-header .tag-title-contents {
+    padding: 10px;
+}
+
+
+
+#nav-link-container {
+    width: 190px !important;
+    margin-right: 10px !important;
+    margin-top: 2px !important;
+    left: 60px !important;
+}
+
+#nav-link-container .dropdown a .menu-title svg {
+    top: 1px !important;
+}
+
+.user-card, .group-card {
+    border-radius: 10px;
+}
+
+.user-card .card-content, .group-card .card-content {
+    border-radius: 10px;
+}
+
+.user-card-avatar {
+  .avatar-flair.rounded {
+    top: 82px;
+  }
+}
+
+//.topic-thumbnails-list .topic-list-thumbnail.landscape .main-thumbnail, .topic-thumbnails-grid .topic-list-thumbnail.landscape .main-thumbnail, .topic-thumbnails-masonry .topic-list-thumbnail.landscape .main-thumbnail, .topic-thumbnails-minimal .topic-list-thumbnail.landscape .main-thumbnail {
+//    object-fit: fill !important; //stretches images to make them fit the thumbnail, not the best solution but the default of cover was making images with borders look weird
+//}
+
+.anon #nav-link-container {
+    display: none;
+}
+
+aside.quote .title {
+    border-radius: 0px 10px 0px 0px;
+}
+
+aside.quote blockquote {
+    border-radius: 0px 0px 10px 0px;
+}
+
+.nationalflag-post,
+.topic-meta-data .names .poster-icon-container {
+    padding-left: 8px;
+}
+
+.suggested-topics-wrapper,
+.image-critique-banner,
+.banner-box, 
+.image-gallery-banner,
+.post-notice,
+.alert,
+#banner {
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.alert {
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 1px, rgba(0, 0, 0, 0.07) 0px 2px 2px, rgba(0, 0, 0, 0.07) 0px 4px 4px, rgba(0, 0, 0, 0.07) 0px 8px 8px, rgba(0, 0, 0, 0.07) 0px 16px 16px;
+}
+
+//.post-notice {
+//    margin-bottom: 5px;
+//}
+
+#banner {
+    font-size: large;
+}
+.discourse-tag.box,
+.select-kit.combo-box .select-kit-header,
+.select-kit.multi-select .multi-select-header {
+    border-radius: 5px;
+}
+
+input[type="text"], input[type="password"], input[type="datetime"], input[type="datetime-local"], input[type="date"], input[type="month"], input[type="time"], input[type="week"], input[type="number"], input[type="email"], input[type="url"], input[type="search"], input[type="tel"], input[type="color"] {
+    border-radius: 5px;
+}
+
+.top-menu .d-dropdown-menu {
+    border-radius: 0px 0px 10px 10px;
+}
+
+.category-heading p {
+    text-align: left;
+}
+
+.category-list td.category {
+	border-left: 0
+}
+
+/* Featured image tweaks */
+//.tiles-style .tiles-grid-item {
+//    border-radius: 15px !important;
+//}
+
+.tlp-featured-topics.has-topics .topics .tlp-featured-topic {
+    padding-right: 12px !important;
+}
+
+.tlp-featured-topics.has-topics .topics {
+    overflow-x: auto !important;
+}
+
+.tlp-featured-topics.has-topics {
+    padding-bottom: 40px;
+}
+
+#user-card, #group-card {
+    z-index: 1000;
+}
+
+.category-description {
+    padding-bottom: 10px;
+}
+
+.google-adsense .google-adsense-label h2 {
+    color: transparent;
+}
+
+.google-adsense .google-adsense-label h2:after {
+    content:'Join NPN to remove ads'; 
+    visibility: visible;
+    display: block;
+    text-align: center;
+}
+
+.google-dfp-ad .google-dfp-ad-label h2 {
+    color: transparent;
+    text-align: center;
+}
+
+.google-dfp-ad .google-dfp-ad-label h2:after {
+    content:'Join NPN to remove ads'; 
+    visibility: visible;
+    display: block;
+}
+
+.category-boxes, .category-boxes-with-topics {
+    justify-content: left;
+}
+
+.category-boxes .category-box-inner, .category-boxes-with-topics .category-box-inner {
+    height: 105px !important;
+    border-style: none;
+    padding: .8em 1em 0em 1em !important;
+}
+
+.category-boxes .category-box-inner:hover, .category-boxes-with-topics .category-box-inner:hover img {
+   opacity: 0.8;
+}
+
+.category-boxes .category-box .category-box-inner {
+    border-radius: 0px 10px 10px 0px;
+}
+
+.category-boxes h3 {
+    margin-top: 0em;
+    margin-bottom: 0.8em;
+}
+
+.category-boxes .category-box {
+    //width: 18%;
+    //margin: 0 1% 1.5em 1%;
+}
+
+.b-header .nav-pills>li>a {
+    padding: 13px 12px;
+
+}
+
+.b-header .nav-pills > li {
+	margin-right: 0px;
+}
+
+.topic-list-item .discourse-tags .discourse-tag {
+    margin-top: 0.2em;
+}
+
+.avatar-wrapper {
+    margin-right: -5px;
+}
+
+.moderator-list span {
+    margin-left: 5px;
+    margin-right: 3px;
+}
+
+.d-header #site-logo {
+    max-height: 2.7em;
+    padding-top: 3px;
+}
+
+
+
+.mfp-zoom-in.mfp-ready.mfp-bg {
+    opacity: 1;
+}
+
+
+
+body.category-image-critiques-avian-critiques .mfp-bottom-bar,
+body.category-image-critiques-flora-critiques .mfp-bottom-bar,
+body.category-image-critiques-human-fauna-critiques .mfp-bottom-bar,
+body.category-image-critiques-landscape-critiques .mfp-bottom-bar,
+body.category-image-critiques-macro-critiques .mfp-bottom-bar,
+body.category-image-critiques-non-nature-critiques .mfp-bottom-bar,
+body.category-image-critiques-wildlife-critiques .mfp-bottom-bar,
+body.category-image-critiques-weekly-challenge .mfp-bottom-bar {
+    display: block;
+}
+
+//.mfp-title {
+//	color: transparent;
+//	text-align: right;
+//	padding-right: 0px;
+//}
+    
+.map-location > span:nth-child(2) {
+    padding-right: 10px;
+}
+
+.tlp-featured-topics.has-topics .topics .tlp-featured-topic .featured-details img.thumbnail {
+	border-radius: 10px;
+}
+
+.tlp-featured-topics.has-topics .topics .featured-details {
+	border-radius: 10px;
+}
+
+//.mfp-counter {
+//    padding-top: 20px;
+//}
+
+.top-menu .d-icon {
+    margin-right: 7px;
+}
+
+.top-menu .wrap > a {
+    padding: 17px 10px;
+}
+
+.b-header .title {
+    margin-right: -24px;
+}
+
+.b-header .contents {
+    margin-top: 0px !important;
+}
+
+.b-header {
+    height: 48px !important;
+}
+
+div[class^="category-title-header"] .category-title-contents h1 {
+    display: block;
+    margin: 0px;
+}
+
+div[class^="category-title-header"] .category-title-contents {
+    padding: 10px 10px 16px;
+}
+
+.topic-list-item .discourse-tags .discourse-tag {
+    margin-right: 0.5em;
+}
+
+.grid-item {
+    border-radius: 0px;
+    padding: 20px;
+}
+
+.grid {
+    border-top: 0px;
+    margin-top: 20px;
+}
+
+div.topic-title > div > div > a:nth-child(1) > img {
+    margin-top: 5px;
+}
+
+.tiles-grid {
+	border-top: none;
+}
+
+div.topic-header-grid .badge-wrapper .badge-category .d-icon {
+	width: 1em;
+	height: 1em;
+}
+
+.badge-wrapper .badge-category .d-icon {
+	width: .8em;
+	height: .8em;
+}
+
+.topic-category .badge-wrapper .badge-category .d-icon {
+	width: 1em;
+	height: 1em;
+}
+
+.latest-topic-list-item .badge-wrapper .badge-category .d-icon {
+	width: 1em;
+	height: 1em;
+}
+
+.topic-meta-data .names span.poster-icon img {
+	height: 1em !important;
+	width: 1em !important;
+}
+
+.names .fa {
+	font-size: 1em;
+}
+
+div#toprow-links {
+    margin-right: 5px !important;
+    margin-left: 5px !important;
+    margin-top: 6.5px !important;
+    border-radius: 5px;
+    padding: 4px 0px 4px 22px;
+}
+
+// House Ads Modifications
+
+.house-creative > p > img {
+    max-width: 100%;
+    height: auto;
+}
+
+.house-creative .house-post-bottom img {
+    max-width: 100%;
+    height: auto;
+}
+
+.widget-connector {
+    max-width: 800px;
+}
+
+.anonymous-ads {
+	display: none;
+}
+
+.anon .anonymous-ads {
+	display: block;
+}
+
+.anon .loggedin-ads {
+	display: none;
+}
+
+@media only screen and (max-width: 800px) {
+    .widget-connector {
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+.anonymous-ads img, .loggedin-ads img {
+    max-width: 700px;
+}
+
+@media only screen and (max-width: 800px) {
+    .anonymous-ads img, .loggedin-ads img {
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+.ads {
+    font-size: 11px;
+    max-width: 100%;
+    height: auto;
+}
+
+.ads > p > a > img {
+    max-width: 100%;
+    height: auto;
+}
+
+//.cooked img:not(.thumbnail) {
+//    padding-bottom: 10px;
+//    padding-top: 10px;
+//}
+
+//.discourse-no-touch a.lightbox {
+//    margin-bottom: 10px;
+//    margin-top: 10px;
+//}
+
+.category-icon {
+    margin-right: 7px !important;
+}
+
+.categories-list .category h3 .d-icon {
+    height: 1em !important;
+    width: 1em !important;
+}
+
+.categories-list .category h3 .svg-icon {
+    vertical-align: -0.125em;
+}
+
+.d-editor-button-bar .d-icon-far-image {
+  font-size: 1.8em;
+}
+
+//@media screen and (min-width: 1000px) {
+//    .d-editor-button-bar .upload.btn::after {
+//        content: "Add Image";
+//        position: relative;
+//        left: 8px;
+//        padding-right: 8px;
+//    }
+//}
+
+.d-editor-button-bar .upload.btn {
+    margin-bottom: 2px;
+    margin-top: 2px;
+    padding: 5px 12px 5px 12px;
+    width: 40px;
+}
+
+.portfolio-button-inner {
+	border-radius: 5px;
+}
+
+.portfolio-button-inner {
+    width: 25px !important;
+    min-width: 18px !important;
+    padding: 9px !important;
+    margin-left: 5px !important;
+}
+
+.portfolio-button-inner label {
+    display: none !important;
+}
+
+.usercard-controls button {
+    min-width: 120px !important;
+}
+
+.upload-selector .radios .inputs .hint {
+    margin: 30px 0 0 0 !important;
+}
+
+//.image-source-link:after {
+//    content:'You may only download this image to demonstrate post-processing techniques'; 
+//    visibility: visible;
+//    display: block;
+//    color: #F8F9FA;
+//    font-style: italic;
+//}
+
+//.mfp-counter {
+//    margin-top: 20px;
+//}
+
+body.category-marketplace-workshops .topic-thumbnail>a>.thumbnail, 
+body.category-marketplace-partner-discounts .topic-thumbnail>a>.thumbnail,
+body.category-marketplace-partner-products .topic-thumbnail>a>.thumbnail,
+body.category-learning-ama .topic-thumbnail>a>.thumbnail {
+    max-width:100px;
+    max-height:100px;
+}
+
+body.category-classifieds .topic-thumbnail>a>.thumbnail {
+    max-width:200px;
+    max-height:200px;
+}
+
+
+
+.banner-box .section-header .colored-line {
+    width: 900px !important;
+}
+
+.banner-box .button-container {
+    top: 8px !important;
+}
+
+.custom-header-links {
+    padding: 3px;
+    border-radius: 5px;
+}
+
+
+.header-theme-selector div {
+    border-radius: 5px;
+}
+
+.nationalflag-post {
+    width: 18px;
+    padding-right: 8px;
+}
+
+//.category-title-header .category-title-contents {
+//    max-width: 700px !important;
+//    text-align: left;
+//    padding: 15px !important;
+//}
+
+.category-heading {
+    display: none;
+}
+
+.mfp-wrap {
+  z-index: 1000000001; //to bring the lightbox above the chat
+}
+
+.mfp-zoom-in.mfp-ready.mfp-bg {
+  z-index: 1000000000; //to bring the lightbox above the chat
+}
+
+.search-page .banner-box {
+    display: none;
+}
+
+.admin-interface .banner-box {
+    display: none;
+}
+
+.custom-wizard .wizard-image-preview {
+    pointer-events: none;
+}
+
+.badge-posts :after {
+    content:' ・'; 
+}
+
+.custom-wizard {
+    font-size: 1em;
+}
+
+.custom-wizard .wizard-field .field-label {
+    font-size: 1.2em;
+}
+
+.custom-wizard .checkbox-field > label.field-label {
+    padding-right: 20px;
+}
+
+.top-menu .submenu-link {
+    padding: .7em 1em !important;
+}
+
+#new-create-topic.btn {
+    margin-left: 15px;
+}
+
+#nav-link-container .nav-link-submenu>li>a, #nav-link-container .nav-link-submenu>li>button {
+    font-size: 16px;
+}
+
+#nav-link-container a svg {
+    font-size: 18px;
+}
+
+#nav-link-container .nav-link-submenu > li > a, #nav-link-container .nav-link-submenu > li > button :hover {
+    padding: 10px !important;
+}
+
+#nav-link-container .dropdown {
+    margin-left: 0px !important;
+}
+
+#nav-link-container .dropdown a svg {
+    margin-right: 7px !important;
+}
+
+#nav-link-container .nav-link-submenu {
+    min-width: 225px !important;
+    top: 35px !important;
+}
+
+.nav-link-submenu {
+    margin-left: -24px !important;
+    margin-top: -1px !important;
+}
+
+span.menu-title {
+    padding: 10px 15px !important;
+    border-radius: 5px !important;
+}
+
+//.group-info .group-details-button button:first-child {
+//    background: #78B657;
+//    color: white;
+//}
+
+
+
+.featured-title {
+    font-family: Blinker;
+    font-size: 20px;
+}
+
+.avatar-flair.rounded {
+    right: 0px !important;
+}
+
+.topic-next-button {
+    border-radius: 5px;
+}
+
+nav.post-controls .actions .double-button:hover button {
+    border-radius: 0px;
+}
+
+
+
+#banner .close .d-icon {
+    margin-top: 5px;
+}
+
+#banner {
+    overflow: auto;
+    max-height: 250px;
+}
+
+.table-heading {
+    font-size: large;
+}
+
+body.category-image-critiques #new-create-topic.btn,
+body.category-image-showcase #new-create-topic.btn {
+    display: none;
+}
+
+// Temp for banner box issues
+//.banner-box {
+//    margin-top: 60px !important;
+//    margin-bottom: -40px !important;
+//}
+
+.timeline-container .topic-timeline .timeline-controls {
+    margin-top: 25px;
+}
