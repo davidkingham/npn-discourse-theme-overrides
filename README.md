@@ -53,6 +53,7 @@ The rest come from the forum's color settings for light and dark mode.
 | `npn-admin-account.gjs` | Notices when you're signed in as the site's own admin account |
 | `npn-dropped-connection.gjs` | Keeps what a member wrote when the connection drops as they press Reply. Its two helpers are in `lib/`. |
 | `npn-draft-after-a-drop.gjs` | Stops a false "Draft is being edited in another window" after that |
+| `npn-list-place.gjs` | Brings people back to the photograph they opened when they go Back to a list. It's for the masonry layout of Topic List Thumbnails. |
 | `npn-icon-retry.gjs` | Asks for the icons again when they didn't load |
 | `npn-footer-icon.gjs` | Draws the Instagram icon in the footer |
 
