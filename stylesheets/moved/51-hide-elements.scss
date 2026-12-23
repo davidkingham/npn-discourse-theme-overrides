@@ -10,14 +10,11 @@
 .discourse-post-event .event-invitees,
 .discourse-post-event .event-actions,
 #discourse-lightbox > div > div.d-lightbox__footer > div.d-lightbox__footer-buttons > button.d-lightbox__rotate-button.btn-flat.btn.no-text.btn-icon,
-.anon header > div > div > div.panel.clearfix > ul > li.custom-header-icon-link.header-icon-help.vdo.last-custom-icon > a,
 .sidebar-section-community .sidebar-section-header-button, /* Hide new topic button in sidebar */
 .latest-topic-list .posts-map,
 .top-topic-list .posts-map,
 .leaderboard .winner.-position1 .winner__crown,
 .anon #banner,
-.menu-container-general-links > ul:nth-child(1) > li:nth-child(10),
-.menu-container-general-links > ul:nth-child(1) > li:nth-child(9),
 .category-boxes .description,
 .category-boxes .category-box .logo,
 .category-boxes-with-topics .category-box .logo,
@@ -25,10 +22,8 @@
 .tlp-featured-topics.has-topics .topics .tlp-featured-topic .user,
 td.topics > div:nth-child(1),
 body.navigation-categories ol.category-breadcrumb,
-.menu-panel.drop-down .top-topics-link,
 html.anon .list-controls .nav > li:nth-child(3),
 .anon .users-nav ul, /* Hide users map from anon */
-div#top-menu.top-menu div.wrap a.vdo svg.fa.d-icon.d-icon-caret-down.svg-icon.svg-string,
 .code.btn,
 html.anon section.about.stats,
 body.tags-page .google-dfp-ad,
@@ -68,10 +63,6 @@ body:not(.admin-interface) {
 }
 
 body:not(.staff) {
-  .menu-container-footer-links li[data-name="Admin"],
-  .menu-container-footer-links li[data-name="Test"],
-  .menu-container-footer-links li[data-name="No Styling"],
-  .menu-container-footer-links li[data-name="z(Do Not Use)"],
   .user-preferences .select-kit-row[data-name="Admin"],
   .user-preferences .select-kit-row[data-name="Test"],
   .user-preferences .select-kit-row[data-name="No Styling"],

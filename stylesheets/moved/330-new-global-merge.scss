@@ -295,21 +295,6 @@ body.navigation-topics #create-topic {
     background-color: var(--primary-200) !important;
 }
 
-/* Brand Header tweaks */
-.b-header {
-    background-color: var(--primary-very-low) !important;
-    height: 48px;
-    font-size: .95em;
-}
-
-//.b-header .nav-pills > li > a {
-//    color: var(--tertiary) !important;
-//}
-//.b-header .nav-pills > li > a:hover {
-//    background-color: var(--primary-low) !important;
-//}
-
-
 .category-list th {
     color: var(--tertiary);
     font-size: large;
@@ -347,11 +332,6 @@ body.navigation-topics #create-topic {
 
 .category-boxes .category-box-inner, .category-boxes-with-topics .category-box-inner {
     background-color: var(--primary-low);
-}
-
-.b-header .nav-pills > li:nth-child(2) {
-	background-color: var(--primary-low);
-    padding-bottom: 12px !important;
 }
 
 @keyframes background-fade-highlight {
@@ -424,20 +404,6 @@ p > code, li > code, pre > code {
     background: var(--primary-low);
 }
 
-div#mobilenav .svg-icon {
-    fill: var(--tertiary);
-}
-
-.b-header a::before{
-    filter: invert(90%) sepia(30%) saturate(839%) hue-rotate(336deg) brightness(101%) contrast(99%);
-}
-
-a#toggle-hamburger-brand-menu.icon.btn-flat svg.fa.d-icon.d-icon-bars.svg-icon.svg-node {
-  color: var(--tertiary);
-}
-
-
-
 .moderator-list span {
     color: var(--primary-medium);
 }
@@ -473,14 +439,6 @@ a#toggle-hamburger-brand-menu.icon.btn-flat svg.fa.d-icon.d-icon-bars.svg-icon.s
 .group-details-button .btn {
 	padding: 12px 24px;
 	border-radius: 3px;
-}
-
-div#toprow-links {
-    background: var(--tertiary);
-}
-
-div#toprow-links a {
-    color: var(--primary-very-low);
 }
 
 .category-boxes .category-box {
@@ -556,43 +514,12 @@ div#toprow-links a {
     background: var(--tertiary-hover) !important;
 }
 
-#new-create-topic.btn {
-    background: var(--tertiary);
-    color: var(--primary-200);
-}
-
-#new-create-topic.btn .d-icon {
-    color: var(--primary-200);
-}
-
-#new-create-topic.btn:hover {
-    background: var(--tertiary-hover);
-    color: var(--primary-200);
-}
-
 .d-icon-far-image {
     color: var(--primary-very-low) !important;
 }
 
 .mobile-file-upload::before {
     color: var(--primary-very-low);
-}
-
-span.menu-title {
-    background-color: var(--tertiary) !important;
-    color: var(--primary-very-low) !important;
-}
-
-#nav-link-container .dropdown:hover .nav-link-submenu button:hover, #nav-link-container .dropdown:hover .nav-link-submenu a:hover, #nav-link-container .dropdown:hover .nav-link-submenu li:hover {
-    background-color: var(--primary-low) !important;
-}
-
-#nav-link-container .dropdown a {
-    background-color: var(--primary-200) !important;
-}
-
-#nav-link-container .dropdown:hover .nav-link-submenu button, #nav-link-container .dropdown:hover .nav-link-submenu a, #nav-link-container .dropdown:hover .nav-link-submenu li {
-    background-color: var(--primary-very-low) !important;
 }
 
 .iconic-user-fields .fa {

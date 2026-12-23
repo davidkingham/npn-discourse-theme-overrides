@@ -155,14 +155,6 @@ td, th {
     padding: 0.5em;
 }
 
-#chatbot-btn:not(:hover):not(:active):not(:focus) .d-icon, #chatbot-btn:not(:hover):not(:active):not(:focus) .avatar {
-    margin: 0px 7px 0px 9px;
-}
-
-#chatbot-btn:hover {
-    width: 270px;
-}
-
 //a.linkify-word.no-track-link {
 //    text-decoration: underline;
 //}
@@ -182,14 +174,6 @@ td, th {
 //.featured-tiles>div:not(:empty)::before {
 //    content: "Recent Editors' Picks - <a href='https://community.naturephotographers.network/tag/editors-pick?order=created'>See more...</a>" !important;
 //}
-
-#chatbot-btn {
-    display: none;
-}
-
-body.group-administrators #chatbot-btn {
-    display: inline-flex;
-}
 
 .badge-category__wrapper .badge-category .d-icon {
     color: var(--primary-high);
@@ -379,21 +363,6 @@ div[class^=category-title-header] {
     margin: .5em 0em;
 }
 
-.custom-header-links .headerLink {
-    display: none;
-}
-
-.anon .custom-header-links .headerLink {
-    display: block;
-}
-
-.custom-header-links .headerLink {
-    padding: 5px;
-    border-radius: 5px;
-}
-
-
-
 body.category-light-club {
     background-size: 20%;
 }
@@ -513,17 +482,6 @@ div[class^="category-title-header"] {
 
 
 
-#nav-link-container {
-    width: 190px !important;
-    margin-right: 10px !important;
-    margin-top: 2px !important;
-    left: 60px !important;
-}
-
-#nav-link-container .dropdown a .menu-title svg {
-    top: 1px !important;
-}
-
 .user-card, .group-card {
     border-radius: 10px;
 }
@@ -541,10 +499,6 @@ div[class^="category-title-header"] {
 //.topic-thumbnails-list .topic-list-thumbnail.landscape .main-thumbnail, .topic-thumbnails-grid .topic-list-thumbnail.landscape .main-thumbnail, .topic-thumbnails-masonry .topic-list-thumbnail.landscape .main-thumbnail, .topic-thumbnails-minimal .topic-list-thumbnail.landscape .main-thumbnail {
 //    object-fit: fill !important; //stretches images to make them fit the thumbnail, not the best solution but the default of cover was making images with borders look weird
 //}
-
-.anon #nav-link-container {
-    display: none;
-}
 
 aside.quote .title {
     border-radius: 0px 10px 0px 0px;
@@ -678,15 +632,6 @@ input[type="text"], input[type="password"], input[type="datetime"], input[type="
     //margin: 0 1% 1.5em 1%;
 }
 
-.b-header .nav-pills>li>a {
-    padding: 13px 12px;
-
-}
-
-.b-header .nav-pills > li {
-	margin-right: 0px;
-}
-
 .topic-list-item .discourse-tags .discourse-tag {
     margin-top: 0.2em;
 }
@@ -750,22 +695,6 @@ body.category-image-critiques-weekly-challenge .mfp-bottom-bar {
     margin-right: 7px;
 }
 
-.top-menu .wrap > a {
-    padding: 17px 10px;
-}
-
-.b-header .title {
-    margin-right: -24px;
-}
-
-.b-header .contents {
-    margin-top: 0px !important;
-}
-
-.b-header {
-    height: 48px !important;
-}
-
 div[class^="category-title-header"] .category-title-contents h1 {
     display: block;
     margin: 0px;
@@ -824,14 +753,6 @@ div.topic-header-grid .badge-wrapper .badge-category .d-icon {
 
 .names .fa {
 	font-size: 1em;
-}
-
-div#toprow-links {
-    margin-right: 5px !important;
-    margin-left: 5px !important;
-    margin-top: 6.5px !important;
-    border-radius: 5px;
-    padding: 4px 0px 4px 22px;
 }
 
 // House Ads Modifications
@@ -998,10 +919,6 @@ body.category-classifieds .topic-thumbnail>a>.thumbnail {
 }
 
 
-.header-theme-selector div {
-    border-radius: 5px;
-}
-
 .nationalflag-post {
     width: 18px;
     padding-right: 8px;
@@ -1041,45 +958,6 @@ body.category-classifieds .topic-thumbnail>a>.thumbnail {
     padding: .7em 1em !important;
 }
 
-#new-create-topic.btn {
-    margin-left: 15px;
-}
-
-#nav-link-container .nav-link-submenu>li>a, #nav-link-container .nav-link-submenu>li>button {
-    font-size: 16px;
-}
-
-#nav-link-container a svg {
-    font-size: 18px;
-}
-
-#nav-link-container .nav-link-submenu > li > a, #nav-link-container .nav-link-submenu > li > button :hover {
-    padding: 10px !important;
-}
-
-#nav-link-container .dropdown {
-    margin-left: 0px !important;
-}
-
-#nav-link-container .dropdown a svg {
-    margin-right: 7px !important;
-}
-
-#nav-link-container .nav-link-submenu {
-    min-width: 225px !important;
-    top: 35px !important;
-}
-
-.nav-link-submenu {
-    margin-left: -24px !important;
-    margin-top: -1px !important;
-}
-
-span.menu-title {
-    padding: 10px 15px !important;
-    border-radius: 5px !important;
-}
-
 //.group-info .group-details-button button:first-child {
 //    background: #78B657;
 //    color: white;
@@ -1117,11 +995,6 @@ nav.post-controls .actions .double-button:hover button {
 
 .table-heading {
     font-size: large;
-}
-
-body.category-image-critiques #new-create-topic.btn,
-body.category-image-showcase #new-create-topic.btn {
-    display: none;
 }
 
 // Temp for banner box issues

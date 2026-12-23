@@ -3,14 +3,6 @@
 //    margin-bottom: 20px;
 //}
 
-//#nav-link-container .nav-link-submenu>li>a, #nav-link-container .nav-link-submenu>li>button :hover {
-//    margin-left: 9px !important;
-//}
-
-//#nav-link-container a svg {
-//    padding: 0px 10px !important;
-//}
-
 .d-header .icons .chat-header-icon {
     display: none;
 }
@@ -40,18 +32,6 @@ body:not([class*='category-']) .list-controls .container #create-topic {
 
 body.tags-page #create-topic {
     display: block;
-}
-
-#nav-link-container .dropdown a .menu-title svg {
-    top: 2px !important;
-}
-
-#nav-link-container .dropdown:hover .nav-link-submenu button, #nav-link-container .dropdown:hover .nav-link-submenu a, #nav-link-container .dropdown:hover .nav-link-submenu li {
-    padding-left: 10px !important;
-}
-
-#nav-link-container .dropdown a svg {
-    margin-right: 0px !important;
 }
 
 html:not(.anon) #topic-progress-wrapper:not(.docked) {
@@ -123,11 +103,6 @@ html:not(.anon) #topic-progress-wrapper:not(.docked) {
     left: 20px;
 }
 
-#nav-link-container {
-    width: 0px !important;
-    margin-right: 15px !important;
-}
-
 .category-list-item, .subcategory-list-item {
     border-left: none;
 }
@@ -151,10 +126,6 @@ html:not(.anon) #topic-progress-wrapper:not(.docked) {
 
 .alert .close {
     top: -11px;
-}
-
-.b-header #brand-logo {
-    padding-top: 8px;
 }
 
 .d-header #site-logo {
@@ -192,10 +163,6 @@ html:not(.anon) #topic-progress-wrapper:not(.docked) {
     display: none;
 }
 
-#new-create-topic {
-	padding-right: 5px;
-}
-
 .category-list-item {
     border-color: #485769 !important;
 }
@@ -203,10 +170,6 @@ html:not(.anon) #topic-progress-wrapper:not(.docked) {
 // House Ads
 .house-creative.house-post-bottom {
     margin: 0px 10px 0px 10px;
-}
-
-.knowledge-base-nav .nav-toggle {
-    top: 47px;
 }
 
 .card-cloak {
@@ -232,25 +195,6 @@ html:not(.anon) #topic-progress-wrapper:not(.docked) {
 
 .mobile-file-upload .btn {
     padding: 2px 12px;
-}
-
-span.menu-title {
-    padding: 6px !important;
-    //padding-right: 8px !important;
-}
-
-#nav-link-container .nav-link-submenu    {
-    left: -100px !important;
-    top: 45px !important;
-}
-
-#nav-link-container {
-    left: -9% !important;
-    width: 12px !important;
-}
-
-#nav-link-container > li {
-    margin-left: 25px;
 }
 
 #suggested-topics-title {
