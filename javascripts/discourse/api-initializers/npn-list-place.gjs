@@ -16,6 +16,11 @@ import { apiInitializer } from "discourse/lib/api";
 //
 // This puts the width back, and then goes to the place in the list. Both happen
 // before the browser draws anything, so nothing is seen to move.
+//
+// WHEN THIS CAN GO: once a list that goes away in Topic List Thumbnails leaves the
+// width alone that another list still uses. That's attachResizeObserver in its
+// masonry styles. To check, take this file out on a test copy, open a topic from far
+// down Latest at the width of a phone, and go Back.
 
 const LIST = ".topic-list.topic-thumbnails-masonry";
 const PLACE = Symbol("npn-list-place");
