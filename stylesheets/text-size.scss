@@ -259,3 +259,27 @@
     }
   }
 }
+
+// With more columns, the component places each card by a height that it works out
+// beforehand, so a card can't grow. Instead, the words get more of its width. The
+// time and the photo of the last member stood in a column of at least 5.5em, a rule
+// for Discourse's plain lists, and need less than half of that. There is also a little
+// less empty room above and below the words. So larger words fit where the smaller
+// ones did, and the photographs keep their size.
+@media not ((pointer: coarse) and (width < 37.5rem)) {
+  html .topic-thumbnails-masonry .topic-list-item {
+    .main-link,
+    .activity,
+    .created.filter-created {
+      padding-block: 6px;
+    }
+
+    .posters {
+      padding-bottom: 6px;
+    }
+
+    .activity {
+      min-width: 0;
+    }
+  }
+}
