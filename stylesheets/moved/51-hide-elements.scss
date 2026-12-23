@@ -57,12 +57,15 @@ body:not(.admin-interface) {
   }
 }
 
-.trust_level_0 #discourse-lightbox > div > div.d-lightbox__footer > div.d-lightbox__footer-buttons > button.d-lightbox__download-button.btn-flat.btn.no-text.btn-icon,
-.trust_level_1 #discourse-lightbox > div > div.d-lightbox__footer > div.d-lightbox__footer-buttons > button.d-lightbox__download-button.btn-flat.btn.no-text.btn-icon,
-.anon .mfp-bottom-bar,
-.trust_level_0 .mfp-bottom-bar,
-.trust_level_1 .mfp-bottom-bar {
-  display: none !important; /* Hide lightbox download button and image name */
+/* Guests, and members at trust levels 0 and 1, don't get the Download and
+   Original image buttons in the full-size photo viewer. The member who posted a
+   photograph keeps them for their own. The two marks on the page come from
+   api-initializers/npn-photo-viewer.gjs. */
+.npn-no-photo-saving:not(.npn-own-photo) .pswp {
+  .pswp__button--download-image,
+  .pswp__button--original-image {
+    display: none !important; /* The viewer sets its own display on them. */
+  }
 }
 
 body:not(.staff) {
