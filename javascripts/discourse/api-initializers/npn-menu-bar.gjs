@@ -1,4 +1,5 @@
 import { apiInitializer } from "discourse/lib/api";
+import oldComponentIsOn from "../lib/old-component";
 
 // NPN header menu fix, version 2 (Dec 21, 2026).
 //
@@ -82,8 +83,7 @@ const STYLES = `
 `;
 
 export default apiInitializer((api) => {
-  // Wait while the forum still runs the old component 342.
-  if (document.querySelector('[data-theme-id="342"]')) {
+  if (oldComponentIsOn(342)) {
     return;
   }
 
