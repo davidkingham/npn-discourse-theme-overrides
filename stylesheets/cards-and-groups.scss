@@ -81,9 +81,9 @@
   padding: 14px 26px;
   border: none;
   border-radius: 8px;
-  background: #6f7f73;
+  background: var(--tertiary);
   box-shadow: 0 3px 10px rgb(0 0 0 / 0.12);
-  color: #fff;
+  color: var(--npn-button-text);
   font-weight: 600;
   font-size: 15px;
   transition: all 0.15s ease;
@@ -95,14 +95,14 @@
   }
 
   .d-icon-user-plus {
-    color: #fff !important;
+    color: var(--npn-button-text) !important;
   }
 
   // Under the mouse it gets darker and lifts a little.
   &:hover {
-    background: #5c6d62;
+    background: var(--npn-button-green);
     box-shadow: 0 6px 16px rgb(0 0 0 / 0.16);
-    color: #fff;
+    color: var(--npn-button-text);
     transform: translateY(-1px);
   }
 }

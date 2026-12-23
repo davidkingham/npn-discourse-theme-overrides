@@ -11,12 +11,12 @@
 // thin grey border.
 .btn-primary {
   border: 1px solid var(--primary-600);
-  color: #fff;
+  color: var(--npn-button-text);
   font-weight: 600;
 
   .d-icon {
-    color: #fff;
-    fill: #fff;
+    color: var(--npn-button-text);
+    fill: var(--npn-button-text);
   }
 }
 
@@ -28,32 +28,24 @@
 // New Topic, for example on Categories
 // ---------------------------------------------------------------------------
 
-:root {
-  --npn-new-topic-green: color-mix(in srgb, var(--tertiary) 86%, #000);
-}
-
 // The same green as Create Post in the header. The arrow beside it, which opens
 // your drafts, is the other half of the same button.
 #create-topic,
 .topic-drafts-menu-trigger {
-  border: 1px solid var(--npn-new-topic-green);
-  background: var(--npn-new-topic-green) !important;
+  border: 1px solid var(--npn-button-green);
+  background: var(--npn-button-green) !important;
 
   &:hover,
   &:active {
-    background: color-mix(
-      in srgb,
-      var(--npn-new-topic-green) 85%,
-      #000
-    ) !important;
+    background: var(--npn-button-green-hover) !important;
   }
 }
 
 // Its words and icon stay white, also under the mouse.
 #create-topic > span,
 #create-topic .d-icon {
-  color: #fff !important;
-  fill: #fff !important;
+  color: var(--npn-button-text) !important;
+  fill: var(--npn-button-text) !important;
 }
 
 // It's not on the front page or the other lists of all topics. Create Post in the

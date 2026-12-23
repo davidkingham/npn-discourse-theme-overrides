@@ -184,7 +184,7 @@ td.topics > div:nth-child(1) {
   .category-list-item {
     margin: 0 !important;
     padding: 0;
-    border-color: #485769 !important;
+    border-color: var(--npn-category-line) !important;
     border-bottom: none !important;
     border-left: none;
 

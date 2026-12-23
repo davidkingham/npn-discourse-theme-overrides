@@ -5,19 +5,19 @@
 html.npn-admin-account {
   // A red line along the bottom of the header.
   .d-header {
-    box-shadow: inset 0 -4px 0 #c62828;
+    box-shadow: inset 0 -4px 0 var(--npn-admin-red);
   }
 
   // A red ring around your photo at the top right.
   .d-header .current-user .avatar {
-    outline: 3px solid #c62828;
+    outline: 3px solid var(--npn-admin-red);
     outline-offset: 1px;
   }
 
   // A red bar across the top of the editor that says who you're posting as.
   #reply-control:is(.open, .draft)::before {
     padding: 4px 0;
-    background: #c62828;
+    background: var(--npn-admin-red);
     color: #fff;
     content: "Posting as #{$admin_account}";
     font-weight: bold;

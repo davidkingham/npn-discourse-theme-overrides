@@ -144,7 +144,7 @@ html.anon {
   .top-level-links .custom-header-link {
     border: 1px solid var(--primary-600);
     background: var(--primary-500) !important;
-    color: #fff;
+    color: var(--npn-button-text);
     font-weight: 600;
   }
 }
@@ -208,7 +208,7 @@ html.anon {
     > .custom-header-link-title,
     > .custom-header-link-icon .d-icon,
     > .custom-header-link-caret .d-icon {
-      color: #fff;
+      color: var(--npn-button-text);
     }
   }
 }

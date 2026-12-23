@@ -99,16 +99,12 @@ html.anon .list-controls .nav > li:nth-child(3) {
 // The blue marks for new and unread
 // ---------------------------------------------------------------------------
 
-:root {
-  --notification-accent: #4d9cc6;
-}
-
 // The number of posts you haven't read. White on the plain blue is hard to read, so
 // it gets the darker one.
 .badge-notification.unread-posts,
 .badge-notification.new-posts {
   border-radius: 999px;
-  background: color-mix(in srgb, var(--notification-accent) 75%, #000);
+  background: var(--npn-new-blue-dark);
   box-shadow: 0 2px 6px rgb(0 0 0 / 0.28);
   color: #fff;
   font-weight: 800;
@@ -121,7 +117,7 @@ html.anon .list-controls .nav > li:nth-child(3) {
 
 // The dot beside a topic you haven't opened yet.
 .badge-notification.new-topic::before {
-  background: var(--notification-accent) !important;
+  background: var(--npn-new-blue) !important;
 }
 
 // The words "2 unread" and "1 new" in the rows on Categories. They have no blue
