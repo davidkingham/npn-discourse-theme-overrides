@@ -203,7 +203,8 @@ pre > code {
   content: "\29BF\FE0E";
 }
 
-// Posts by moderators have a colored background. This gives it round corners.
+// An admin or moderator can give a post the staff color, a colored background. This
+// gives it round corners. (Not seen during the cleanup of December 2026.)
 .moderator .regular > .cooked {
   border-radius: 10px;
 }
@@ -271,6 +272,7 @@ nav.post-controls .actions button:active {
 }
 
 @include viewport.until(sm) {
+  // (Not seen during the cleanup of December 2026.)
   .topic-navigation .topic-navigation-outlet .topic-next-button {
     display: none;
   }

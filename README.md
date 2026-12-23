@@ -11,7 +11,9 @@ are components of their own. This one only adjusts them.
 ## Where to find things
 
 Each file says at the top what's in it, and each group of rules has a comment that
-says what it does and where you see it.
+says what it does and where you see it. A few end with "Not seen during the cleanup of
+December 2026". Discourse still has the part that they're for, but it didn't come up
+on the copy of the forum, so I couldn't prove that they're needed or not.
 
 **The styles** are in `stylesheets/`:
 

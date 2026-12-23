@@ -193,6 +193,8 @@ td.topics > div:nth-child(1) {
     }
   }
 
+  // The same for a category inside another. (Not seen during the cleanup of December
+  // 2026.)
   .subcategory-list-item {
     border-left: none;
   }
@@ -223,7 +225,8 @@ td.topics > div:nth-child(1) {
   }
 }
 
-// Where you choose a tag, the number of topics that have it isn't shown.
+// Where you choose a tag, the number of topics that have it isn't shown. (Not seen
+// during the cleanup of December 2026.)
 .select-kit:is(.tag-chooser, .mini-tag-chooser, .tag-drop)
   .select-kit-row
   .discourse-tag-count {

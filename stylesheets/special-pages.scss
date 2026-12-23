@@ -71,7 +71,7 @@ body:has(.authorize-api-key) {
 }
 
 // Members can pick a theme in their preferences. The ones that are for testing only
-// show to admins and moderators.
+// show to admins and moderators. (Not seen during the cleanup of December 2026.)
 body:not(.staff) .user-preferences .select-kit-row:is(
     [data-name="Admin"],
     [data-name="Test"],

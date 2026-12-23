@@ -105,6 +105,7 @@ input:is(
 }
 
 // On phones, the cross that closes a notice sits a little higher, in its corner.
+// (Not seen during the cleanup of December 2026.)
 @include viewport.until(sm) {
   .alert .close {
     top: -11px;
