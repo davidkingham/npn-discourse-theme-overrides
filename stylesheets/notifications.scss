@@ -1,0 +1,38 @@
+// Notifications: the lists behind your photo at the top right, and the page with
+// all your notifications.
+
+// Unread, or waiting for you: a pale green background and a green bar at the left.
+.user-menu .quick-access-panel,
+.user-notifications-list {
+  li:is(.unread, .pending) {
+    background-color: color-mix(in srgb, var(--tertiary) 14%, var(--secondary));
+    box-shadow: inset 3px 0 0 var(--tertiary);
+  }
+
+  // Read: the whole row is faded, so the unread ones stand out.
+  li:not(.unread):not(.pending) {
+    opacity: 0.55;
+    transition: opacity 0.15s ease;
+
+    .item-label {
+      color: var(--primary-medium);
+      font-weight: 400;
+    }
+
+    // It comes back to full strength under the mouse or with the keyboard.
+    &:hover,
+    &:focus-within {
+      opacity: 1;
+    }
+  }
+}
+
+// The account menu and the bookmarks have no read or unread rows. Without this,
+// everything in them would be faded.
+.user-menu :is(#quick-access-profile, #quick-access-bookmarks) li:not(.unread) {
+  opacity: 1;
+
+  .item-label {
+    color: var(--primary);
+  }
+}

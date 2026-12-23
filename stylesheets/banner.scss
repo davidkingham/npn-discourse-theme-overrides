@@ -1,0 +1,43 @@
+@use "lib/viewport";
+
+// The site banner. There's none at the moment. It shows when an admin or a
+// moderator opens a topic's wrench menu and picks Make Banner Topic, and then it's
+// at the top of every page until each member closes it. These rules are for that day.
+
+#banner {
+  overflow: auto;
+  max-height: 250px; // A long one scrolls.
+  padding: 20px !important;
+  border: 1px solid var(--tertiary);
+  border-radius: 10px;
+  background-color: var(--primary-very-low) !important;
+  line-height: 1.5;
+
+  @include viewport.from(sm) {
+    font-size: 1.111em; // the same as posts
+  }
+
+  @include viewport.until(sm) {
+    font-size: 1em;
+  }
+
+  // The cross that closes it.
+  .close .d-icon {
+    margin-top: 5px;
+    background: var(--primary-low);
+    color: var(--tertiary);
+  }
+}
+
+#banner-content > h1 {
+  color: var(--tertiary);
+}
+
+#banner-content > h2 {
+  color: var(--primary);
+}
+
+// Visitors who aren't signed in don't get it.
+.anon #banner {
+  display: none;
+}
