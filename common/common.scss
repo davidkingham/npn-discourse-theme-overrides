@@ -22,3 +22,41 @@ a.mention-group:hover {
 .cooked a:not(.linkify-word):not(.mention):not(.mention-group):hover {
   color: var(--d-hover-link-color);
 }
+
+// The "Notification Contrast" component fades every row of the user menu that
+// isn't unread. The account menu and the bookmarks have no read or unread rows,
+// so there it only makes the whole list too pale to read.
+.user-menu #quick-access-profile li:not(.unread),
+.user-menu #quick-access-bookmarks li:not(.unread) {
+  opacity: 1;
+
+  .item-label {
+    color: var(--primary);
+  }
+}
+
+// Core gives tags in the scrolled topic's title bar a plain pale background,
+// but Tag Icons keeps their white text (editors-pick, weekly-challenge). Keep
+// the tag's own color behind it.
+.d-header .extra-info-wrapper .discourse-tag--tag-icons-style.box {
+  background-color: var(--color1, var(--header_primary-low));
+}
+
+// The "New Global - Merge" component gives the Create Post button and the
+// heading of the Create Post menu a grey background with !important. On a phone
+// the button is only a pencil, so it looks switched off next to its green half,
+// and the menu's green heading can't be read on the grey.
+.mobile-view {
+  #create-topic,
+  .custom-header-links .top-level-links .custom-header-link {
+    background: var(--tertiary) !important;
+  }
+
+  .custom-header-links .top-level-links .custom-header-link {
+    > .custom-header-link-title,
+    > .custom-header-link-icon .d-icon,
+    > .custom-header-link-caret .d-icon {
+      color: #fff;
+    }
+  }
+}
