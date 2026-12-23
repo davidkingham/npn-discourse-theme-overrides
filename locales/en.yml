@@ -1,0 +1,17 @@
+en:
+  create_post:
+    button: "Create Post"
+    image:
+      title: "Image for Critique"
+      about: "One photograph, with the feedback you ask for."
+    project:
+      title: "Project for Critique"
+      about: "A body of work: the sequence, the edit, how it’s presented."
+    weekly_challenge:
+      title: "Weekly Challenge"
+      about: "Your take on this week’s theme."
+      this_week: "This week: %{title}"
+      none: "No challenge this week"
+    discussion:
+      title: "Start a Discussion"
+      about: "Share ideas or ask for advice."

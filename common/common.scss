@@ -1,3 +1,5 @@
+@use "create-post";
+
 a.mention,
 a.mention-group {
   background: var(--mention-bg);

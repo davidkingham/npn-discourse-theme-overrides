@@ -2,5 +2,15 @@
   "name": "NPN Theme Overrides",
   "about_url": "https://github.com/davidkingham/npn-discourse-theme-overrides",
   "license_url": "https://opensource.org/licenses/MIT",
-  "component": true
+  "component": true,
+  "modifiers": {
+    "svg_icons": [
+      "fal-plus",
+      "fal-chevron-down",
+      "fal-comment-pen",
+      "fal-images",
+      "fal-calendar-week",
+      "fal-comments"
+    ]
+  }
 }
