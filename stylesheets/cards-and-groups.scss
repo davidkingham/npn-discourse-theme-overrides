@@ -1,0 +1,108 @@
+// The small card that opens when you press someone's photo or name, the same for a
+// group, the member badges on photos, and the pages of groups.
+
+// ---------------------------------------------------------------------------
+// The cards
+// ---------------------------------------------------------------------------
+
+.user-card,
+.group-card {
+  border-radius: 10px;
+
+  // A shade lighter than the page.
+  .card-content {
+    border-radius: 10px;
+    background: var(--primary-very-low);
+  }
+
+  .first-row .usercard-controls button {
+    border-radius: 5px;
+  }
+}
+
+// The buttons on a card, like Message and Follow, are all at least this wide.
+.usercard-controls button {
+  min-width: 120px !important;
+}
+
+// A card opens on top of everything else on the page, and so does the dark layer
+// that phones put behind it.
+#user-card,
+#group-card,
+.card-cloak {
+  z-index: 1000;
+}
+
+// ---------------------------------------------------------------------------
+// The small round badge on a member's photo, which shows their group
+// ---------------------------------------------------------------------------
+
+// It isn't shown on photos in topics, in topic lists and on someone's own page...
+.topic-avatar .avatar-flair.rounded,
+.avatar-flair-preview .avatar-flair.rounded,
+.collapsed-info .user-profile-avatar .avatar-flair.rounded,
+.user-image .avatar-flair.rounded,
+.latest-topic-list-item .avatar-flair.rounded {
+  display: none;
+}
+
+// ...and where it does show, like on the card, it sits at the photo's lower right.
+.avatar-flair.rounded {
+  right: 0 !important;
+}
+
+.user-card-avatar .avatar-flair.rounded {
+  top: 82px;
+}
+
+// ---------------------------------------------------------------------------
+// Groups
+// ---------------------------------------------------------------------------
+
+// The boxes on the Groups page.
+.groups-boxes .group-box .group-box-inner {
+  background: var(--secondary);
+}
+
+// Bigger buttons on a group's page.
+.group-details-button .btn {
+  padding: 12px 24px;
+  border-radius: 3px;
+}
+
+// The button to join a group, for example a regional chapter. It's bigger and
+// greener than other buttons, with room under it, because it's what a visitor to
+// that page came for.
+.group-membership-button {
+  margin-bottom: 24px;
+}
+
+.group-index-join {
+  padding: 14px 26px;
+  border: none;
+  border-radius: 8px;
+  background: var(--tertiary);
+  box-shadow: 0 3px 10px rgb(0 0 0 / 0.12);
+  color: var(--npn-button-text);
+  font-weight: 600;
+  font-size: 15px;
+  transition: all 0.15s ease;
+
+  svg {
+    width: 18px;
+    height: 18px;
+    margin-right: 6px;
+  }
+
+  .d-icon-user-plus {
+    color: var(--npn-button-text) !important;
+  }
+
+  // Under the mouse it gets darker and lifts a little.
+  &:hover {
+    background: var(--npn-button-green);
+    box-shadow: 0 6px 16px rgb(0 0 0 / 0.16);
+    color: var(--npn-button-text);
+    transform: translateY(-1px);
+  }
+}

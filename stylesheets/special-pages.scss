@@ -1,0 +1,95 @@
+// Pages that look different from the rest of the forum, and parts that some people
+// don't get to see.
+
+// ---------------------------------------------------------------------------
+// The page where the NPN app asks for access to someone's account
+// ---------------------------------------------------------------------------
+
+// That page has one job, so everything around it goes: the menus, the header, the
+// banners, the footer and the bar at the bottom.
+body:has(.authorize-api-key) {
+  .header-submenus,
+  .d-header-wrap,
+  .d-tab-bar,
+  .welcome-link-banner-connector,
+  .welcome-link-banner-connectors,
+  .above-footer-outlet,
+  .below-footer-outlet,
+  .set-location-prompt {
+    display: none !important;
+  }
+
+  // The bar at the bottom keeps some room free, and the header leaves a gap at the
+  // top. Neither is there any more.
+  #main-outlet {
+    margin-bottom: 0 !important;
+    padding-top: 2em;
+  }
+}
+
+// ---------------------------------------------------------------------------
+// The published page about joining NPN, for people who can't see Image Critiques. Its
+// address ends in /pub/image-critiques-join-npn, and that name is on the page.
+// ---------------------------------------------------------------------------
+
+.published-page.image-critiques-join-npn {
+  // The link that comes second in a line becomes a big green button.
+  a:nth-child(2) {
+    padding: 20px 40px;
+    border-radius: 10px;
+    background: var(--tertiary);
+    color: var(--primary-very-low);
+
+    &:hover {
+      background: var(--primary-high);
+    }
+  }
+
+  h2 {
+    margin-top: 60px;
+  }
+
+  // Without the logo, and without who wrote it.
+  .published-page-logo,
+  .published-page-author {
+    display: none;
+  }
+
+  .published-page-content-wrapper {
+    margin-top: 0;
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Parts that some people don't get
+// ---------------------------------------------------------------------------
+
+// Visitors who aren't signed in don't get the tabs above the list of members, like
+// Member Map.
+.anon .users-nav ul {
+  display: none;
+}
+
+// Members can pick a theme in their preferences. The ones that are for testing only
+// show to admins and moderators. (Not seen during the cleanup of December 2026.)
+body:not(.staff) .user-preferences .select-kit-row:is(
+    [data-name="Admin"],
+    [data-name="Test"],
+    [data-name="No Styling"],
+    [data-name="z(Do Not Use)"]
+  ) {
+  display: none;
+}
+
+// ---------------------------------------------------------------------------
+// The admin
+// ---------------------------------------------------------------------------
+
+// A few settings open a window where you fill in a list, for example the colors of
+// events. The icons on the buttons there are pale, since the buttons are green or red.
+.d-modal.json-schema-editor-modal .je-ready {
+  button .d-icon,
+  .json-editor-btn-add .d-icon {
+    color: var(--primary-very-low);
+  }
+}

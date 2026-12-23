@@ -1,0 +1,27 @@
+@use "lib/viewport";
+
+// Photographs that open full size when you press them.
+
+// Under the mouse, Discourse shows a strip at the bottom of the photograph with an
+// icon, its name and its size. The icon is pale, so it can be seen on the strip.
+.lightbox .meta .d-icon-far-image {
+  color: var(--primary-very-low) !important;
+}
+
+// Phones don't get that strip. It would cover part of the photograph.
+@include viewport.until(sm) {
+  .lightbox .meta {
+    display: none !important;
+  }
+}
+
+// Visitors, and members at trust levels 0 and 1, don't get the Download and
+// Original image buttons in the full-size viewer. The member who posted a
+// photograph keeps them for their own. The script npn-photo-viewer puts the two
+// marks on the page that this looks for.
+.npn-no-photo-saving:not(.npn-own-photo) .pswp {
+  .pswp__button--download-image,
+  .pswp__button--original-image {
+    display: none !important; // The viewer sets its own display on them.
+  }
+}

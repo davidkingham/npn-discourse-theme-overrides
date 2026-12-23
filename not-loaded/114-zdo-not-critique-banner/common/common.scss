@@ -1,0 +1,28 @@
+.image-gallery-banner {
+    position: relative;
+    margin: 0px;
+    width: 100%;
+    background: #357778;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1em;
+    display: none;
+}
+
+.image-gallery {
+    font-size: 1.2em;
+    color: white;
+    margin: 10px;
+    margin-left: 20px;
+}
+
+[class*="image-showcase"] {
+    .image-gallery-banner {
+        display: flex;
+    }
+}
+
+.category-header .image-gallery-banner {
+    display: none;
+}
+
