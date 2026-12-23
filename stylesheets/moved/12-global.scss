@@ -335,26 +335,6 @@ div[class^=category-title-header] {
     margin-bottom: -30px;
 }
 
-.d-lightbox__main-image {
-    max-width: 90%;
-    max-height: 95%;
-}
-
-.d-lightbox__footer {
-    margin-left: 20px;
-}
-
-.d-lightbox .btn-flat .d-icon, .d-lightbox .json-editor-btn-collapse .d-icon {
-    color: whitesmoke;
-}
-
-
-
-.d-lightbox__backdrop {
-    background-image: none;
-    filter: none;
-}
-
 //.categories-list .category .category-description {
 //    float: left;
 //}
@@ -652,29 +632,6 @@ input[type="text"], input[type="password"], input[type="datetime"], input[type="
 
 
 
-.mfp-zoom-in.mfp-ready.mfp-bg {
-    opacity: 1;
-}
-
-
-
-body.category-image-critiques-avian-critiques .mfp-bottom-bar,
-body.category-image-critiques-flora-critiques .mfp-bottom-bar,
-body.category-image-critiques-human-fauna-critiques .mfp-bottom-bar,
-body.category-image-critiques-landscape-critiques .mfp-bottom-bar,
-body.category-image-critiques-macro-critiques .mfp-bottom-bar,
-body.category-image-critiques-non-nature-critiques .mfp-bottom-bar,
-body.category-image-critiques-wildlife-critiques .mfp-bottom-bar,
-body.category-image-critiques-weekly-challenge .mfp-bottom-bar {
-    display: block;
-}
-
-//.mfp-title {
-//	color: transparent;
-//	text-align: right;
-//	padding-right: 0px;
-//}
-    
 .map-location > span:nth-child(2) {
     padding-right: 10px;
 }
@@ -686,10 +643,6 @@ body.category-image-critiques-weekly-challenge .mfp-bottom-bar {
 .tlp-featured-topics.has-topics .topics .featured-details {
 	border-radius: 10px;
 }
-
-//.mfp-counter {
-//    padding-top: 20px;
-//}
 
 .top-menu .d-icon {
     margin-right: 7px;
@@ -817,11 +770,6 @@ div.topic-header-grid .badge-wrapper .badge-category .d-icon {
 //    padding-top: 10px;
 //}
 
-//.discourse-no-touch a.lightbox {
-//    margin-bottom: 10px;
-//    margin-top: 10px;
-//}
-
 .category-icon {
     margin-right: 7px !important;
 }
@@ -886,10 +834,6 @@ div.topic-header-grid .badge-wrapper .badge-category .d-icon {
 //    font-style: italic;
 //}
 
-//.mfp-counter {
-//    margin-top: 20px;
-//}
-
 body.category-marketplace-workshops .topic-thumbnail>a>.thumbnail, 
 body.category-marketplace-partner-discounts .topic-thumbnail>a>.thumbnail,
 body.category-marketplace-partner-products .topic-thumbnail>a>.thumbnail,
@@ -932,14 +876,6 @@ body.category-classifieds .topic-thumbnail>a>.thumbnail {
 
 .category-heading {
     display: none;
-}
-
-.mfp-wrap {
-  z-index: 1000000001; //to bring the lightbox above the chat
-}
-
-.mfp-zoom-in.mfp-ready.mfp-bg {
-  z-index: 1000000000; //to bring the lightbox above the chat
 }
 
 .search-page .banner-box {
