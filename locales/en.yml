@@ -1,5 +1,8 @@
 en:
   ideas_for_critique: "Ideas for Critique"
+  dropped_connection:
+    try_again: "The connection dropped while this was being sent. Your words are still here. When you’re back online, press “%{button}” again."
+    already_posted: "What you sent before the connection dropped did get through, and it’s posted. The changes you’ve made since aren’t in it. To add them, copy them from here and edit that post."
   create_post:
     button: "Create Post"
     image:

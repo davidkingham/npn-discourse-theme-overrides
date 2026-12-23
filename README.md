@@ -51,13 +51,16 @@ The rest come from the forum's color settings for light and dark mode.
 | `npn-light-bulb.gjs` | Adds the light bulb to the editor |
 | `npn-composer-title.gjs` | Puts the cursor in the title of a new topic |
 | `npn-admin-account.gjs` | Notices when you're signed in as the site's own admin account |
+| `npn-dropped-connection.gjs` | Keeps what a member wrote when the connection drops as they press Reply. Its two helpers are in `lib/`. |
+| `npn-draft-after-a-drop.gjs` | Stops a false "Draft is being edited in another window" after that |
 | `npn-icon-retry.gjs` | Asks for the icons again when they didn't load |
 | `npn-footer-icon.gjs` | Draws the Instagram icon in the footer |
 
 If one of them breaks after a Discourse update, the others and the forum carry on,
 and admins see a notice at the top of the page.
 
-**The words** on the Create Post menu and the light bulb are in `locales/en.yml`.
+**The words** on the Create Post menu and the light bulb, and the message after a dropped
+connection, are in `locales/en.yml`.
 
 **Two settings** are on the component's page in the forum's admin: `create_post_menu`
 turns the Create Post menu on, and `admin_account` is the username that gets the red
