@@ -114,6 +114,12 @@
     font-size: min(1em, 16px);
   }
 
+  // The title of the topic is on a line with no room for larger letters. They would
+  // lose the tails of g, p and y.
+  .d-header .extra-info-wrapper {
+    font-size-adjust: none;
+  }
+
   // The bar at the bottom, from the component "Discourse Tab Bar". Its words grow
   // as far as all six fit beside each other.
   .d-tab-bar {
