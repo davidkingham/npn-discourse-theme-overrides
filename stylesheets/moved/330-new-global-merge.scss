@@ -188,10 +188,6 @@ body.navigation-topics #create-topic {
     border: 1px solid var(--primary-medium) !important;
 }
 
-.badge-wrapper.none {
-    color: var(--tertiary);
-}
-
 //.topic-thumbnails-grid .activity, .topic-thumbnails-grid .main-link, .topic-thumbnails-grid .posters, .topic-thumbnails-masonry .activity, .topic-thumbnails-masonry .main-link, .topic-thumbnails-masonry .posters {
 //    background-color: var(--primary-very-low) !important;
 //}
@@ -201,13 +197,6 @@ body.navigation-topics #create-topic {
     border: 1px solid var(--primary-low) !important;
 }
 
-.tlp-featured-topics.has-topics .topics .tlp-featured-topic .featured-details img.thumbnail {
-     border: 1px solid var(--primary-medium);
-}
-
-.tiles-style .tiles-grid-item {
-    border: 1px solid var(--primary-medium);
-}
 .small-action.topic-post-visited .topic-post-visited-line .topic-post-visited-message {
     color: var(--tertiary);
 }
@@ -236,10 +225,6 @@ body.navigation-topics #create-topic {
     color: var(--primary-very-low) !important;
 }
  
-.tiles-style .tiles-grid-item:hover {
-    background: var(--primary-very-low) !important;
-}
-
 .topic-next-button .d-icon-chevron-right {
     color: var(--secondary) !important;
 }
@@ -250,10 +235,6 @@ body.navigation-topics #create-topic {
 
 .move-up button .d-icon-chevron-up {
     color: var(--primary-very-low) !important;
-}
-
-.tiles-style .topic-title a.title {
-    color: var(--primary) !important;
 }
 
 .fa-secondary {
@@ -272,25 +253,7 @@ body.navigation-topics #create-topic {
   padding-left: 20px !important;
   
 }
-/* Featured image tweaks */
-.tlp-featured-topics.has-topics .topics {
-  .tlp-featured-topic.show-details .featured-details .content a,
-  .tlp-featured-topic.show-details .featured-details .content {
-    color: var(--primary);
-  }
-}
-.featured-title {
-    color: var(--primary);
-    font-family: Merriweather, sans-serif;
-}
 
-.featured-details {
-    color: var(--tertiary);
-    font-family: Muli, sans-serif;
-}
-
-
- 
 .category-title-header {
     background-color: var(--primary-200) !important;
 }
@@ -412,19 +375,11 @@ p > code, li > code, pre > code {
     color: var(--primary-medium);
 }
 
-.tiles-grid-item {
-    background: var(--secondary);
-}
-
 #banner {
     background-color: var(--primary-very-low) !important;
 }
 
 
-
-.badge-wrapper .badge-category .d-icon {
-    color: var(--primary-very-high);
-}
 
 .top-menu .d-icon {
     opacity: 10 !important;

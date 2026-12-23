@@ -106,19 +106,13 @@
 }
 
 
-//.topic-list .topic-list-data:last-of-type {
-//    display: none;
-//}
-
 // border radius for thumbnails
-.topic-list-item .author,
 .topic-thumbnails-masonry .topic-list-item,
 .topic-list .topic-list-data:first-of-type,
 .topic-thumbnails-grid.topic-list .posters, .topic-thumbnails-masonry.topic-list .posters {
 	border-radius: 10px;
 }
 
-.topic-thumbnails-list .topic-list-thumbnail.landscape .main-thumbnail, .topic-thumbnails-grid .topic-list-thumbnail.landscape .main-thumbnail, .topic-thumbnails-masonry .topic-list-thumbnail.landscape .main-thumbnail, .topic-thumbnails-minimal .topic-list-thumbnail.landscape .main-thumbnail, .topic-thumbnails-blog-style-grid .topic-list-thumbnail.landscape .main-thumbnail,
 .topic-thumbnails-grid .topic-list-thumbnail, .topic-thumbnails-masonry .topic-list-thumbnail {
 	border-radius: 9.3px 9.3px 0px 0px;
 }
@@ -159,20 +153,12 @@ td, th {
 //    text-decoration: underline;
 //}
 
-//.topic-list-item .author {
-//    background-color: transparent !important;
-//}
-
 //#create-topic {
 //    display: none;
 //}
 
 //.custom-header-links {
 //    display: none;
-//}
-
-//.featured-tiles>div:not(:empty)::before {
-//    content: "Recent Editors' Picks - <a href='https://community.naturephotographers.network/tag/editors-pick?order=created'>See more...</a>" !important;
 //}
 
 .badge-category__wrapper .badge-category .d-icon {
@@ -211,29 +197,6 @@ td, th {
 .category-title-header {
     background-color: var(--primary-800) !important;
 }
-//.topic-list-item .author {
-//    background-color: var(--primary-very-low) !important;
-//}
-
-.topic-list-item .author {
-    background: var(--primary-very-low) !important;
-}
-
-body.category-discussions .topic-list-item .author,
-body.category-light-club .topic-list-item .author,
-body.category-npn-team-moderators .topic-list-item .author,
-body.category-npn-team-staff .topic-list-item .author,
-body.category-site-discussions .topic-list-item .author,
-body.category-site-discussions-site-feedback .topic-list-item .author,
-body.category-site-discussions-site-support .topic-list-item .author,
-body.category-site-discussions-site-tips .topic-list-item .author,
-body.category-site-discussions-announcements .topic-list-item .author,
-body.category-site-discussions-site-features .topic-list-item .author,
-body.category-site-discussions-regulars .topic-list-item .author,
-body.category-site-discussions-mentors .topic-list-item .author {
-    background: transparent !important;
-}
-
 
 div[class^=category-title-header] {
     border-bottom: 1px solid var(--primary-low);
@@ -476,10 +439,6 @@ div[class^="category-title-header"] {
   }
 }
 
-//.topic-thumbnails-list .topic-list-thumbnail.landscape .main-thumbnail, .topic-thumbnails-grid .topic-list-thumbnail.landscape .main-thumbnail, .topic-thumbnails-masonry .topic-list-thumbnail.landscape .main-thumbnail, .topic-thumbnails-minimal .topic-list-thumbnail.landscape .main-thumbnail {
-//    object-fit: fill !important; //stretches images to make them fit the thumbnail, not the best solution but the default of cover was making images with borders look weird
-//}
-
 aside.quote .title {
     border-radius: 0px 10px 0px 0px;
 }
@@ -535,23 +494,6 @@ input[type="text"], input[type="password"], input[type="datetime"], input[type="
 
 .category-list td.category {
 	border-left: 0
-}
-
-/* Featured image tweaks */
-//.tiles-style .tiles-grid-item {
-//    border-radius: 15px !important;
-//}
-
-.tlp-featured-topics.has-topics .topics .tlp-featured-topic {
-    padding-right: 12px !important;
-}
-
-.tlp-featured-topics.has-topics .topics {
-    overflow-x: auto !important;
-}
-
-.tlp-featured-topics.has-topics {
-    padding-bottom: 40px;
 }
 
 #user-card, #group-card {
@@ -636,14 +578,6 @@ input[type="text"], input[type="password"], input[type="datetime"], input[type="
     padding-right: 10px;
 }
 
-.tlp-featured-topics.has-topics .topics .tlp-featured-topic .featured-details img.thumbnail {
-	border-radius: 10px;
-}
-
-.tlp-featured-topics.has-topics .topics .featured-details {
-	border-radius: 10px;
-}
-
 .top-menu .d-icon {
     margin-right: 7px;
 }
@@ -659,44 +593,6 @@ div[class^="category-title-header"] .category-title-contents {
 
 .topic-list-item .discourse-tags .discourse-tag {
     margin-right: 0.5em;
-}
-
-.grid-item {
-    border-radius: 0px;
-    padding: 20px;
-}
-
-.grid {
-    border-top: 0px;
-    margin-top: 20px;
-}
-
-div.topic-title > div > div > a:nth-child(1) > img {
-    margin-top: 5px;
-}
-
-.tiles-grid {
-	border-top: none;
-}
-
-div.topic-header-grid .badge-wrapper .badge-category .d-icon {
-	width: 1em;
-	height: 1em;
-}
-
-.badge-wrapper .badge-category .d-icon {
-	width: .8em;
-	height: .8em;
-}
-
-.topic-category .badge-wrapper .badge-category .d-icon {
-	width: 1em;
-	height: 1em;
-}
-
-.latest-topic-list-item .badge-wrapper .badge-category .d-icon {
-	width: 1em;
-	height: 1em;
 }
 
 .topic-meta-data .names span.poster-icon img {
@@ -834,21 +730,6 @@ div.topic-header-grid .badge-wrapper .badge-category .d-icon {
 //    font-style: italic;
 //}
 
-body.category-marketplace-workshops .topic-thumbnail>a>.thumbnail, 
-body.category-marketplace-partner-discounts .topic-thumbnail>a>.thumbnail,
-body.category-marketplace-partner-products .topic-thumbnail>a>.thumbnail,
-body.category-learning-ama .topic-thumbnail>a>.thumbnail {
-    max-width:100px;
-    max-height:100px;
-}
-
-body.category-classifieds .topic-thumbnail>a>.thumbnail {
-    max-width:200px;
-    max-height:200px;
-}
-
-
-
 .banner-box .section-header .colored-line {
     width: 900px !important;
 }
@@ -900,11 +781,6 @@ body.category-classifieds .topic-thumbnail>a>.thumbnail {
 //}
 
 
-
-.featured-title {
-    font-family: Blinker;
-    font-size: 20px;
-}
 
 .avatar-flair.rounded {
     right: 0px !important;
