@@ -122,7 +122,11 @@ body.navigation-topics #create-topic {
 
 .badge-notification.unread-posts,
 .badge-notification.new-posts {
-  background: var(--notification-accent);
+  /* A darker shade of the same blue. White on the accent itself is hard to read
+     (3 to 1), and on this it's 5 to 1. The dot for a new topic has no text, so
+     it keeps the accent. The count of new topics used to be see-through as well,
+     which made it paler still. */
+  background: color-mix(in srgb, var(--notification-accent) 75%, #000);
   color: #ffffff;
   font-weight: 800;
 
@@ -137,8 +141,10 @@ body.navigation-topics #create-topic {
   font-weight: 900;
 }
 
-.badge-notification.new-posts {
-  opacity: 0.9;
+/* The words "2 unread" and "1 new" in the rows on Categories. They have no blue
+   behind them, and Discourse's pale grey was hard to read there (2.5 to 1). */
+.category-list .category__badges .badge-notification {
+  color: var(--primary-high);
 }
 
 .badge-notification.new-topic::before {
