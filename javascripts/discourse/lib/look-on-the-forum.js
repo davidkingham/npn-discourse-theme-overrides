@@ -15,6 +15,13 @@ export function sameTags(some, others) {
   return names(some).join() === names(others).join();
 }
 
+// Whether a post has the words that were sent. When a reply starts with a quote of the
+// whole post right above it, the forum takes that quote out by itself.
+export function hasWords(post, sentWords) {
+  const withoutQuote = sentWords.replace(/^\s*\[quote[^]+\[\/quote\]/i, "");
+  return sameWords(post.raw, sentWords) || sameWords(post.raw, withoutQuote);
+}
+
 // "ignoreUnsent" makes the request fail when there's no connection. Otherwise it would
 // never end, which is the very fault that this repairs. "timeout" does the same for a
 // connection that is too weak to answer.
@@ -26,6 +33,10 @@ export function ask(path, options) {
 // write "Thank you!" twice in one topic, so an older post with the same words doesn't
 // count. The clock of a phone or computer can be wrong, so the forum's own clock, which
 // comes with every answer, corrects it.
+//
+// A post that waits for a moderator isn't in these lists, so it isn't found. The member
+// then sends it again. Within five minutes the forum refuses the same words, and after
+// that the moderator sees them twice.
 export async function findSentPost(sent, username) {
   const name = encodeURIComponent(username);
   const readTopic = (id, end = "") =>
@@ -44,7 +55,7 @@ export async function findSentPost(sent, username) {
   const isSent = (post) =>
     post.username === username &&
     isNew(post) &&
-    sent.texts.some((text) => sameWords(text, post.raw));
+    sent.tries.some(({ raw }) => hasWords(post, raw));
 
   if (sent.topicId) {
     // The high number asks for the end of the topic.
