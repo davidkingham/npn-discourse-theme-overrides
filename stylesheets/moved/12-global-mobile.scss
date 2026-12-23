@@ -3,18 +3,8 @@
 //    margin-bottom: 20px;
 //}
 
-.d-header .icons .chat-header-icon {
-    display: none;
-}
-
-
-
 .btn-custom-header-dropdown-mobile .btn {
     margin-right: -20px;
-}
-
-.chat-composer__wrapper {
-    margin-bottom: 35px 
 }
 
 .custom-header-links .top-level-links .custom-header-link {
@@ -88,21 +78,6 @@ html:not(.anon) #topic-progress-wrapper:not(.docked) {
 }
 
 
-.mobile-file-upload::before {
-   content: none !important;
-}
-
-.topic-next-button-mobile {
-  .svg-icon, .svg-icon-title {
-    height: 1.65em;
-  }
-}
-
-.move-up {
-    bottom: 85px;
-    left: 20px;
-}
-
 .category-list-item, .subcategory-list-item {
     border-left: none;
 }
@@ -167,34 +142,8 @@ html:not(.anon) #topic-progress-wrapper:not(.docked) {
     border-color: #485769 !important;
 }
 
-// House Ads
-.house-creative.house-post-bottom {
-    margin: 0px 10px 0px 10px;
-}
-
 .card-cloak {
     z-index: 1000;
-}
-
-.banner-box {
-    margin-top: 10px;
-}
-
-.mobile-file-upload::before {
-    content: "Add Image";
-    position: relative;
-    //bottom: -6px;
-    left: -10px;
-    margin-left: 10px;
-}
-
-.mobile-file-upload .svg-icon {
-    height: 2em;
-    width: 2em;
-}
-
-.mobile-file-upload .btn {
-    padding: 2px 12px;
 }
 
 #suggested-topics-title {

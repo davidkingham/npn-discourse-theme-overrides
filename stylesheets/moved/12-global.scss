@@ -267,10 +267,6 @@ div[class^=category-title-header] {
    display: block;
 }
 
-.move-up {
-    z-index: 199;
-}
-
 //.tag-box,
 //.discourse-tags,
 //.topic-list .link-bottom-line,
@@ -306,12 +302,6 @@ div[class^=category-title-header] {
     margin: .5em 0em;
 }
 
-body.category-light-club {
-    background-size: 20%;
-}
-
-
-
 .categories-list .category .category-description {
     color: var(--primary-very-high);
 }
@@ -336,12 +326,6 @@ body.category-light-club {
   display: flex;
   flex-direction: column;
   order: 0;
-}
-
-.sidebar-section[data-section-name="chat-channels"] {
-  display: flex;
-  flex-direction: column;
-  order: -1;
 }
 
 .sidebar-custom-sections {
@@ -447,15 +431,7 @@ aside.quote blockquote {
     border-radius: 0px 0px 10px 0px;
 }
 
-.nationalflag-post,
-.topic-meta-data .names .poster-icon-container {
-    padding-left: 8px;
-}
-
 .suggested-topics-wrapper,
-.image-critique-banner,
-.banner-box, 
-.image-gallery-banner,
 .post-notice,
 .alert,
 #banner {
@@ -504,28 +480,6 @@ input[type="text"], input[type="password"], input[type="datetime"], input[type="
     padding-bottom: 10px;
 }
 
-.google-adsense .google-adsense-label h2 {
-    color: transparent;
-}
-
-.google-adsense .google-adsense-label h2:after {
-    content:'Join NPN to remove ads'; 
-    visibility: visible;
-    display: block;
-    text-align: center;
-}
-
-.google-dfp-ad .google-dfp-ad-label h2 {
-    color: transparent;
-    text-align: center;
-}
-
-.google-dfp-ad .google-dfp-ad-label h2:after {
-    content:'Join NPN to remove ads'; 
-    visibility: visible;
-    display: block;
-}
-
 .category-boxes, .category-boxes-with-topics {
     justify-content: left;
 }
@@ -562,21 +516,12 @@ input[type="text"], input[type="password"], input[type="datetime"], input[type="
     margin-right: -5px;
 }
 
-.moderator-list span {
-    margin-left: 5px;
-    margin-right: 3px;
-}
-
 .d-header #site-logo {
     max-height: 2.7em;
     padding-top: 3px;
 }
 
 
-
-.map-location > span:nth-child(2) {
-    padding-right: 10px;
-}
 
 .top-menu .d-icon {
     margin-right: 7px;
@@ -604,71 +549,10 @@ div[class^="category-title-header"] .category-title-contents {
 	font-size: 1em;
 }
 
-// House Ads Modifications
-
-.house-creative > p > img {
-    max-width: 100%;
-    height: auto;
-}
-
-.house-creative .house-post-bottom img {
-    max-width: 100%;
-    height: auto;
-}
-
-.widget-connector {
-    max-width: 800px;
-}
-
-.anonymous-ads {
-	display: none;
-}
-
-.anon .anonymous-ads {
-	display: block;
-}
-
-.anon .loggedin-ads {
-	display: none;
-}
-
-@media only screen and (max-width: 800px) {
-    .widget-connector {
-        max-width: 100%;
-        height: auto;
-    }
-}
-
-.anonymous-ads img, .loggedin-ads img {
-    max-width: 700px;
-}
-
-@media only screen and (max-width: 800px) {
-    .anonymous-ads img, .loggedin-ads img {
-        max-width: 100%;
-        height: auto;
-    }
-}
-
-.ads {
-    font-size: 11px;
-    max-width: 100%;
-    height: auto;
-}
-
-.ads > p > a > img {
-    max-width: 100%;
-    height: auto;
-}
-
 //.cooked img:not(.thumbnail) {
 //    padding-bottom: 10px;
 //    padding-top: 10px;
 //}
-
-.category-icon {
-    margin-right: 7px !important;
-}
 
 .categories-list .category h3 .d-icon {
     height: 1em !important;
@@ -699,27 +583,8 @@ div[class^="category-title-header"] .category-title-contents {
     width: 40px;
 }
 
-.portfolio-button-inner {
-	border-radius: 5px;
-}
-
-.portfolio-button-inner {
-    width: 25px !important;
-    min-width: 18px !important;
-    padding: 9px !important;
-    margin-left: 5px !important;
-}
-
-.portfolio-button-inner label {
-    display: none !important;
-}
-
 .usercard-controls button {
     min-width: 120px !important;
-}
-
-.upload-selector .radios .inputs .hint {
-    margin: 30px 0 0 0 !important;
 }
 
 //.image-source-link:after {
@@ -730,24 +595,11 @@ div[class^="category-title-header"] .category-title-contents {
 //    font-style: italic;
 //}
 
-.banner-box .section-header .colored-line {
-    width: 900px !important;
-}
-
-.banner-box .button-container {
-    top: 8px !important;
-}
-
 .custom-header-links {
     padding: 3px;
     border-radius: 5px;
 }
 
-
-.nationalflag-post {
-    width: 18px;
-    padding-right: 8px;
-}
 
 //.category-title-header .category-title-contents {
 //    max-width: 700px !important;
@@ -756,14 +608,6 @@ div[class^="category-title-header"] .category-title-contents {
 //}
 
 .category-heading {
-    display: none;
-}
-
-.search-page .banner-box {
-    display: none;
-}
-
-.admin-interface .banner-box {
     display: none;
 }
 
@@ -808,12 +652,6 @@ nav.post-controls .actions .double-button:hover button {
 .table-heading {
     font-size: large;
 }
-
-// Temp for banner box issues
-//.banner-box {
-//    margin-top: 60px !important;
-//    margin-bottom: -40px !important;
-//}
 
 .timeline-container .topic-timeline .timeline-controls {
     margin-top: 25px;
