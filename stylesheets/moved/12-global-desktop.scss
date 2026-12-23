@@ -1,4 +1,4 @@
-.names .new_user a, .names .user-title, .names .user-title a {
+.names .user-title, .names .user-title a {
     color: var(--primary-high);
     background: var(--tertiary-very-low);
     padding: 0px 6px;
@@ -9,7 +9,6 @@
 .custom-header-links .top-level-links .custom-header-link {
     padding: 6px 0px;
     border-radius: 5px;
-    background: var(--tertiary);
 }
 
 .custom-header-links .top-level-links .custom-header-link-caret svg {
@@ -60,25 +59,12 @@
     font-size: 1em;
 }
 
-.category-boxes .category-box-inner, .category-boxes-with-topics .category-box-inner {
-    height: 100px;
-}
-
 /* Show above featured tiles everywhere EXCEPT tag pages */
 body:not(.tags-page) .featured-tiles > div:not(:empty)::before {
   content: "Recent Editors' Picks";
   font-size: 1.5em;
 }
 
-div[class^="category-title-header"] {
-    padding-top: 40px;
-}
-
 #suggested-topics-title {
     font-size: 2em;
-}
-
-.suggested-topics {
-    padding: 20px 40px 15px 40px;
-    margin-bottom: 40px;
 }

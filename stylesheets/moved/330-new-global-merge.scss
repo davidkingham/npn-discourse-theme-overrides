@@ -64,8 +64,6 @@ a[data-link-name="users map"] {
 }
 
 /* Hide the New Topic button on the topics list (your homepage/latest) */
-body.navigation-topics .list-controls .create.btn,
-body.navigation-topics .list-controls .btn.create,
 body.navigation-topics #create-topic {
   display: none !important;
 }
@@ -92,8 +90,6 @@ body.navigation-topics #create-topic {
 .topic-drafts-menu-trigger {
   background: var(--npn-new-topic-green) !important;
   border: 1px solid var(--npn-new-topic-green);
-  color: #ffffff;
-  font-weight: 600;
 }
 
 /* A bit darker under the mouse and while it's pressed. */
@@ -206,37 +202,17 @@ body.navigation-topics #create-topic {
     background-color: var(--tertiary) !important;
 }
 
-.topic-next-button, .topic-next-button.btn {
+.topic-next-button {
     color: var(--primary-very-low) !important;
 }
 
-.discourse-no-touch .topic-next-button {
-    color: var(--primary-very-low) !important;
-}
- 
 .topic-next-button .d-icon-chevron-right {
     color: var(--secondary) !important;
-}
-
-.fa-secondary {
-  color: var(--primary-medium);
-}
-
-.fa-primary {
-  color: var(--tertiary);
-}
-
-.category-description {
-  color: var(--primary); 
 }
 
 .alert.alert-info {
   padding-left: 20px !important;
   
-}
-
-.category-title-header {
-    background-color: var(--primary-200) !important;
 }
 
 .category-list th {
@@ -336,10 +312,6 @@ p > code, li > code, pre > code {
     background: var(--primary-low);
 }
 
-.extra-info-wrapper .topic-statuses .d-icon {
-    color: var(--primary-medium);
-}
-
 #banner {
     background-color: var(--primary-very-low) !important;
 }
@@ -403,17 +375,12 @@ p > code, li > code, pre > code {
     color: var(--primary-very-low) !important;
 }
 
-.suggested-topics-wrapper {
-    background: var(--primary-very-low);
-}
-
 #banner .close .d-icon {
     background: var(--primary-low);
     color: var(--tertiary);
 }
 
 #banner {
-    background-color: var(--secondary);
     border: 1px solid var(--tertiary);
 }
 

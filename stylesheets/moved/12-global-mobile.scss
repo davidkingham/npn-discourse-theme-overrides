@@ -7,12 +7,7 @@
     margin-right: -20px;
 }
 
-.custom-header-links .top-level-links .custom-header-link {
-    background: var(--secondary);
-    color: var(--tertiary);;
-}
-
-.lightbox .meta, .lightbox:hover .meta {
+.lightbox .meta {
     display: none !important;
 }
 
@@ -20,20 +15,12 @@ body:not([class*='category-']) .list-controls .container #create-topic {
     display: none;
 }
 
-body.tags-page #create-topic {
-    display: block;
-}
-
 html:not(.anon) #topic-progress-wrapper:not(.docked) {
     bottom: 0px;
 }
 
-.topic-navigation .topic-navigation-outlet .topic-next-button, .topic-navigation .topic-navigation-outlet .topic-next-button.btn .d-icon {
+.topic-navigation .topic-navigation-outlet .topic-next-button {
     display: none;
-}
-
-#topic-progress-wrapper .topic-admin-menu-button-container>span {
-    height: 44px;
 }
 
 .categories-list .category .category-logo.aspect-image {
@@ -45,7 +32,6 @@ html:not(.anon) #topic-progress-wrapper:not(.docked) {
     margin: 0em !important;
 }
 .cooked, .d-editor-preview, #banner {
-    line-height: 1.5;
     font-size: 16px;
 }
 
@@ -105,17 +91,6 @@ html:not(.anon) #topic-progress-wrapper:not(.docked) {
 
 .d-header #site-logo {
     max-width: 8em;
-    margin-top: 0px;
-}
-
-.category-boxes .category-box {
-    margin: 0 1% .5em 1%;
-}
-
-
-
-.category-header #main-outlet {
-    padding-top: 0px !important;
 }
 
 .category-title-contents {
@@ -128,10 +103,6 @@ html:not(.anon) #topic-progress-wrapper:not(.docked) {
 
 .category-list-item {
     padding: 0px;
-}
-
-.category-heading p {
-    font-size: 1em;
 }
 
 .category-boxes, .category-boxes-with-topics {
@@ -150,9 +121,4 @@ html:not(.anon) #topic-progress-wrapper:not(.docked) {
     font-size: 1.5em;
     margin-left: 10px;
     margin-bottom: 20px;
-}
-
-.suggested-topics {
-    padding: 20px 10px 15px 10px;
-    margin-bottom: 40px;
 }

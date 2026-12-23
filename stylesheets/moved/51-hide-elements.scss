@@ -1,32 +1,21 @@
 /* --- Global Hiding Rules --- */
-.badge-posts :after {
-  content: "" !important;
-}
-
 
 .category-boxes .category-box .category-box-inner .category-logo,
 .anon .category-list .topics,
 .topic-list .views,
 .discourse-post-event .event-invitees,
 .discourse-post-event .event-actions,
-.sidebar-section-community .sidebar-section-header-button, /* Hide new topic button in sidebar */
 .latest-topic-list .posts-map,
 .top-topic-list .posts-map,
 .anon #banner,
 .category-boxes .description,
-.category-boxes .category-box .logo,
-.category-boxes-with-topics .category-box .logo,
 .select-kit.combo-box.category-chooser .select-kit-row .category-desc,
 td.topics > div:nth-child(1),
 body.navigation-categories ol.category-breadcrumb,
 html.anon .list-controls .nav > li:nth-child(3),
 .anon .users-nav ul, /* Hide users map from anon */
 .code.btn,
-html.anon section.about.stats,
-.group-info .group-info-full-name,
-#keyboard-shortcuts-help > div:nth-child(1) > div:nth-child(1) > ul:nth-child(2) > li:nth-child(6),
-.select-kit.combo-box.category-drop .select-kit-row .category-desc,
-[title="my images"] {
+.select-kit.combo-box.category-drop .select-kit-row .category-desc {
   display: none;
 }
 
@@ -60,10 +49,6 @@ body:not(.staff) {
 //}
 
 /* --- Other Rules --- */
-
-#topic-list .avatar.latest {
-  box-shadow: none;
-}
 
 // The User API Key authorize page (where the NPN app asks for access) has one
 // job, so strip everything else: header, submenus, banners, footer, tab bar.

@@ -7,13 +7,6 @@
   box-shadow: inset 3px 0 0 var(--tertiary);
 }
 
-/* Unread: slightly heavier title */
-.user-menu .quick-access-panel li.unread .item-label,
-.user-notifications-list li.unread .item-label {
-  font-weight: 700;
-  color: var(--primary);
-}
-
 /* Read: fade the whole item */
 .user-menu .quick-access-panel li:not(.unread):not(.pending),
 .user-notifications-list li:not(.unread):not(.pending) {
