@@ -1,0 +1,42 @@
+.topic-list .posters a:first-child .avatar.latest:not(.single) {
+    box-shadow: none;
+    border: none;
+}
+
+.show-more {
+    width: 100.3%;
+}
+
+.featured-tiles-container .featured-tile {
+    border-radius: 10px;
+}
+
+.topic-thumbnails-grid tr, .topic-thumbnails-masonry tr {
+    border-radius: 10px;
+}
+
+td.posters {
+    margin-right: 0px !important;
+}
+
+.featured-tiles-container {
+    padding-bottom: 20px;
+    padding-top: 5px;
+    background-color: transparent !important;
+}
+
+.featured-tiles-container .featured-tile .topic-tile-thumbnail {
+    border-radius: 10px;
+}
+
+.featured-topic-wrapper .featured-topics .featured-topic:first-of-type:not(:last-of-type) {
+    margin: 0;
+}
+
+.featured-tiles-container {
+    gap: 1em;
+}
+
+//.show-more {
+//    width: 100.3%;
+//}

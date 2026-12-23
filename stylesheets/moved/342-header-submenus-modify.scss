@@ -1,0 +1,12 @@
+// Hide member-only header links from signed-out visitors.
+// Discourse adds the "anon" class to <html> when nobody is signed in.
+
+// Desktop: the whole "Account" dropdown (My Topics, My Images, Sign Out...)
+html.anon .menu-items .menu-item[title="Account"] {
+  display: none;
+}
+
+// Mobile hamburger menu: the "Account Settings" link
+html.anon .d-header-dropdown .submenu-item:has(.submenu-link[href*="#account"]) {
+  display: none;
+}

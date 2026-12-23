@@ -1,0 +1,122 @@
+/* --- Global Hiding Rules --- */
+.badge-posts :after {
+  content: "" !important;
+}
+
+
+.category-boxes .category-box .category-box-inner .category-logo,
+.anon .category-list .topics,
+.topic-list .views,
+.discourse-post-event .event-invitees,
+.discourse-post-event .event-actions,
+#discourse-lightbox > div > div.d-lightbox__footer > div.d-lightbox__footer-buttons > button.d-lightbox__rotate-button.btn-flat.btn.no-text.btn-icon,
+.anon header > div > div > div.panel.clearfix > ul > li.custom-header-icon-link.header-icon-help.vdo.last-custom-icon > a,
+body.custom-wizard .bottom-bar, /* Hides the preview post button in wizards under the composer field */
+.sidebar-section-community .sidebar-section-header-button, /* Hide new topic button in sidebar */
+.latest-topic-list .posts-map,
+.top-topic-list .posts-map,
+.leaderboard .winner.-position1 .winner__crown,
+.anon #banner,
+.menu-container-general-links > ul:nth-child(1) > li:nth-child(10),
+.menu-container-general-links > ul:nth-child(1) > li:nth-child(9),
+.category-boxes .description,
+.category-boxes .category-box .logo,
+.category-boxes-with-topics .category-box .logo,
+.select-kit.combo-box.category-chooser .select-kit-row .category-desc,
+.tlp-featured-topics.has-topics .topics .tlp-featured-topic .user,
+td.topics > div:nth-child(1),
+body.navigation-categories ol.category-breadcrumb,
+.menu-panel.drop-down .top-topics-link,
+html.anon .list-controls .nav > li:nth-child(3),
+.anon .users-nav ul, /* Hide users map from anon */
+div#top-menu.top-menu div.wrap a.vdo svg.fa.d-icon.d-icon-caret-down.svg-icon.svg-string,
+.code.btn,
+html.anon section.about.stats,
+body.tags-page .google-dfp-ad,
+.group-info .group-info-full-name,
+#keyboard-shortcuts-help > div:nth-child(1) > div:nth-child(1) > ul:nth-child(2) > li:nth-child(6),
+.select-kit.combo-box.category-drop .select-kit-row .category-desc,
+[title="my images"],
+.tlp-featured-topics.has-topics .topics .tlp-featured-topic .featured-details .content .title,
+.tlp-featured-topics.has-topics .topics .tlp-featured-topic .featured-details .content a .title {
+  display: none;
+}
+
+/* --- Specific Hiding Rules --- */
+body:not(.admin-interface) {
+  #whos-online {
+    display: none;
+  }
+
+  .upload-selector {
+    label,
+    input[type="radio"],
+    .radios:nth-of-type(2) {
+      display: none; /* Hides from the web in upload dialog */
+    }
+  }
+}
+
+/* Guests, and members at trust levels 0 and 1, don't get the Download and
+   Original image buttons in the full-size photo viewer. The member who posted a
+   photograph keeps them for their own. The two marks on the page come from
+   api-initializers/npn-photo-viewer.gjs. */
+.npn-no-photo-saving:not(.npn-own-photo) .pswp {
+  .pswp__button--download-image,
+  .pswp__button--original-image {
+    display: none !important; /* The viewer sets its own display on them. */
+  }
+}
+
+body:not(.staff) {
+  .menu-container-footer-links li[data-name="Admin"],
+  .menu-container-footer-links li[data-name="Test"],
+  .menu-container-footer-links li[data-name="No Styling"],
+  .menu-container-footer-links li[data-name="z(Do Not Use)"],
+  .user-preferences .select-kit-row[data-name="Admin"],
+  .user-preferences .select-kit-row[data-name="Test"],
+  .user-preferences .select-kit-row[data-name="No Styling"],
+  .user-preferences .select-kit-row[data-name="z(Do Not Use)"] {
+    display: none;
+  }
+}
+
+//body.category-image-critiques #create-topic,
+//body.category-image-showcase #create-topic {
+//  display: none !important;
+//}
+
+//body:not([class*='category-']) #create-topic {
+//  display: none;
+//}
+
+/* --- Other Rules --- */
+.tlp-featured-topics.has-topics .topics {
+  overflow-x: hidden;
+}
+
+#topic-list .avatar.latest {
+  box-shadow: none;
+}
+
+// The User API Key authorize page (where the NPN app asks for access) has one
+// job, so strip everything else: header, submenus, banners, footer, tab bar.
+body:has(.authorize-api-key) {
+  .header-submenus,
+  .d-header-wrap,
+  .d-tab-bar,
+  .welcome-link-banner-connector,
+  .welcome-link-banner-connectors,
+  .above-footer-outlet,
+  .below-footer-outlet,
+  .set-location-prompt {
+    display: none !important;
+  }
+
+  // The tab bar reserves space at the bottom, and the header leaves a gap at
+  // the top; neither is there any more.
+  #main-outlet {
+    margin-bottom: 0 !important;
+    padding-top: 2em;
+  }
+}
