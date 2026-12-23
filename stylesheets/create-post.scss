@@ -1,0 +1,154 @@
+@use "lib/viewport";
+
+// One Create Post in the header. Where this menu shows, hide the two that it
+// replaces: the component "Dropdown Header (Submit New Buttons)" and, on phones,
+// the Create Post entry of "Header Submenus 3.0". Everyone else keeps that
+// entry, since it leads them to signing in and the trial.
+body:has(.npn-create-post-trigger) {
+  .d-header .custom-header-links,
+  .top-menu .menu-item.vmo.create-post {
+    display: none;
+  }
+}
+
+// The green of the other main buttons, a shade darker so white reads on it.
+.npn-create-post-trigger.btn {
+  --npn-create-post-green: color-mix(in srgb, var(--tertiary) 86%, #000);
+  gap: 0.5em;
+  min-height: 40px;
+  margin-inline: 0.5em;
+  padding: 0.5em 0.8em;
+  border: 1px solid transparent;
+  border-radius: var(--d-border-radius);
+  background: var(--npn-create-post-green);
+  color: #fff;
+  font-weight: 700;
+  white-space: nowrap;
+
+  .d-icon {
+    margin: 0;
+    color: inherit;
+  }
+
+  .d-icon-fal-chevron-down {
+    font-size: var(--font-down-2);
+
+    @media (prefers-reduced-motion: no-preference) {
+      transition: transform 0.15s ease;
+    }
+  }
+
+  &.-expanded .d-icon-fal-chevron-down {
+    transform: rotate(180deg);
+  }
+
+  &:focus {
+    background: var(--npn-create-post-green);
+    color: #fff;
+  }
+
+  .discourse-no-touch &:hover,
+  &.-expanded {
+    background: color-mix(in srgb, var(--npn-create-post-green) 85%, #000);
+    color: #fff;
+  }
+
+  &:focus .d-icon,
+  .discourse-no-touch &:hover .d-icon {
+    color: inherit;
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--tertiary);
+    outline-offset: 2px;
+  }
+
+  // A plus alone on phones. The words stay for screen readers.
+  @include viewport.until(sm) {
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    margin-inline: 0.4em 0;
+    padding: 0;
+
+    .d-icon-fal-chevron-down {
+      display: none;
+    }
+
+    .d-button-label {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+    }
+  }
+}
+
+.npn-create-post {
+  box-sizing: border-box;
+  width: 22.5em;
+  max-width: 100%;
+  margin: 0;
+  padding: 0.4em;
+  list-style: none;
+
+  &__choice {
+    display: flex;
+    gap: 0.8em;
+    align-items: center;
+    padding: 0.65em 0.7em;
+    border-radius: var(--d-border-radius);
+
+    &,
+    &:visited,
+    &:hover {
+      color: var(--primary);
+    }
+
+    &:hover,
+    &:focus-visible {
+      background: var(--d-hover);
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--tertiary);
+      outline-offset: -2px;
+    }
+  }
+
+  &__icon {
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    width: 2.4em;
+    height: 2.4em;
+    border-radius: 50%;
+    background: var(--tertiary-low);
+    color: var(--tertiary);
+  }
+
+  &__text {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+
+  &__title {
+    font-weight: 700;
+    line-height: 1.3;
+  }
+
+  &__about {
+    color: var(--primary-high);
+    font-size: var(--font-down-1);
+    line-height: 1.35;
+    text-wrap: pretty;
+  }
+
+  @include viewport.until(sm) {
+    width: 100%;
+    padding: 0.5em 0.5em 1em;
+  }
+}

@@ -1,0 +1,3 @@
+create_post_menu:
+  default: false
+  description: "Show the new Create Post menu in the header, and hide the two it replaces. Turn it off to go back."
