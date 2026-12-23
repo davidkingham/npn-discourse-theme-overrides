@@ -1,0 +1,25 @@
+.image-critique-banner {
+    position: relative;
+    align-items: left;
+    justify-content: left;
+    margin-bottom: 10px;
+    display: none;
+    padding: 20px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 0px;
+    margin-left: 10px;
+    margin-right: 10px;
+    max-width: 760px;
+}
+
+[class*="image-critiques"] {
+    .image-critique-banner {
+        display: block;
+    }
+}
+
+.category-header .image-critique-banner {
+    display: none;
+}
+
