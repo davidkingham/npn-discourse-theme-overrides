@@ -1,0 +1,269 @@
+//div[class^="category-title-header"] {
+//    padding-top: 0px !important;
+//    margin-bottom: 20px;
+//}
+
+//#nav-link-container .nav-link-submenu>li>a, #nav-link-container .nav-link-submenu>li>button :hover {
+//    margin-left: 9px !important;
+//}
+
+//#nav-link-container a svg {
+//    padding: 0px 10px !important;
+//}
+
+.d-header .icons .chat-header-icon {
+    display: none;
+}
+
+
+
+.btn-custom-header-dropdown-mobile .btn {
+    margin-right: -20px;
+}
+
+.chat-composer__wrapper {
+    margin-bottom: 35px 
+}
+
+.custom-header-links .top-level-links .custom-header-link {
+    background: var(--secondary);
+    color: var(--tertiary);;
+}
+
+.lightbox .meta, .lightbox:hover .meta {
+    display: none !important;
+}
+
+body:not([class*='category-']) .list-controls .container #create-topic {
+    display: none;
+}
+
+body.tags-page #create-topic {
+    display: block;
+}
+
+body.custom-wizard .wizard-image-preview {
+    max-width: 330px !important;
+}
+
+#nav-link-container .dropdown a .menu-title svg {
+    top: 2px !important;
+}
+
+#nav-link-container .dropdown:hover .nav-link-submenu button, #nav-link-container .dropdown:hover .nav-link-submenu a, #nav-link-container .dropdown:hover .nav-link-submenu li {
+    padding-left: 10px !important;
+}
+
+#nav-link-container .dropdown a svg {
+    margin-right: 0px !important;
+}
+
+html:not(.anon) #topic-progress-wrapper:not(.docked) {
+    bottom: 0px;
+}
+
+.topic-navigation .topic-navigation-outlet .topic-next-button, .topic-navigation .topic-navigation-outlet .topic-next-button.btn .d-icon {
+    display: none;
+}
+
+#topic-progress-wrapper .topic-admin-menu-button-container>span {
+    height: 44px;
+}
+
+.categories-list .category .category-logo.aspect-image {
+    display: none;
+}
+
+.category-list-item {
+    border-bottom: none !important;
+    margin: 0em !important;
+}
+.cooked, .d-editor-preview, #banner {
+    line-height: 1.5;
+    font-size: 16px;
+}
+
+#topic-title h1 {
+    font-size: 30px;
+}
+
+.cooked h1, .cooked h1, .d-editor-preview h1 {
+    font-size: 30px;
+}
+
+.cooked h2, .cooked h2, .d-editor-preview h2 {
+    font-size: 24px;
+}
+
+.cooked h3, .cooked h3, .d-editor-preview h3 {
+    font-size: 22px;
+}
+
+.cooked h4, .cooked h4, .d-editor-preview h4 {
+    font-size: 20px;
+}
+
+.cooked h5, .cooked h5, .d-editor-preview h5 {
+    font-size: 18px;
+}
+
+.cooked h6, .cooked h6, .d-editor-preview h6 {
+    font-size: 16px;
+}
+
+
+.mobile-file-upload::before {
+   content: none !important;
+}
+
+.topic-next-button-mobile {
+  .svg-icon, .svg-icon-title {
+    height: 1.65em;
+  }
+}
+
+.move-up {
+    bottom: 85px;
+    left: 20px;
+}
+
+#nav-link-container {
+    width: 0px !important;
+    margin-right: 15px !important;
+}
+
+.category-list-item, .subcategory-list-item {
+    border-left: none;
+}
+
+.category-list-item.category *, .category-list-item.category *:before, .category-list-item.category *:after {
+    padding-bottom: 2px;
+}
+
+
+.names span {
+    font-size: 16px;
+}
+
+.category-list-item>footer {
+    display: none;
+}
+
+.num.posts {
+    display: none;
+}
+
+.alert .close {
+    top: -11px;
+}
+
+.b-header #brand-logo {
+    padding-top: 8px;
+}
+
+.d-header #site-logo {
+    max-width: 8em;
+    margin-top: 0px;
+}
+
+.category-boxes .category-box {
+    margin: 0 1% .5em 1%;
+}
+
+
+
+.category-header #main-outlet {
+    padding-top: 0px !important;
+}
+
+.category-title-contents {
+    padding: 10px !important;
+}
+
+.mobile-view tr.category-topic-link {
+    display: none;
+}
+
+.category-list-item {
+    padding: 0px;
+}
+
+.category-heading p {
+    font-size: 1em;
+}
+
+.category-boxes, .category-boxes-with-topics {
+    display: none;
+}
+
+#new-create-topic {
+	padding-right: 5px;
+}
+
+.category-list-item {
+    border-color: #485769 !important;
+}
+
+// House Ads
+.house-creative.house-post-bottom {
+    margin: 0px 10px 0px 10px;
+}
+
+.knowledge-base-nav .nav-toggle {
+    top: 47px;
+}
+
+.card-cloak {
+    z-index: 1000;
+}
+
+.banner-box {
+    margin-top: 10px;
+}
+
+.mobile-file-upload::before {
+    content: "Add Image";
+    position: relative;
+    //bottom: -6px;
+    left: -10px;
+    margin-left: 10px;
+}
+
+.mobile-file-upload .svg-icon {
+    height: 2em;
+    width: 2em;
+}
+
+.mobile-file-upload .btn {
+    padding: 2px 12px;
+}
+
+span.menu-title {
+    padding: 6px !important;
+    //padding-right: 8px !important;
+}
+
+#nav-link-container .nav-link-submenu    {
+    left: -100px !important;
+    top: 45px !important;
+}
+
+#nav-link-container {
+    left: -9% !important;
+    width: 12px !important;
+}
+
+#nav-link-container > li {
+    margin-left: 25px;
+}
+
+#suggested-topics-title {
+    font-size: 1.5em;
+    margin-left: 10px;
+    margin-bottom: 20px;
+}
+
+.suggested-topics {
+    padding: 20px 10px 15px 10px;
+    margin-bottom: 40px;
+}

@@ -1,0 +1,27 @@
+<script type='text/x-handlebars' data-template-name='/connectors/topic-above-suggested/add-sso-button'>
+    <a target="_blank" id="sso-reply" class="btn-primary btn-primary btn btn-icon-text" href="https://naturephotographers.network/join/">
+        {{d-icon "reply"}}<span class="d-button-label">Join NPN to Reply</span>
+    </a>
+</script>
+
+<script type="text/x-handlebars" data-template-name="components/signup-cta">
+	<div class="signup-cta alert alert-info">
+		{{#if session.hideSignupCta}}
+			<p>
+				{{i18n "signup_cta.hidden_for_session"}}
+			</p>
+		{{else}}
+			<p>{{replace-emoji (i18n "signup_cta.intro")}}</p>
+			<p>{{replace-emoji (i18n "signup_cta.value_prop")}}</p>
+
+			<div class="buttons">
+    			<a target="_blank" id="sso-signup" class="btn-primary btn-primary btn btn-icon-text" href="https://naturephotographers.network/join">
+    			    {{d-icon "check"}}<span class="d-button-label">Join NPN</span>
+    			</a>
+				{{d-button action="hideForSession" label="signup_cta.hide_session" class="no-icon"}}
+				<a {{action "neverShow"}}>{{i18n "signup_cta.hide_forever"}}</a>
+			</div>
+		{{/if}}
+		<div class="clearfix"></div>
+	</div>
+</script> 

@@ -1,0 +1,21 @@
+<script type="text/discourse-plugin" version="0.8">
+  const RawHtml = require("discourse/widgets/raw-html").default;
+  api.decorateWidget("post:after", helper => {
+    const firstPost = helper.attrs.firstPost;
+    if (firstPost) {
+      return [
+        new RawHtml({
+          html: `<div class="image-critique-banner">
+    <h4 class="critique-header">All members are welcome to critique images, and everyone&rsquo;s feedback is important. Please remember that critiques should always be completely honest without being insulting or rude. Below are suggestions for what to include in your critique, we highly encourage you to explain the <i>why</i> behind your suggestions or comments.</h4>
+<ul class="critique-list">
+<li>Technical Feedback - What is done well, and what could use improvement? Why?</li>
+<li>Emotional Response - Why does it create a response for you, or why doesn't it?</li>
+<li>Visual Impact - Why does it create an impact on you, or why not?</li>
+<li>Artistic Vision/Creativity - Does it feel creative to you? If not, how could that be achieved?</li>
+</ul>
+</div>`
+        })
+      ];
+    }
+  });
+</script>
