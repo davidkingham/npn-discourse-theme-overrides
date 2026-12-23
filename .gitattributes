@@ -1,4 +1,4 @@
-# These files are kept exactly as they were in the forum's admin. Some have
-# Windows line endings, so git shouldn't change them.
+# These files came from the forum's admin. Some have Windows line endings, so git
+# shouldn't change them.
 stylesheets/moved/** -text
 not-loaded/** -text

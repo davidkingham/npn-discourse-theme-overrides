@@ -86,8 +86,9 @@ a.mention-group:hover {
 }
 
 // These parts were made in the forum's admin, each as its own component. They
-// are kept word for word, under their old number and name. They come last, in
-// the order the forum loaded them, because some of them undo others.
+// came over word for word, under their old number and name, and git's history has
+// the originals. What has been repaired since then has a comment beside it. They
+// come last, in the order the forum loaded them, because some of them undo others.
 //
 // They also have to load after the forum's other components. Discourse sorts
 // those by name, so on the forum this component's name starts with "zz".
