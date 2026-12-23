@@ -44,6 +44,17 @@ a.mention-group:hover {
   background-color: var(--color1, var(--header_primary-low));
 }
 
+// The weekly-challenge tag gets its blue from the Tag Icons component's
+// settings. Its pale text was a little hard to read on it (3.9 to 1, and 4.5 is
+// the usual minimum). This makes the same blue a bit darker (4.9 to 1). If you
+// change the color in those settings, this follows.
+.discourse-tag--tag-icons-style.box[data-tag-name="weekly-challenge"],
+.d-header
+  .extra-info-wrapper
+  .discourse-tag--tag-icons-style.box[data-tag-name="weekly-challenge"] {
+  background-color: color-mix(in srgb, var(--color1) 85%, #000);
+}
+
 // The "New Global - Merge" component gives the Create Post button and the
 // heading of the Create Post menu a grey background with !important. On a phone
 // the button is only a pencil, so it looks switched off next to its green half,
