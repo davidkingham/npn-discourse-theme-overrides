@@ -11,7 +11,9 @@ export default apiInitializer("1.9.0", (api) => {
     toolbar.addButton({
       id: "fal-lightbulb-on",
       group: "fontStyles",
-      title: "Ideas for Critique",
+      // The words are in locales/en.yml. Discourse looks a title up as a
+      // translation, and shows its raw name when there is none.
+      title: themePrefix("ideas_for_critique"),
       icon: "fal-lightbulb-on",
       perform: () => {
         window.open(
