@@ -82,6 +82,11 @@ const STYLES = `
 `;
 
 export default apiInitializer((api) => {
+  // Wait while the forum still runs the old component 342.
+  if (document.querySelector('[data-theme-id="342"]')) {
+    return;
+  }
+
   const OPEN = "npn-menu-open";
   const ITEM = ".top-menu .menu-item";
 
