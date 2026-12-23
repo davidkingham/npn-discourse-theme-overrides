@@ -64,14 +64,6 @@
     height: 100px;
 }
 
-//body.custom-wizard .wizard-step-footer button.wizard-btn.done, body.custom-wizard .wizard-step-footer button.wizard-btn.finish {
-//    background-color: #FEDA6A;
-//}
-
-body.custom-wizard .wizard-step-form .wizard-btn {
-    padding: 15px 40px;
-}
-
 /* Show above featured tiles everywhere EXCEPT tag pages */
 body:not(.tags-page) .featured-tiles > div:not(:empty)::before {
   content: "Recent Editors' Picks";

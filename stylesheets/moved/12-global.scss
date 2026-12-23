@@ -69,7 +69,7 @@
 //    color: var(--secondary);
 //}
 
-body.custom-wizard .btn .d-icon, .d-modal.json-schema-editor-modal .je-ready button .d-icon, .d-modal.json-schema-editor-modal .je-ready .json-editor-btn-add .d-icon {
+.d-modal.json-schema-editor-modal .je-ready button .d-icon, .d-modal.json-schema-editor-modal .je-ready .json-editor-btn-add .d-icon {
     color: var(--primary-very-low);
 }
 
@@ -77,35 +77,6 @@ body.custom-wizard .btn .d-icon, .d-modal.json-schema-editor-modal .je-ready but
     //margin-left: -96px;
     margin-top: -20px;
 }
-
-
-
-/* Style the arrow icon */
-div.field-description > details > summary {
-details summary::-webkit-details-marker {
-  display: none; /* Remove default arrow in webkit browsers */
-}
-
-details summary::before {
-  content: '►'; /* Custom right-pointing arrow */
-  font-size: 12px; /* Adjust size as needed */
-  margin-right: 5px; /* Space between arrow and text */
-  display: inline-block; /* Allow for rotation */
-  transform-origin: center; /* Important: Set the rotation origin */
-  transition: transform 0.2s ease-in-out; /* Smooth rotation with easing */
-  transform: rotate(0deg) !important; /* Start from 0 degrees */
-}
-
-details[open] summary::before {
-  transform: rotate(90deg); /* Now it will rotate exactly 90 degrees */
-}
-
-/* Style the paragraph above the toggle */
-details + p {
-    margin-top: -5px;
-}
-}
-
 
 
 
@@ -164,10 +135,6 @@ div[class^=category-title-header] .category-title-contents h1 {
 
 .category-title-contents .category-title-description {
     color: var(--primary) !important;
-}
-
-body.custom-wizard .wizard-column .wizard-progress .screen {
-    border: 1px solid var(--secondary) !important;
 }
 
 .d-editor-button-bar > :nth-child(5),
@@ -433,13 +400,6 @@ body.category-light-club {
 
 
 
-body.custom-wizard .d-editor .d-editor-input,
-body.custom-wizard input, body.custom-wizard select, body.custom-wizard textarea {
-    background: var(--primary-very-low);
-}
-
-
-
 .categories-list .category .category-description {
     color: var(--primary-very-high);
 }
@@ -490,22 +450,6 @@ nav.post-controls .actions button.d-hover, nav.post-controls .actions button:foc
     background: var(--primary-medium);
 }
 
-body.custom-wizard .wizard-column .wizard-step-banner {
-    margin-top: 1em;
-}
-
-body.custom-wizard .wizard-column .wizard-progress .black {
-    background: var(--primary);
-}
-
-body.custom-wizard .wizard-column .wizard-progress .screen {
-    border: none;
-}
-
-body.custom-wizard .wizard-column .wizard-progress {
-    border: none;
-}
-
 .cooked, .d-editor-preview, #banner {
     padding: 20px !important;
 }
@@ -530,45 +474,13 @@ div[class^=category-title-header] .category-title-description a, div[class^=cate
     border-radius: 5px;
 }
 
-body.custom-wizard .wizard-column .wizard-progress .screen {
-    background: transparent;
-}
-
-body.custom-wizard .d-editor-textarea-wrapper textarea {
-    background: var(--secondary);
-}
-
-body.custom-wizard .d-editor .d-editor-input {
-    border: 1px solid var(--primary-medium);
-    border-top: none;
-}
-
-body.custom-wizard .d-editor-button-bar {
-    border: 1px solid var(--primary-medium);
-    border-bottom: 1px solid var(--primary-low);
-    background: var(--secondary);
-}
-
 .discourse-no-touch a.lightbox:hover {
     border-radius: 0px;
-}
-
-body.custom-wizard .d-editor-textarea-wrapper, body.custom-wizard .d-editor-preview-wrapper {
-    border: none;
-}
-
-body.custom-wizard .wizard-column h1.wizard-step-title p {
-    margin: 0;
 }
 
 .field-error-description {
     font-style: italic;
     font-weight: bold;
-}
-
-body.custom-wizard .wizard-field .field-description img {
-    height: auto;
-    width: auto; //allows images in html in a wizard field to display at their actual size
 }
 
 blockquote {
@@ -587,40 +499,8 @@ blockquote {
     padding-top: 1.2em;
 }
 
-body.custom-wizard .d-editor-preview-wrapper {
-    padding: 30px;
-}
-
-body.custom-wizard .wizard-field {
-    margin-bottom: 0px;
-}
-
 div[class^="category-title-header"] {
     padding-top: 0px !important;
-}
-
-//.wizard-column .wizard-step-footer button.wizard-btn.done:after {
-//    visibility: visible;
-    //position: absolute;
-//    top: 0;
-//    left: 0;
-//    content: "Continue...";
-//    background-color: #65A185;
-//    padding: 10px 30px;
-//    cursor: pointer;
-//    border-radius: 3px;
-//    color: white;
-//}
-
-
-body.custom-wizard .wizard-column .wizard-progress span {
-    z-index: 14;
-}
-
-
-
-body.custom-wizard .wizard-column .wizard-footer {
-    display: none;
 }
 
 .tag-title-header .tag-title-contents h1 {
@@ -1153,24 +1033,8 @@ body.category-classifieds .topic-thumbnail>a>.thumbnail {
     display: none;
 }
 
-.custom-wizard .wizard-image-preview {
-    pointer-events: none;
-}
-
 .badge-posts :after {
     content:' ・'; 
-}
-
-.custom-wizard {
-    font-size: 1em;
-}
-
-.custom-wizard .wizard-field .field-label {
-    font-size: 1.2em;
-}
-
-.custom-wizard .checkbox-field > label.field-label {
-    padding-right: 20px;
 }
 
 .top-menu .submenu-link {

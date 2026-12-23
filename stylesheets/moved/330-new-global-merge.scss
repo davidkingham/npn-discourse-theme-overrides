@@ -159,33 +159,10 @@ body.navigation-topics #create-topic {
 
 
 
-body.custom-wizard .d-editor-textarea-wrapper, body.custom-wizard .d-editor-preview-wrapper {
-    background-color: var(--primary-very-low);
-}
-
-
 .moderator .regular>.cooked {
     border-radius: 10px;
 }
 
-
-body.custom-wizard .wizard-field .field-label p {
-    color: var(--tertiary);
-}
-
-body.custom-wizard .wizard-column .wizard-btn {
-    background: var(--tertiary);
-    color: var(--primary-very-low);
-}
-
-
-div.wizard-step-contents > h1 > p {
-    color: var(--tertiary);
-}
-
-body.custom-wizard {
-    background: var(--primary-100) !important;
-}
 
 .top-menu {
     border-bottom: 1px solid var(--tertiary);
