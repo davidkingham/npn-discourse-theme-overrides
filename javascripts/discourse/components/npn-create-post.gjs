@@ -30,17 +30,17 @@ const CLOSERS =
   ".npn-create-post-trigger, .npn-create-post-content + .d-modal__backdrop";
 
 // Clicks or taps in quick succession count as one, so a double click leaves the
-// menu open. A second click after a moment still closes it.
+// menu open. A second click after a moment still closes it. The time is when the
+// person pressed, since a slow phone can get around to the second click late.
 const ignoreRepeatedClicks = modifier(() => {
   let last = -Infinity;
 
   const onClick = (event) => {
     if (event.target.closest?.(CLOSERS)) {
-      const now = performance.now();
-      if (now - last < 500) {
+      if (event.timeStamp - last < 500) {
         event.stopPropagation();
       }
-      last = now;
+      last = event.timeStamp;
     }
   };
 
