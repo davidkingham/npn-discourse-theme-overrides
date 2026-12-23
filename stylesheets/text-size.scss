@@ -121,8 +121,10 @@
   }
 
   // The top and the bottom of the Critique Workspace, from the plugin
-  // discourse-npn-critique-reply. This leaves more room for the photograph.
-  .npn-critique-reply-modal :is(.d-modal__header, .d-modal__footer) {
+  // discourse-npn-critique-reply. This leaves more room for the photograph. And its
+  // button View Full Size, which lies beside a heading and would cover it.
+  .npn-critique-reply-modal :is(.d-modal__header, .d-modal__footer),
+  .npn-critique-reply-modal .npn-critique-reply-modal__zoom-button {
     font-size: min(1em, 17px);
   }
 
@@ -169,7 +171,7 @@
   .top-lists .top-date-string,
   .badge-card .badge-link,
   .revised-image-banner__actions .btn,
-  html .cooked a.mention {
+  html .cooked a.mention.npn-mention {
     white-space: normal;
     overflow-wrap: anywhere;
   }
