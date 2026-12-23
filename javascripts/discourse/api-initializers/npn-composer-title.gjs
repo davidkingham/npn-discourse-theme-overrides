@@ -1,13 +1,8 @@
 import Component from "@glimmer/component";
+import { action } from "@ember/object";
+import didInsert from "@ember/render-modifiers/modifiers/did-insert";
 import { service } from "@ember/service";
-import { modifier } from "ember-modifier";
 import { apiInitializer } from "discourse/lib/api";
-
-const focusTitle = modifier((element, [wanted]) => {
-  if (wanted) {
-    element.closest(".title-input")?.querySelector("input")?.focus();
-  }
-});
 
 // A new topic starts with the cursor in its title. But Discourse gives the title
 // the cursor only after everything has rendered, and by then the plain text
@@ -18,10 +13,20 @@ const focusTitle = modifier((element, [wanted]) => {
 class TitleFirst extends Component {
   @service composer;
 
-  // Read once, like Discourse's own title does, so nothing moves the cursor later.
-  wanted = this.composer.focusTarget === "title";
+  // did-insert runs once and never again. A modifier made with ember-modifier
+  // would run again whenever something read in it changes. Focusing runs
+  // Discourse's own handlers, and they read the draft, so choosing a category
+  // would pull the cursor back to the title.
+  @action
+  focusTitle(element) {
+    if (this.composer.focusTarget === "title") {
+      element.closest(".title-input")?.querySelector("input")?.focus();
+    }
+  }
 
-  <template><span hidden {{focusTitle this.wanted}}></span></template>
+  <template>
+    <span hidden {{didInsert this.focusTitle}}></span>
+  </template>
 }
 
 export default apiInitializer((api) => {
