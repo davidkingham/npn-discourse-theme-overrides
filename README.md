@@ -83,6 +83,11 @@ A rebuild of the forum brings the newest version too.
 On GitHub, open the pull request that made the change and press **Revert**. Merge the
 new pull request that this makes, and then do steps 2 to 4 above.
 
+There is one exception. The pull request that moved the 12 old components here (see
+below) also took over their work. Before you revert that one, switch the 12 on again
+under Included components in the theme's settings. Without them and without these
+styles, the forum loses much of its look.
+
 ## The old components
 
 These styles used to be in 12 components that were made in the forum's admin. They're
