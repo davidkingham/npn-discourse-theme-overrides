@@ -73,8 +73,8 @@ body.navigation-topics #create-topic {
   display: none !important;
 }
 
-/* Create Topic: primary action, flat and consistent */
-#create-topic,
+/* The old Create Post button in the header. It only shows while this
+   component's create_post_menu setting is off. */
 .custom-header-links .top-level-links .custom-header-link {
   background: var(--primary-500) !important;
   border: 1px solid var(--primary-600);
@@ -436,7 +436,10 @@ body.custom-wizard {
     color: var(--tertiary) !important;
 }
 
-.custom-footer .third-box .social .social-link i {
+/* The Instagram icon gets the theme's green. This rule used to look for an "i"
+   tag, which Discourse no longer uses, so the icon had the color of the page.
+   api-initializers/npn-footer-icon.gjs picks the icon itself. */
+.custom-footer .third-box .social .social-link .d-icon {
     color: var(--tertiary) !important;
 }
 
