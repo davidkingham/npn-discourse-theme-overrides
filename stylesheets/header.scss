@@ -35,6 +35,9 @@
   // More room around each link in a menu, so it's easier to press.
   .submenu-link {
     padding: 0.7em 1em !important;
+    // Drawn inside the link, or the menu cuts off the sides of the frame that
+    // shows where the keyboard is.
+    outline-offset: -2px;
   }
 }
 
