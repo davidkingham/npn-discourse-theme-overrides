@@ -21,7 +21,13 @@
   }
 
   // The menu that opens: a thin line around it, and round corners at the bottom.
+  // It's never taller than the room under the bar, which is 40 pixels high. In a
+  // low window, like a laptop at 200% zoom, a long menu scrolls inside itself.
+  // Before this, its last links couldn't be reached.
   .d-dropdown-menu {
+    box-sizing: border-box;
+    max-height: calc(100dvh - 40px);
+    overflow-y: auto;
     border: 1px solid var(--primary-low);
     border-radius: 0 0 10px 10px;
   }
@@ -29,6 +35,9 @@
   // More room around each link in a menu, so it's easier to press.
   .submenu-link {
     padding: 0.7em 1em !important;
+    // Drawn inside the link, or the menu cuts off the sides of the frame that
+    // shows where the keyboard is.
+    outline-offset: -2px;
   }
 }
 
@@ -84,6 +93,25 @@ html.anon {
     z-index: 1001;
   }
 
+  // In a narrow window, the last menus would run off its right edge, so they open
+  // toward the left. Account always would, the other two only when a member has
+  // chosen larger text.
+  &[title="Account"] .d-header-dropdown {
+    @include viewport.between(sm, md) {
+      left: auto;
+      right: 0;
+    }
+  }
+
+  html:is(.text-size-larger, .text-size-largest)
+    &:is([title="Inspiration"], [title="About"], [title="Account"])
+    .d-header-dropdown {
+    @media (40rem <= width < 54rem) {
+      left: auto;
+      right: 0;
+    }
+  }
+
   // On a touch screen, a tap leaves the heading marked as "under the mouse". The
   // menu would stay open after it was tapped closed, and an iPhone would use up
   // the first tap. So there, only the button opens a menu.
@@ -97,6 +125,31 @@ html.anon {
 // ---------------------------------------------------------------------------
 // The header
 // ---------------------------------------------------------------------------
+
+// In a window 640 to 767 pixels wide, like a laptop at 200% zoom, the search box,
+// the lists behind your photo and the sidebar's list slide in from the side, as
+// on a phone. They start at the very top of the window, but the menu bar stays
+// there too and lies above the header, so it covered their first lines. While
+// one of them is open, the bar goes down to the header's own level, 1000, and the
+// header, which comes after it on the page, covers it. Don't raise the header
+// instead: the small menus that open from the sidebar's list have 1001, and would
+// end up behind it.
+@include viewport.from(sm) {
+  .header-submenus:has(~ .d-header-wrap .menu-panel.slide-in) {
+    z-index: 1000;
+  }
+}
+
+// Someone who goes back up a page with Shift+Tab sees where they are. The browser
+// scrolls each link and button just into the window, where the menu bar and the
+// header covered it. This tells it to leave room for both. Discourse keeps their
+// height in --header-offset. ":where" keeps the rule weak, so a part of a page
+// that sets its own room still wins. The lists that open under Categories and
+// Tags are left out. They scroll by themselves, and with this room the row you're
+// on could end up outside a short list.
+:where(#main-outlet) :focus-visible:where(:not(.select-kit-body *)) {
+  scroll-margin-top: calc(var(--header-offset, 0px) + 0.5rem);
+}
 
 // The logo, a little lower and smaller than Discourse makes it, so it lines up
 // with the buttons.
