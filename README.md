@@ -69,8 +69,13 @@ connection, are in `locales/en.yml`.
 turns the Create Post menu on, and `admin_account` is the username that gets the red
 warning. `settings.yml` says more about them.
 
-`common/head_tag.html` is one line that lets Chrome on Android follow the phone's text
-size.
+`common/head_tag.html` does two things. One line lets Chrome on Android follow the
+phone's text size. The rest fetches the forum's typefaces while the forum is still
+loading. The component **Google Fonts** asks for them only once the page is on the screen,
+so the words changed typeface in front of the reader, lines broke elsewhere, and the lists
+jumped. After a change of typeface in that component, copy its new address (the one that
+starts with `https://fonts.googleapis.com/css2`) and the names into this file. An old
+address does no harm, but the jump comes back.
 
 `not-loaded/` keeps the code of old components for their history. Discourse doesn't
 read it.
