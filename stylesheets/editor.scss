@@ -1,3 +1,5 @@
+@use "lib/viewport";
+
 // The editor, where you write a post, a reply or a message. The text sizes of its
 // preview are in topics.scss.
 
@@ -53,10 +55,31 @@
   }
 }
 
-// On a computer the box is 255 pixels high, and the line would leave room for a single
-// line of text. So the box gets the 40 pixels that the line takes, if the window has them.
-#reply-control.open:has(.npn-plain-box p) {
-  --min-height: clamp(255px, 100vh - var(--header-offset, 4em), 295px);
+// On a computer the box is 255 pixels high. The line takes one or two rows, and would
+// leave little room for the text or none. So the box gets the 62 pixels of two rows, as
+// far as the window and the keyboard leave room for them. On a phone held sideways,
+// Discourse fits the box to that room and lets it scroll, so there it stays as it is.
+#reply-control.open:not(.--scrollable-landscape):has(.npn-plain-box p) {
+  --min-height: clamp(
+    255px,
+    var(--composer-vh, 1vh) * 100 - var(--header-offset, 4em),
+    317px
+  );
+
+  // A low window on a computer, mostly one that is zoomed in, hasn't room for both. The
+  // text is what counts, so the line is only for screen readers there.
+  @include viewport.from(sm) {
+    @media (height < 24rem) {
+      .npn-plain-box p {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        overflow: hidden;
+        clip-path: inset(50%);
+      }
+    }
+  }
 }
 
 // ---------------------------------------------------------------------------
