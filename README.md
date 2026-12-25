@@ -56,6 +56,7 @@ The rest come from the forum's color settings for light and dark mode.
 | `npn-draft-after-a-drop.gjs` | Stops a false "Draft is being edited in another window" after that |
 | `npn-message-over-reply.gjs` | Keeps an iPhone or iPad from standing still when a message comes over the reply box |
 | `npn-plain-box.gjs` | Opens the reply box with the plain editor, and a line that says so, when the usual one didn't load |
+| `npn-message-aloud.gjs` | Has a message window read aloud as it opens, for members who listen to the forum |
 | `npn-list-place.gjs` | Brings people back to the photograph they opened when they go Back to a list. It's for the masonry layout of Topic List Thumbnails. |
 | `npn-icon-retry.gjs` | Asks for the icons again when they didn't load |
 | `npn-text-limits.gjs` | Keeps the text on a phone between 16 and 28 pixels when it follows the phone's own setting |
