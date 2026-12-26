@@ -5,6 +5,11 @@ import { apiInitializer } from "discourse/lib/api";
 // a heart back puts it on again, and holding the heart shows the other reactions only
 // until the finger lifts. On a phone Discourse leaves the click out. This does the same
 // on wider screens. A mouse sends no touch, so nothing changes there.
+//
+// WHEN THIS CAN GO: once Discourse leaves the click out on every touch screen. That's
+// click() in discourse-reactions-reaction-button.gjs of its reactions plugin. To see it,
+// take this file out on a test copy, and tap a heart twice on an iPad. If the second tap
+// takes the heart back, this file isn't needed.
 const HEART = ".discourse-reactions-reaction-button";
 // What the finger has to be on for Discourse to act when it lifts
 const ACTS_ON_LIFT = `${HEART}, .reaction-button`;
