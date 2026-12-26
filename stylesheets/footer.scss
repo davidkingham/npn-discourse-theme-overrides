@@ -5,9 +5,10 @@
   border-top: 1px solid var(--primary-low);
   background-color: var(--primary-very-low) !important;
 
-  // The text is green, except for the sentence about NPN.
+  // The text has the color of links, green in light mode and pale grey in dark
+  // mode, except for the sentence about NPN.
   .flexbox {
-    color: var(--tertiary);
+    color: var(--d-link-color);
   }
 
   .first-box .blurb {
@@ -17,7 +18,7 @@
   .footer-section-link-wrapper a,
   .third-box .small-link,
   .third-box .social .social-link .d-icon {
-    color: var(--tertiary) !important;
+    color: var(--d-link-color) !important;
   }
 
   // The heading says Nature Photographers Network. The one from the component's

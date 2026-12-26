@@ -8,10 +8,10 @@
 // The tabs above a list, like Latest, New and Unread
 // ---------------------------------------------------------------------------
 
-// Green under the mouse.
+// Green under the mouse, with white words like a green button.
 .nav-pills > li > a:hover {
   background-color: var(--tertiary);
-  color: var(--primary-200);
+  color: var(--npn-button-text);
 }
 
 // Visitors who aren't signed in don't get the third tab. On the page of a tag, for
@@ -127,6 +127,18 @@ html.anon .list-controls .nav > li:nth-child(3) {
   color: var(--primary-high);
 }
 
+// The two speech bubbles in the place of a photograph, for a topic that has none. They
+// keep the pale grey that they had.
+.topic-list-thumbnail .thumbnail-placeholder {
+  color: var(--primary-600) !important;
+}
+
+// When someone last wrote, in the list of latest topics beside the categories. It's
+// the grey that dates have in every other list.
+.latest-topic-list-item .topic-last-activity a {
+  color: var(--primary-medium);
+}
+
 // ---------------------------------------------------------------------------
 // The weekly-challenge tag
 // ---------------------------------------------------------------------------
@@ -153,7 +165,7 @@ html.anon .list-controls .nav > li:nth-child(3) {
   background-color: transparent !important;
 
   .featured-tile {
-    border: 1px solid var(--primary-medium) !important;
+    border: 1px solid var(--primary-600) !important;
     border-radius: 10px;
 
     .topic-tile-thumbnail {

@@ -87,6 +87,33 @@ input:is(
   border-radius: 5px;
 }
 
+// The words in an empty field, like "Search". Browsers have a grey of their own for
+// them, which is too dark in dark mode.
+::placeholder {
+  color: var(--primary-medium);
+  opacity: 1;
+}
+
+// Where you fill something in: the pages of Create Post, the windows for a critique
+// and a revised photograph, and your preferences. The edges of the fields are clear
+// enough to see where to write, and the red words say what's missing.
+.npn-submissions,
+.npn-critique-reply-modal,
+.revised-image-modal,
+.user-preferences {
+  --input-border-color: var(--npn-soft-line);
+  --d-input-border: 1px solid var(--npn-soft-line);
+  --danger: var(--npn-error-text);
+}
+
+// Three that have an edge of their own: the title of a photograph, the box for a
+// critique, and "What did you change?" for a revised photograph.
+.npn-photo-form input.npn-photo-form__title,
+#npn-critique-reply-textarea:not(:focus),
+#revised-image-note:not(:focus) {
+  border-color: var(--npn-soft-line);
+}
+
 // Notices, like "You have no unread topics" or a warning in the admin: round
 // corners and a soft shadow.
 .alert {
