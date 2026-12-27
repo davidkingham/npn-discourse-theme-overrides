@@ -16,6 +16,11 @@
     #000
   );
 
+  // The green of every other main button, like Reply and Save, and the darker one for
+  // under the mouse. White is easy to read on both (4.7 and 7 to 1).
+  --npn-main-button: #68776c;
+  --npn-main-button-hover: #535f56;
+
   // The words and icons on a green button. White in light and in dark mode.
   --npn-button-text: #fff;
 
@@ -75,11 +80,16 @@
       var(--primary-medium)
     )};
 
-  // Links, and links under the mouse. The green is too dark for links in dark
-  // mode, so they're a pale grey there.
-  --d-link-color: #{dark-light-choose(var(--tertiary), var(--quaternary))};
+  // Green words, like the tab you're on. In dark mode the green is too dark to read
+  // (3.2 to 1), so they're a pale grey there (6.4 to 1). Lines, icons and what's
+  // behind words stay green. The words are listed in stylesheets/green-words.scss.
+  --npn-green-words: #{dark-light-choose(var(--tertiary), var(--quaternary))};
+
+  // Links are such words too. Under the mouse they get darker in light mode, and
+  // paler in dark mode.
+  --d-link-color: var(--npn-green-words);
   --d-hover-link-color: #{dark-light-choose(
       var(--tertiary-hover),
-      var(--tertiary)
+      var(--primary)
     )};
 }

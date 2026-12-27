@@ -19,6 +19,8 @@
 @use "categories"; // category and tag pages
 @use "topics"; // posts and what's around them
 @use "text-size"; // how large the words are, on phones and computers
+@use "green-words"; // words that are green, and pale grey in dark mode
+@use "large-photographs"; // photographs in a topic, in a wide window
 @use "photo-viewer"; // photographs at full size
 @use "editor"; // where you write
 @use "notifications"; // the lists behind your photo

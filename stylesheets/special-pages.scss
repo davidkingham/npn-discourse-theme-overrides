@@ -37,11 +37,11 @@ body:has(.authorize-api-key) {
   a:nth-child(2) {
     padding: 20px 40px;
     border-radius: 10px;
-    background: var(--tertiary);
-    color: var(--primary-very-low);
+    background: var(--npn-main-button);
+    color: var(--npn-button-text);
 
     &:hover {
-      background: var(--primary-high);
+      background: var(--npn-main-button-hover);
     }
   }
 

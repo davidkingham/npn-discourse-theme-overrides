@@ -29,6 +29,8 @@ on the copy of the forum, so I couldn't prove that they're needed or not.
 | `topic-lists.scss` | Lists of topics and photographs, and the marks for new and unread |
 | `categories.scss` | The pages of categories and tags |
 | `topics.scss` | Posts and what's around them |
+| `green-words.scss` | Green words, which are pale grey in dark mode |
+| `large-photographs.scss` | The larger photograph in the first post of a topic, in a wide window |
 | `photo-viewer.scss` | Photographs at full size |
 | `editor.scss` | Where you write |
 | `notifications.scss` | The lists behind your photo |
@@ -48,6 +50,7 @@ The rest come from the forum's color settings for light and dark mode.
 | `npn-create-post.gjs` | Puts Create Post in the header. The button itself is in `components/`. |
 | `npn-menu-bar.gjs` | Opens the menus at the top with a tap, a click or the keyboard |
 | `npn-photo-viewer.gjs` | Decides who sees Download and Original image in the photo viewer |
+| `npn-large-photographs.gjs` | Works out how large a photograph gets in the first post of a topic, and which copy of it to load |
 | `npn-right-click.gjs` | Blocks the right-click menu on photographs |
 | `npn-light-bulb.gjs` | Adds the light bulb to the editor |
 | `npn-social-names.gjs` | Shows each member's own Instagram and other names on their page, and mends links from a web address with a slash after the name. The icons come from the component normalized-profile-links. |

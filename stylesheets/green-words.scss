@@ -1,0 +1,245 @@
+@use "lib/container";
+
+// Green words. In dark mode they're the pale grey that links have there, because the
+// green is too dark to read on a dark page. In light mode they stay green. Lines and
+// what's behind words are green in both.
+//
+// The color is --npn-green-words, in common/color_definitions.scss. These are the words
+// that Discourse, NPN's plugins and other components make green. The ones that this
+// component makes green itself are in the files for their part of the forum.
+//
+// If a word turns up in dark green after an update, look for its rule and add it here.
+
+// ---------------------------------------------------------------------------
+// Tabs, like Latest, and the ones on your profile
+// ---------------------------------------------------------------------------
+
+:root {
+  --d-nav-color--active: var(--npn-green-words);
+  --d-nav-color--hover: var(--npn-green-words);
+  --d-nav-border-color--active: var(--tertiary);
+}
+
+// Discourse gives the line under a tab the color of its words. It stays green.
+.nav-pills > li a.active,
+.nav-pills > li button.active,
+.topics-replies-toggle.active,
+.d-tabs__tab[aria-selected="true"],
+.d-editor-translation-preview-header__controls .btn.active {
+  &::after {
+    background: var(--tertiary);
+  }
+}
+
+// The one you're on in the bar at the bottom of a phone.
+.d-tab-bar .tab.active {
+  color: var(--npn-green-words);
+}
+
+// ---------------------------------------------------------------------------
+// Buttons without a color behind them
+// ---------------------------------------------------------------------------
+
+:root {
+  --d-button-flat-text-color: var(--npn-green-words);
+}
+
+.btn-transparent.back-button,
+.search-menu
+  .search-menu-initial-options
+  .search-menu-recent
+  .btn.clear-recent-searches {
+  --d-button-transparent-text-color: var(--npn-green-words);
+  --d-button-transparent-icon-color: var(--npn-green-words);
+}
+
+.btn-link,
+.btn-link:focus-visible,
+.d-toc-footer-icons button {
+  color: var(--npn-green-words);
+}
+
+// Main buttons with nothing behind them, like "Reset emoji" in the settings of a chat.
+.btn.btn-transparent.--primary {
+  color: var(--npn-green-words);
+
+  &:is(:hover, :focus-visible) {
+    color: var(--d-hover-link-color);
+  }
+}
+
+// "75%" and "50%" under a photograph while you write.
+.d-editor-preview .image-wrapper .button-wrapper .scale-btn:not(.active) {
+  color: var(--npn-green-words);
+}
+
+// Reply and Save under the text you write, on a phone: words with a line around them.
+@include container.until(sm) {
+  .composer-footer .submit-panel .save-or-cancel .btn.btn-primary {
+    color: var(--npn-green-words);
+  }
+
+  .discourse-no-touch
+    .composer-footer
+    .submit-panel
+    .save-or-cancel
+    .btn.btn-primary:hover {
+    color: var(--npn-button-text);
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Lists of topics
+// ---------------------------------------------------------------------------
+
+// "See 3 new or updated topics", the date of an event beside its title, and "read more"
+// under a pinned topic.
+.alert.alert-info.clickable,
+.header-topic-title-suffix-outlet .event-date,
+.topic-list .topic-excerpt-more {
+  color: var(--npn-green-words);
+}
+
+// "All categories" and "All tags" in the lists above it.
+.select-kit.combo-box.category-drop
+  .select-kit-row:is(
+    [data-value="all-categories"],
+    [data-value="no-categories"]
+  ),
+.select-kit.combo-box.tag-drop
+  .select-kit-row:is([data-value="all-tags"], [data-value="no-tags"]),
+.d-select__content.--kind-select-category-filter
+  .d-select__option:is(
+    [data-value="all-categories"],
+    [data-value="no-categories"]
+  ),
+.d-select__option.--create,
+.d-select__retry,
+.d-tag-drop__shortcut,
+.select-kit.combo-box .select-kit-collection .collection-header a {
+  color: var(--npn-green-words);
+}
+
+// ---------------------------------------------------------------------------
+// In a topic
+// ---------------------------------------------------------------------------
+
+// The numbers of views, likes and people under the first post, "Last read" on the
+// timeline, and the number of the post you're at on a phone.
+.topic-map__contents
+  .topic-map__stats
+  :is(.fk-d-menu__trigger, .topic-map__stat)
+  .number,
+.timeline-container .topic-timeline .timeline-last-read .progress,
+#topic-progress-wrapper #topic-progress,
+.conversation-map__reading {
+  color: var(--npn-green-words);
+}
+
+// Links in the box that shows a page from another site, and links that are code.
+aside.onebox .onebox-body a[href],
+aside.onebox .onebox-body a[href]:visited,
+a > code {
+  color: var(--npn-green-words);
+}
+
+// A bookmark's menu.
+.bookmark-menu-content .bookmark-menu__title {
+  color: var(--npn-green-words);
+}
+
+// ---------------------------------------------------------------------------
+// Menus, search, and pages about members
+// ---------------------------------------------------------------------------
+
+// Search and its results.
+.search-menu .search-link .topic-title,
+.search-menu-container .search-link .topic-title,
+.search-menu .results .heading .clear-recent-searches,
+.search-menu-container .results .heading .clear-recent-searches,
+.menu-panel
+  :is(.widget-link, .search-link, .categories-link):is(.show-help, .filter) {
+  color: var(--npn-green-words);
+}
+
+// Profiles, cards, groups and preferences.
+.select-kit.dropdown-select-box.notifications-filter
+  .notifications-filter-header
+  .header-text,
+:is(.user-card, .group-card) .second-row .bio a:not(.mention),
+.user-stream .draft-title,
+.groups .group-link,
+.user-profile-badges__more,
+.user-preferences .instructions a[href],
+.user-preferences .pref-user-api-keys .user-api-key__scopes-toggle a,
+.pref-email .resend-email-confirmation,
+#security-key a {
+  color: var(--npn-green-words);
+}
+
+// A tip for new members has a button in the color of the page, and the notice that the
+// forum was updated has a link.
+[data-content][data-identifier="user-tip"] .btn-primary,
+.software-update-prompt .update-prompt-message {
+  color: var(--npn-green-words);
+}
+
+// ---------------------------------------------------------------------------
+// NPN's plugins
+// ---------------------------------------------------------------------------
+
+// Create Post and its forms.
+.npn-chooser__note,
+.npn-ask-ideas > summary,
+.npn-ask-ideas__action,
+.npn-photo-form__camera-edit,
+.npn-photo-form__summary-title-edit,
+.npn-tag-suggestions__all,
+.npn-project-strip__tile.is-alternate figcaption,
+.npn-image-form__drafts > summary:hover,
+.npn-expandable summary:hover,
+.npn-chip:hover,
+.npn-photo-metadata__again:hover,
+.npn-photo-form__add-row:is(:hover, :focus-visible),
+.npn-photo-form__pill:hover {
+  color: var(--npn-green-words);
+}
+
+// The window for a critique. Some of these are written twice in the plugin, and here
+// too, or they'd be too weak to count.
+.npn-critique-reply-modal__pinned-request-toggle.btn,
+.npn-critique-reply-modal__edit-composer.npn-critique-reply-modal__edit-composer,
+.npn-critique-reply-modal__fallback-action.npn-critique-reply-modal__fallback-action,
+.npn-critique-reply-modal__fallback-action.npn-critique-reply-modal__fallback-action:is(
+    :hover,
+    :focus
+  ),
+.npn-critique-reply-modal__processing-example-trigger.npn-critique-reply-modal__processing-example-trigger.is-open,
+.npn-critique-reply-modal__retrace.npn-critique-reply-modal__retrace.is-active,
+.npn-critique-reply-modal__area-shape-toggle-button:is(.is-selected, :hover),
+.npn-critique-reply-modal__more-ideas-toggle:is(:hover, :focus),
+.npn-critique-reply-modal__crop-ratio-button:hover:not(.is-selected),
+.npn-critique-reply-modal__version-button:hover,
+.npn-critique-reply-modal__large-image-view-button:hover,
+.npn-critique-reply-modal__visual-tools-summary:hover,
+.npn-critique-reply-modal__pane-scroll-cue:hover,
+.npn-critique-reply-modal__image-picker-pill:hover,
+.npn-critique-image-reference__hint,
+.npn-critique-image-reference__note-popover-title,
+.is-alternate .npn-project-wall__number {
+  color: var(--npn-green-words);
+}
+
+// Awards, the marks on photographs that wait for a critique, the weekly challenge and
+// the map.
+.npn-award-button.--given,
+.npn-award-modal__owner-only,
+.npn-critique-chip,
+.npn-tier-badge.--healthy,
+.npn-feed-card:hover .npn-feed-card__title,
+.npn-weekly-challenges__link:hover .npn-weekly-challenges__item-title,
+.d-templates .template-item-source-link:hover,
+.locations-map .btn:hover,
+.locations-map a:hover {
+  color: var(--npn-green-words);
+}
