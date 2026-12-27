@@ -50,6 +50,7 @@ The rest come from the forum's color settings for light and dark mode.
 | `npn-photo-viewer.gjs` | Decides who sees Download and Original image in the photo viewer |
 | `npn-right-click.gjs` | Blocks the right-click menu on photographs |
 | `npn-light-bulb.gjs` | Adds the light bulb to the editor |
+| `npn-social-names.gjs` | Shows each member's own Instagram and other names on their page, and mends links from a web address with a slash after the name. The icons come from the component normalized-profile-links. |
 | `npn-composer-title.gjs` | Puts the cursor in the title of a new topic |
 | `npn-admin-account.gjs` | Notices when you're signed in as the site's own admin account |
 | `npn-dropped-connection.gjs` | Keeps what a member wrote when the connection drops as they press Reply. Its two helpers are in `lib/`. |

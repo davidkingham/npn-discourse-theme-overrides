@@ -33,6 +33,18 @@
   z-index: 1000;
 }
 
+// The names a member uses elsewhere, like Instagram, show below their name as icons
+// that are links. The component normalized-profile-links makes those. Discourse lists
+// the same names once more as plain words, and that second list is hidden here. The
+// first class of each pair is for the member's own page, the second for the card.
+// With that component switched off, the words are back.
+@each $name in instagram, x, flickr, blue-sky, you-tube, vimeo, facebook {
+  .user-main:has(.normalized-user-fields) .public-user-field.#{$name},
+  .user-card:has(.normalized-user-fields) .public-user-field__#{$name} {
+    display: none;
+  }
+}
+
 // ---------------------------------------------------------------------------
 // The small round badge on a member's photo, which shows their group
 // ---------------------------------------------------------------------------
