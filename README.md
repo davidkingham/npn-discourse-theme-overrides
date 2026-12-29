@@ -54,6 +54,9 @@ The rest come from the forum's color settings for light and dark mode.
 | `npn-admin-account.gjs` | Notices when you're signed in as the site's own admin account |
 | `npn-dropped-connection.gjs` | Keeps what a member wrote when the connection drops as they press Reply. Its two helpers are in `lib/`. |
 | `npn-draft-after-a-drop.gjs` | Stops a false "Draft is being edited in another window" after that |
+| `npn-message-over-reply.gjs` | Keeps an iPhone or iPad from standing still when a message comes over the reply box |
+| `npn-plain-box.gjs` | Opens the reply box with the plain editor, and a line that says so, when the usual one didn't load |
+| `npn-message-aloud.gjs` | Has a message window read aloud as it opens, for members who listen to the forum |
 | `npn-list-place.gjs` | Brings people back to the photograph they opened when they go Back to a list. It's for the masonry layout of Topic List Thumbnails. |
 | `npn-icon-retry.gjs` | Asks for the icons again when they didn't load |
 | `npn-text-limits.gjs` | Keeps the text on a phone between 16 and 28 pixels when it follows the phone's own setting |
@@ -62,15 +65,20 @@ The rest come from the forum's color settings for light and dark mode.
 If one of them breaks after a Discourse update, the others and the forum carry on,
 and admins see a notice at the top of the page.
 
-**The words** on the Create Post menu and the light bulb, and the message after a dropped
-connection, are in `locales/en.yml`.
+**The words** on the Create Post menu and the light bulb, the message after a dropped
+connection, and the line above the plain editor are in `locales/en.yml`.
 
 **Two settings** are on the component's page in the forum's admin: `create_post_menu`
 turns the Create Post menu on, and `admin_account` is the username that gets the red
 warning. `settings.yml` says more about them.
 
-`common/head_tag.html` is one line that lets Chrome on Android follow the phone's text
-size.
+`common/head_tag.html` does two things. One line lets Chrome on Android follow the
+phone's text size. The rest fetches the forum's typefaces while the forum is still
+loading. The component **Google Fonts** asks for them only once the page is on the screen,
+so the words changed typeface in front of the reader, lines broke elsewhere, and the lists
+jumped. After a change of typeface in that component, copy its new address (the one that
+starts with `https://fonts.googleapis.com/css2`) and the names into this file. An old
+address does no harm, but the jump comes back.
 
 `not-loaded/` keeps the code of old components for their history. Discourse doesn't
 read it.

@@ -1,3 +1,5 @@
+@use "lib/viewport";
+
 // The editor, where you write a post, a reply or a message. The text sizes of its
 // preview are in topics.scss.
 
@@ -34,6 +36,50 @@
 // background. (Not seen during the cleanup of December 2026.)
 .suggestion-button {
   background: transparent;
+}
+
+// ---------------------------------------------------------------------------
+// The line that says that the usual editor didn't load
+// ---------------------------------------------------------------------------
+
+// The script npn-plain-box adds it. It comes after the text on the page, and this puts
+// it above. It's empty and takes no room when all is well.
+.npn-plain-box {
+  order: -1;
+
+  p {
+    margin: 0;
+    padding: var(--space-2) var(--space-4);
+    color: var(--primary-high);
+    font-size: var(--font-down-1);
+  }
+}
+
+// On a computer the box is 255 pixels high. The line takes one or two rows, and would
+// leave little room for the text or none. So the box gets the 62 pixels of two rows, as
+// far as the window and the keyboard leave room for them. On a phone held sideways,
+// Discourse fits the box to that room and lets it scroll, so there it stays as it is.
+#reply-control.open:not(.--scrollable-landscape):has(.npn-plain-box p) {
+  --min-height: clamp(
+    255px,
+    var(--composer-vh, 1vh) * 100 - var(--header-offset, 4em),
+    317px
+  );
+
+  // A low window on a computer, mostly one that is zoomed in, hasn't room for both. The
+  // text is what counts, so the line is only for screen readers there.
+  @include viewport.from(sm) {
+    @media (height < 24rem) {
+      .npn-plain-box p {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        overflow: hidden;
+        clip-path: inset(50%);
+      }
+    }
+  }
 }
 
 // ---------------------------------------------------------------------------

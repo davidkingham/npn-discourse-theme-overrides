@@ -1,2 +1,19 @@
 <!-- Lets Chrome on Android follow the phone's text size. See stylesheets/text-size.scss. -->
 <meta name="text-scale" content="scale">
+
+<!-- Fetches the typefaces while the forum is still loading, so the lists don't jump. README.md says more. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<script>
+  (function () {
+    var link = document.createElement("link");
+    link.rel = "stylesheet";
+    link.href = "https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Alegreya:wght@400;600;700&display=swap";
+    link.onload = function () {
+      ["400 1em 'Alegreya Sans'", "700 1em 'Alegreya Sans'", "600 1em Alegreya"].forEach(function (font) {
+        document.fonts.load(font).catch(function () {});
+      });
+    };
+    document.head.appendChild(link);
+  })();
+</script>
