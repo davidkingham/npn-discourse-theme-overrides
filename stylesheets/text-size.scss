@@ -134,6 +134,18 @@
     font-size: min(1em, 17px);
   }
 
+  // That heading, Optional Visual Notes. The button is about 148px wide and 42px high.
+  // The heading keeps 156px free for it at the right. Where large text meets a small
+  // screen, not even its longest word fits beside the button, and there it starts
+  // below it. The sum is the width that the two need beside each other, less the width
+  // of the screen (100vw). If they fit, it's below zero and the heading stays where it
+  // was. If they don't, it's far above 46px.
+  .npn-critique-reply-modal__optional-visual-notes
+    > .npn-critique-reply-modal__optional-section-heading {
+    padding-top: clamp(0px, (8.8rem + 156px - 100vw) * 999, 46px);
+    padding-right: 156px;
+  }
+
   // The buttons under the reply box, to leave room for writing.
   #reply-control .save-or-cancel {
     font-size: min(1em, 20px);
@@ -160,13 +172,23 @@
     grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr));
   }
 
+  // The awards on the card behind a member's name: two beside each other, or one if
+  // the text is large. (40% leaves no room for three.)
+  .user-card .badge-section {
+    grid-template-columns: repeat(
+      auto-fit,
+      minmax(clamp(40%, 7rem, 100%), 1fr)
+    );
+  }
+
   // The full name on a post.
   html .topic-meta-data .names .full-name {
     flex-shrink: 1;
   }
 
   // The same name, the place on a photograph's card, the people on a member's Summary,
-  // the dates above the Top list, and the buttons about a revised photograph.
+  // the dates above the Top list, and the buttons about a revised photograph. Also the
+  // names in the list of categories, those awards, and the web address on the About page.
   html .topic-meta-data .names .full-name,
   html .topic-meta-data .names .full-name a,
   .location-label .btn,
@@ -177,7 +199,11 @@
   .top-lists .top-date-string,
   .badge-card .badge-link,
   .revised-image-banner__actions .btn,
-  html .cooked a.mention.npn-mention {
+  html .cooked a.mention.npn-mention,
+  .category-list h3 .badge-category__name,
+  .user-card .badge-section .user-badge,
+  .user-card .badge-section .badge-display-name,
+  .about__contact-info a {
     white-space: normal;
     overflow-wrap: anywhere;
   }
@@ -214,12 +240,29 @@
   }
 }
 
+// A LINK FOR THE KEYBOARD. "Skip to where you left off" waits above the top of the page
+// until someone reaches it with the Tab key. Discourse puts it 75px up. With very large
+// text on a phone the link is higher than that, and its lower part lay over the menu
+// bar. This puts it further up. With the Tab key it still comes down.
+:root {
+  --skip-links-offset: -12rem;
+}
+
 // The menu bar at the top, on a tablet or a phone on its side. The five headings stay
 // on one line, so their size stops where they fill the screen. (Narrow screens have a
 // menu button there.)
 @media (pointer: coarse) and (width >= 40rem) {
   .top-menu .menu-item-container {
     font-size: min(1em, 2.6vw);
+  }
+}
+
+// The same bar on a phone held upright. It has three headings there, and the third one,
+// Create Post, is only there for visitors who aren't signed in. With larger text it
+// ran off the screen.
+@media (width < 40rem) {
+  .top-menu .menu-item-container {
+    font-size: min(1em, 5.3vw);
   }
 }
 
