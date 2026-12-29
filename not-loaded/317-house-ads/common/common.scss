@@ -1,0 +1,34 @@
+.banner-ad {
+  display: flex;
+  justify-content: center;
+  clear: both;
+  margin-bottom: 20px;
+  box-sizing: border-box;
+  width: 100%; 
+
+  img {
+    max-width: 100%; /* Key change: Prevent image overflow */
+    height: auto;    /* Maintain aspect ratio */
+    
+    &.desktop {
+      display: block;
+    }
+    &.mobile {
+      display: none;
+    }
+  }
+}
+
+/* Adjust breakpoint as needed */
+@media only screen and (max-width: 768px) { 
+  .banner-ad {
+    img {
+      &.desktop {
+        display: none;
+      }
+      &.mobile {
+        display: block;
+      }
+    }
+  }
+}

@@ -1,3 +1,6 @@
 create_post_menu:
   default: false
   description: "Show the new Create Post menu in the header, and hide the two it replaces. Turn it off to go back."
+admin_account:
+  default: ""
+  description: "The username of the site's own admin account. While you're signed in to it, the header has a red line and the editor says so. Leave it empty for no warning."

@@ -1,0 +1,42 @@
+// The sidebar at the left, and the same list in the menu on phones. What's in it
+// is chosen in the admin and by each member. Only its looks and its order are here.
+
+// The same background as the header.
+#main-outlet-wrapper .sidebar-wrapper,
+.sidebar-footer-wrapper .sidebar-footer-container {
+  background-color: var(--header_background);
+}
+
+// Discourse fades the list out above the buttons at the bottom of the sidebar.
+// Without that, the last links stay easy to read.
+.sidebar-footer-wrapper .sidebar-footer-container::before {
+  background: none;
+}
+
+// Your own sections, like Community, and Categories come first. Tags and messages
+// come after them.
+.sidebar-custom-sections,
+.sidebar-section[data-section-name="categories"] {
+  order: -1;
+}
+
+// The headings are bold.
+.sidebar-section-wrapper .sidebar-section-header-text {
+  font-weight: bold;
+}
+
+// All icons in one dark color. Discourse gives each category its own.
+.sidebar-section-link-wrapper .sidebar-section-link-prefix.icon {
+  color: var(--primary-very-high) !important;
+}
+
+// Two links that aren't needed. The menu bar already leads to all categories and
+// to the member map.
+.sidebar-section-link-wrapper
+  .sidebar-section-link[data-link-name="all-categories"] {
+  display: none;
+}
+
+a[data-link-name="users map"] {
+  display: none !important;
+}

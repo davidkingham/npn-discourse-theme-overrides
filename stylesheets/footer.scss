@@ -1,0 +1,35 @@
+// The footer. It comes from the component "Easy Footer", and its words and links
+// are in that component's settings.
+
+.custom-footer {
+  border-top: 1px solid var(--primary-low);
+  background-color: var(--primary-very-low) !important;
+
+  // The text is green, except for the sentence about NPN.
+  .flexbox {
+    color: var(--tertiary);
+  }
+
+  .first-box .blurb {
+    color: var(--primary);
+  }
+
+  .footer-section-link-wrapper a,
+  .third-box .small-link,
+  .third-box .social .social-link .d-icon {
+    color: var(--tertiary) !important;
+  }
+
+  // The heading says Nature Photographers Network. The one from the component's
+  // settings is hidden, and this one takes its place.
+  .first-box .heading {
+    font-size: var(--font-up-1);
+    visibility: hidden;
+
+    &::after {
+      display: block;
+      content: "Nature Photographers Network";
+      visibility: visible;
+    }
+  }
+}

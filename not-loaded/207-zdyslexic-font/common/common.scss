@@ -1,0 +1,59 @@
+@font-face {
+  font-family: 'OpenDyslexic';
+	src: url('https://npnimages.s3.dualstack.us-west-1.amazonaws.com/original/3X/4/2/42ec676d3bcfaaf07fb9bad6434d4e726030451d.ttf');
+	font-style: normal;
+	font-weight: normal;
+} 
+
+@font-face {
+  font-family: 'OpenDyslexicBold';
+	src: url('https://npnimages.s3.dualstack.us-west-1.amazonaws.com/original/3X/1/f/1f1349a243bb11037c4430185ff83969df85506a.ttf');
+	font-style: normal;
+	font-weight: normal;
+} 
+
+$body_font: OpenDyslexic;
+$body_font_weight: normal;
+$normal-font-size: 18px;
+$smaller-font-size: 16px;
+$larger-font-size: 20px;
+$largest-font-size: 22px;
+$headline_font: OpenDyslexicBold;
+$headline_font_weight: bold;
+
+html {
+  font-family: $body_font !important;
+  // The important is needed because we're appending a font-name class to the HTML tag
+  // to apply custom fonts from the wizard
+  font-weight: $body_font_weight;
+  font-size: $normal-font-size;
+
+  &.text-size-smaller {
+    font-size: $smaller-font-size;
+  }
+
+  &.text-size-larger {
+    font-size: $larger-font-size;
+  }
+
+  &.text-size-largest {
+    font-size: $largest-font-size;
+  }
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-family: $headline_font;
+  font-weight: $headline_font_weight;
+}
+pre,
+code,
+kbd,
+samp,
+.modal.history-modal.markdown {
+  font-family: $body_font;
+}
+

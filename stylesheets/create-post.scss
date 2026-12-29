@@ -1,5 +1,9 @@
 @use "lib/viewport";
 
+// Create Post in the header: the green button, and the menu that opens from it. The
+// button and the menu are made in components/npn-create-post.gjs, their words are in
+// locales/en.yml, and the setting create_post_menu turns them on.
+
 // One Create Post in the header. Where this menu shows, hide the two that it
 // replaces: the component "Dropdown Header (Submit New Buttons)" and, on phones,
 // the Create Post entry of "Header Submenus 3.0". Everyone else keeps that
@@ -11,17 +15,16 @@ body:has(.npn-create-post-trigger) {
   }
 }
 
-// The green of the other main buttons, a shade darker so white reads on it.
+// The button.
 .npn-create-post-trigger.btn {
-  --npn-create-post-green: color-mix(in srgb, var(--tertiary) 86%, #000);
   gap: 0.5em;
   min-height: 40px;
   margin-inline: 0.5em;
   padding: 0.5em 0.8em;
   border: 1px solid transparent;
   border-radius: var(--d-border-radius);
-  background: var(--npn-create-post-green);
-  color: #fff;
+  background: var(--npn-button-green);
+  color: var(--npn-button-text);
   font-weight: 700;
   white-space: nowrap;
 
@@ -30,6 +33,7 @@ body:has(.npn-create-post-trigger) {
     color: inherit;
   }
 
+  // The small arrow, which turns over while the menu is open.
   .d-icon-fal-chevron-down {
     font-size: var(--font-down-2);
 
@@ -43,14 +47,14 @@ body:has(.npn-create-post-trigger) {
   }
 
   &:focus {
-    background: var(--npn-create-post-green);
-    color: #fff;
+    background: var(--npn-button-green);
+    color: var(--npn-button-text);
   }
 
   .discourse-no-touch &:hover,
   &.-expanded {
-    background: color-mix(in srgb, var(--npn-create-post-green) 85%, #000);
-    color: #fff;
+    background: var(--npn-button-green-hover);
+    color: var(--npn-button-text);
   }
 
   &:focus .d-icon,
@@ -58,6 +62,7 @@ body:has(.npn-create-post-trigger) {
     color: inherit;
   }
 
+  // A line around it for people who use the keyboard.
   &:focus-visible {
     outline: 2px solid var(--primary);
     outline-offset: 2px;
@@ -85,6 +90,7 @@ body:has(.npn-create-post-trigger) {
   }
 }
 
+// The menu: a list of choices, each with a round icon, a title and a line about it.
 .npn-create-post {
   box-sizing: border-box;
   width: 22.5em;
@@ -147,6 +153,7 @@ body:has(.npn-create-post-trigger) {
     text-wrap: pretty;
   }
 
+  // On phones it fills the width of the screen.
   @include viewport.until(sm) {
     width: 100%;
     padding: 0.5em 0.5em 1em;

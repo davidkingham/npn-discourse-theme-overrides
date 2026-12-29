@@ -1,0 +1,234 @@
+@use "lib/viewport";
+
+// Categories: the page that lists them all, the title and boxes at the top of a
+// category, and the lists where you choose one. Tags are at the end.
+
+// ---------------------------------------------------------------------------
+// The names and icons of categories, wherever they show
+// ---------------------------------------------------------------------------
+
+// Names are green on Categories, and icons are dark grey everywhere. Discourse gives
+// each icon the color of its category.
+.category-name {
+  color: var(--tertiary);
+}
+
+.badge-category__wrapper .badge-category .d-icon,
+.badge-category__wrapper .badge-category.--style-icon .d-icon {
+  color: var(--primary-high);
+}
+
+// Where you choose a category, only its name shows, without its description.
+.select-kit.combo-box:is(.category-chooser, .category-drop)
+  .select-kit-row
+  .category-desc {
+  display: none;
+}
+
+// ---------------------------------------------------------------------------
+// The title at the top of a category. It comes from the component "Category Headers
+// theme component".
+// ---------------------------------------------------------------------------
+
+div[class^="category-title-header"] {
+  padding-top: 0 !important;
+  background: var(--primary-very-low) !important;
+
+  .category-title-contents {
+    padding: 10px 10px 16px;
+
+    h1 {
+      margin: 0;
+      color: var(--primary) !important;
+    }
+
+    @include viewport.until(sm) {
+      padding: 10px !important;
+    }
+  }
+
+  // Links in the description are green, without a line under them.
+  .category-title-description a {
+    color: var(--tertiary) !important;
+    text-decoration: none;
+  }
+}
+
+.category-title-contents .category-title-description {
+  color: var(--primary) !important;
+}
+
+// "Read more" under the description.
+.category-about-url {
+  padding: 0 30px 20px;
+}
+
+// ---------------------------------------------------------------------------
+// The boxes for the parts of a category, for example in Learning
+// ---------------------------------------------------------------------------
+
+// Grey boxes with round corners at the right, and a colored line at the left.
+.category-boxes,
+.category-boxes-with-topics {
+  justify-content: left;
+
+  .category-box-inner {
+    height: 105px !important;
+    padding: 0.8em 1em 0 !important;
+    border-style: none;
+    background-color: var(--primary-low);
+  }
+
+  // Phones don't get them.
+  @include viewport.until(sm) {
+    display: none;
+  }
+}
+
+.category-boxes {
+  .category-box {
+    border-color: var(--tertiary) !important;
+
+    .category-box-inner {
+      border-radius: 0 10px 10px 0;
+
+      // Only the name shows, without the logo or the description.
+      .category-logo {
+        display: none;
+      }
+    }
+  }
+
+  .description {
+    display: none;
+  }
+
+  h3 {
+    margin-bottom: 0.8em;
+    color: var(--tertiary);
+  }
+}
+
+// A little paler under the mouse.
+.category-boxes .category-box-inner:hover,
+.category-boxes-with-topics .category-box-inner:hover img {
+  opacity: 0.8;
+}
+
+// ---------------------------------------------------------------------------
+// The page Categories
+// ---------------------------------------------------------------------------
+
+// The drop-down lists at the top aren't needed on a page that lists everything.
+body.navigation-categories ol.category-breadcrumb {
+  display: none;
+}
+
+.category-list {
+  // The headings "Category", "Topics" and "Latest": green and larger.
+  th {
+    color: var(--tertiary);
+    font-size: var(--font-up-1);
+  }
+
+  // No colored line beside each category.
+  td.category {
+    border-left: 0;
+  }
+}
+
+// The heading above the latest topics, at the right of that page.
+.latest-topic-list .table-heading,
+.top-topic-list .table-heading {
+  color: var(--tertiary);
+}
+
+// The number of replies isn't shown there.
+.latest-topic-list .posts-map,
+.top-topic-list .posts-map {
+  display: none;
+}
+
+// Visitors don't get the number of topics. Members do, but without the number
+// that's new this week.
+.anon .category-list .topics,
+td.topics > div:nth-child(1) {
+  display: none;
+}
+
+.category-description {
+  padding-bottom: 10px;
+}
+
+// The logo of a category, if it has one.
+.category-logo.aspect-image {
+  margin: 0.5em 0;
+}
+
+.categories-list .category {
+  .category-description {
+    color: var(--primary-very-high);
+  }
+
+  // The icon before a name, like the lock of a private category.
+  h3 .d-icon {
+    width: 1em !important;
+    height: 1em !important;
+  }
+}
+
+// On phones each category is a block of its own, with one line above it. This takes
+// away the other lines, the room between blocks, the logo, the topics inside it and
+// its last line.
+@include viewport.until(sm) {
+  .category-list-item {
+    margin: 0 !important;
+    padding: 0;
+    border-color: var(--npn-category-line) !important;
+    border-bottom: none !important;
+    border-left: none;
+
+    > footer {
+      display: none;
+    }
+  }
+
+  // The same for a category inside another. (Not seen during the cleanup of December
+  // 2026.)
+  .subcategory-list-item {
+    border-left: none;
+  }
+
+  .category-list-item.category *,
+  .category-list-item.category *::before,
+  .category-list-item.category *::after {
+    padding-bottom: 2px;
+  }
+
+  .mobile-view tr.category-topic-link,
+  .categories-list .category .category-logo.aspect-image {
+    display: none;
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Tags
+// ---------------------------------------------------------------------------
+
+// The title at the top of a tag's page, from the component "Tag Banners". Tags are
+// written in small letters, so this gives the words a capital.
+.tag-title-header .tag-title-contents {
+  padding: 10px;
+
+  h1 {
+    text-transform: capitalize;
+  }
+}
+
+// Where you choose a tag, the number of topics that have it isn't shown. (Not seen
+// during the cleanup of December 2026.)
+.select-kit:is(.tag-chooser, .mini-tag-chooser, .tag-drop)
+  .select-kit-row
+  .discourse-tag-count {
+  display: none;
+}

@@ -1,0 +1,44 @@
+
+
+
+
+.badge-posts :after {
+    content:' ・'; 
+}
+
+.d-header-icons .d-icon {
+    color: #19546B !important;
+}
+
+//:root {
+//    --d-max-width: 3000px;
+//    --topic-body-width: 2000px;
+//}
+
+//.lightbox img {
+//   margin-bottom: 42px;
+//}
+
+.meta .informations {
+    display: none;
+}
+
+.meta {
+    background: rgba(0, 0, 0, 0);
+    color: white;
+    justify-content: center;
+    position: relative;
+    visibility: visible !important;
+}
+
+.discourse-no-touch a.lightbox:hover {
+    box-shadow: none;
+}
+
+.meta .d-icon {
+    display: none;
+}
+
+.meta .filename {
+    white-space: normal;
+}

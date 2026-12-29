@@ -1,0 +1,13 @@
+body:not(.category-discussions):not(.category-discussions-general-discussion):not(.category-discussions-post-processing):not(.category-discussions-gear):not(.category-discussions-business):not(.category-discussions-creative-vision):not(.category-discussions-avian-discussion):not(.category-discussions-landscape-discussion):not(.category-discussions-flora-discussion):not(.category-discussions-wildlife-discussion):not(.category-discussions-articles):not(.category-discussions-macro-discussion):not(.category-discussions-tips-and-tricks):not(.category-discussions-):not(.category-classifieds):not(.category-community-events):not(.category-workshop-listings)
+{
+    .topic-list .views {
+    	display: none; //hide views in category views
+    }
+    .topic-list .posts {
+    	display: none; //hide replies in category views
+    }
+}
+
+.topic-views.inline.sub {
+    display: none; //hide views in tile view
+}

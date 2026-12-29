@@ -1,7 +1,48 @@
-:root {
-  --mention-bg: #{dark-light-choose(var(--primary-low), var(--primary-300))};
-  --mention-hover-bg: #{dark-light-choose(var(--primary-low-mid), var(--primary-medium))};
+// The colors that have a name of their own.
+//
+// The theme's colors (its green, the text, the background) are set in the
+// forum's admin, for light and for dark mode, and the other files use those.
+// The ones here are either mixed from them or don't exist there. To change one
+// everywhere, change it here.
 
+:root {
+  // The green behind white words on New Topic and Create Post. It's the theme's
+  // green, a little darker, because white is easier to read on it (5.4 to 1, and
+  // 4.5 is the usual minimum). The second one is for under the mouse.
+  --npn-button-green: color-mix(in srgb, var(--tertiary) 86%, #000);
+  --npn-button-green-hover: color-mix(
+    in srgb,
+    var(--npn-button-green) 85%,
+    #000
+  );
+
+  // The words and icons on a green button. White in light and in dark mode.
+  --npn-button-text: #fff;
+
+  // The blue for "new" in topic lists. The darker one is for behind a number,
+  // since white is hard to read on the first (3 to 1, against 5 to 1).
+  --npn-new-blue: #4d9cc6;
+  --npn-new-blue-dark: color-mix(in srgb, var(--npn-new-blue) 75%, #000);
+
+  // The line above each category on the page Categories, on phones.
+  --npn-category-line: #485769;
+
+  // The red of the warning that you're signed in as the admin.
+  --npn-admin-red: #c62828;
+
+  // Someone's name in a post, like @name, and the same under the mouse.
+  // Discourse reads the first of these itself.
+  --mention-bg: #{dark-light-choose(var(--primary-low), var(--primary-300))};
+  --mention-hover-bg: #{dark-light-choose(
+      var(--primary-low-mid),
+      var(--primary-medium)
+    )};
+
+  // Links, and links under the mouse. The green is too dark for links in dark
+  // mode, so they're a pale grey there.
   --d-link-color: #{dark-light-choose(var(--tertiary), var(--quaternary))};
-  --d-hover-link-color: #{dark-light-choose(var(--tertiary-hover), var(--tertiary))};
+  --d-hover-link-color: #{dark-light-choose(
+      var(--tertiary-hover),
+      var(--tertiary)
+    )};
 }

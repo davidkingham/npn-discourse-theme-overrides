@@ -1,0 +1,465 @@
+// old
+//$npnlight-blue: #19546B;
+//$npnlight-bluehover: #298cb3;
+//$npnlight-extralightgrey: #F8F9F9;
+//$npnlight-lightgrey: #F5F5F5;
+//$npnlight-midgrey: #EAEAED;
+//$npnlight-middarkgrey: #D4D4DC;
+//$npnlight-middarkergrey: #707176;
+//$npnlight-darkgrey: #35373E;
+//$npnlight-ultradarkgrey: #1d1e22;
+//$npnlight-text: #32343B;
+//$npnlight-alert: #006288;
+//$npnlight-white: white;
+//$npnlight-bluelinks: #37B8EB;
+
+
+
+$npnlight-blue: #8B6B42;
+$npnlight-bluehover: #A47D52;
+$npnlight-extralightgrey: #F8F9F9;
+$npnlight-lightgrey: #F5F5F5;
+$npnlight-midgrey: #F1F0EE;
+$npnlight-middarkgrey: #D4D4DC;
+$npnlight-middarkergrey: #707176;
+$npnlight-darkgrey: #35373E;
+$npnlight-ultradarkgrey: #1d1e22;
+$npnlight-text: #32343B;
+$npnlight-alert: #006288;
+$npnlight-white: white;
+$npnlight-bluelinks: #38A1DB;
+
+body.category-light-club .topic-list,
+body.category-light-club .topic-body {
+    background: rgba(255, 255, 255, 0.8);
+}
+
+a.linkify-word.no-track-link {
+    color: #6D8B9F;
+}
+
+a.linkify-word.no-track-link:visited {
+    color: #2D6A8F;
+}
+
+a.linkify-word.no-track-link:hover {
+    color: #4EBBFF;
+}
+
+body.custom-wizard .d-editor-textarea-wrapper, body.custom-wizard .d-editor-preview-wrapper {
+    background-color: $npnlight-lightgrey;
+}
+
+.moderator .regular>.cooked {
+    background-color: #FF999A;
+    border-radius: 10px;
+}
+
+.category-beginners {
+    background: #edffed;
+}
+
+.top-menu {
+    border-bottom: 1px solid $npnlight-midgrey;
+}
+
+body.custom-wizard {
+    background: whitesmoke !important;
+}
+
+body.custom-wizard .wizard-column .wizard-btn {
+    background: $npnlight-blue;
+    color: white;
+}
+
+.user-card, .group-card {
+    border: 1px solid $npnlight-blue;
+}
+
+.featured-tiles-container .featured-tile {
+    border: 1px solid #7C7973 !important;
+}
+
+.badge-wrapper.none {
+    color: #FEDA6A;
+}
+
+.topic-thumbnails-grid .activity, .topic-thumbnails-grid .main-link, .topic-thumbnails-grid .posters, .topic-thumbnails-masonry .activity, .topic-thumbnails-masonry .main-link, .topic-thumbnails-masonry .posters {
+    background-color: $npnlight-lightgrey !important;
+}
+
+.topic-thumbnails-grid tr, .topic-thumbnails-masonry tr {
+    background-color: $npnlight-lightgrey !important;
+    border: 1px solid #7C7973 !important;
+}
+
+.tlp-featured-topics.has-topics .topics .tlp-featured-topic .featured-details img.thumbnail {
+     border: 1px solid $npnlight-midgrey;
+}
+
+.tiles-style .tiles-grid-item {
+    border: 1px solid $npnlight-midgrey;
+}
+
+.tiles-style .topic-title a.title {
+    color: $npnlight-ultradarkgrey !important;
+}
+
+.first.new-user:not(.staff) a {
+    color: var(--primary-high-or-secondary-low) !important;
+}
+
+.portfolio-button-inner {
+    background: $npnlight-blue !important;
+}
+
+.portfolio-button-inner svg {
+    color: white !important;
+}
+
+.topic-next-button, .topic-next-button.btn .d-icon {
+    background-color: $npnlight-blue !important;
+}
+
+.topic-next-button, .topic-next-button.btn {
+    color: white !important;
+}
+
+.discourse-no-touch .topic-next-button {
+    color: white !important;
+}
+ 
+.tiles-style .tiles-grid-item:hover {
+    background: white !important;
+}
+
+.topic-next-button .d-icon-chevron-right {
+    color: white !important;
+}
+
+.move-up button {
+    background: $npnlight-blue !important;
+}
+
+.move-up button .d-icon-chevron-up {
+    color: white !important;
+}
+
+.tiles-style .tiles-grid-item:hover {
+    background: #E9EAED !important;
+}
+
+.fa-secondary {
+  color: $npnlight-blue;
+}
+
+.fa-primary {
+  color: $npnlight-middarkergrey;
+}
+
+.category-description {
+  color: $npnlight-text; 
+}
+.category-name {
+  color: $npnlight-text; 
+}
+.alert.alert-info {
+  background-color: $npnlight-alert !important;
+  color: $npnlight-white !important;
+}
+
+/* Category header theme component tweaks */
+.category-title-header a.mention {
+    background: var(--primary-low) !important;
+}
+
+div[class^="category-title-header"] .category-title-description a {
+    color: $npnlight-bluelinks !important;
+}
+
+category-title-header {
+    background: $npnlight-lightgrey !important;
+}
+
+.latest-topic-list .table-heading, .top-topic-list .table-heading {
+    color: $npnlight-text;
+}
+
+.category-list th {
+    color: $npnlight-text;
+}
+
+.categories-list .subcategories .category-name {
+    color: $npnlight-text;
+}
+
+.sticky-footer {
+    color: $npnlight-text;
+}
+
+.d-header {
+    border-top: 1px solid $npnlight-middarkgrey; //top grey border in header
+    background: #F3F2F0;
+}
+
+div#toprow-links a {
+    color: $npnlight-darkgrey;
+}
+
+.google-adsense .google-adsense-label h2:after {
+    color: $npnlight-darkgrey;
+}
+
+.google-dfp-ad .google-dfp-ad-label h2:after {
+    color: $npnlight-darkgrey;
+}
+
+.category-boxes h3 {
+    color: $npnlight-darkgrey;
+}
+
+.category-boxes .category-box-inner, .category-boxes-with-topics .category-box-inner {
+    background-color: $npnlight-lightgrey;
+}
+
+.b-header .nav-pills > li:nth-child(2) {
+	background-color: $npnlight-middarkgrey;
+}
+
+.spinner {
+    height: 35px;
+    width: 35px;
+    border: none;
+    box-shadow: inset 0 1px 1px $npnlight-blue;
+}
+
+.top-menu {
+    background: $npnlight-midgrey !important;
+}
+
+.top-menu .wrap > a {
+    color: $npnlight-text !important;
+}
+
+.top-menu .wrap > a.d-dropdown-open {
+    background: $npnlight-lightgrey !important;
+}
+
+.d-dropdown .d-dropdown-menu {
+    background: $npnlight-lightgrey !important;
+}
+
+.d-dropdown .d-dropdown-menu li > a {
+    color: $npnlight-text !important;
+}
+
+div#mobilenav .svg-icon {
+    fill: $npnlight-blue;
+}
+
+a#toggle-hamburger-brand-menu.icon.btn-flat svg.fa.d-icon.d-icon-bars.svg-icon.svg-node {
+    color: $npnlight-blue;
+}
+
+.tiles-grid-item {
+    background: $npnlight-extralightgrey;
+}
+
+.badge-wrapper .badge-category .d-icon {
+    color: #696B7F;
+}
+
+.badge-wrapper .badge-category .d-icon {
+    color: $npnlight-blue;
+}
+
+.groups-boxes .group-box .group-box-inner {
+    background: $npnlight-lightgrey;
+}
+
+div#toprow-links {
+    background: $npnlight-blue;
+}
+
+div#toprow-links a {
+    color: $npnlight-white;
+}
+
+.category-boxes .category-box {
+    border-color: $npnlight-blue !important;
+}
+
+.category-icon {
+    color: $npnlight-blue !important;
+}
+
+.category-badge-icon {
+    color: $npnlight-blue !important;
+}
+
+//.d-editor-button-bar .d-icon-far-image {
+//  color: $npnlight-white !important;
+//}
+
+//.d-editor-button-bar .d-icon-upload {
+//  color: $npnlight-white !important;
+//}
+
+//.d-editor-button-bar .upload.btn::after {
+//    color: $npnlight-white;
+//}
+
+//.d-editor-button-bar .upload.btn {
+//    background: $npnlight-blue;
+//}
+
+.banner-box h1, .banner-box h2, .banner-box h3 {
+    color: $npnlight-text !important;
+}
+
+.banner-box {
+    background-color: $npnlight-lightgrey !important;
+    color: $npnlight-text !important;
+}
+
+.banner-box .row .single-box .icon {
+    color: $npnlight-text !important;
+}
+
+.banner-box .row .single-box .btn.btn-icon-text {
+    background: $npnlight-blue !important;
+    color: $npnlight-white !important;
+}
+
+.banner-box .section-header .colored-line {
+    background: $npnlight-text !important;
+}
+
+.banner-box a {
+    color: $npnlight-bluelinks !important;
+}
+
+.image-critique-banner .critique-list {
+    color: $npnlight-text;
+}
+
+.image-critique-banner .critique-header {
+    color: $npnlight-text;
+}
+
+.image-critique-banner {
+    background: $npnlight-lightgrey;
+    border: 2px solid $npnlight-bluelinks;
+}
+
+//.custom-header-links {
+//    background-color: $npnlight-blue;
+//}
+
+//.custom-header-links .headerLink a {
+//    color: $npnlight-white !important;
+//}
+
+.discourse-post-event .event-date .month {
+    color: $npnlight-blue;
+}
+
+.top-menu .menu-item:hover, .top-menu .menu-item:active, .top-menu .menu-item:focus {
+    color: $npnlight-text !important;
+    background: $npnlight-lightgrey !important;
+}
+
+.top-menu .d-dropdown-menu {
+    background: $npnlight-white !important;
+}
+
+.top-menu .submenu-link:hover {
+    background-color: $npnlight-lightgrey !important;
+}
+
+.top-menu .menu-item {
+    color: $npnlight-text !important;
+}
+
+.top-menu .submenu-link {
+    color: $npnlight-text !important;
+}
+
+.discourse-no-touch .btn-primary {
+    background: $npnlight-blue !important;
+}
+
+.discourse-no-touch .btn-primary:hover {
+    background: $npnlight-bluehover !important;
+}
+
+#new-create-topic.btn {
+    background: $npnlight-blue;
+    color: $npnlight-white;
+}
+
+#new-create-topic.btn .d-icon {
+    color: $npnlight-white;
+}
+
+#new-create-topic.btn:hover {
+    background: $npnlight-bluehover;
+    color: $npnlight-white;
+}
+
+.d-icon-far-image {
+    color: $npnlight-white !important;
+}
+
+.mobile-file-upload::before {
+    color: $npnlight-white;
+}
+
+#nav-link-container .dropdown:hover .nav-link-submenu button:hover, #nav-link-container .dropdown:hover .nav-link-submenu a:hover, #nav-link-container .dropdown:hover .nav-link-submenu li:hover {
+    background-color: $npnlight-midgrey !important;
+}
+
+#nav-link-container .dropdown a {
+    background-color: $npnlight-lightgrey !important;
+}
+
+#nav-link-container .dropdown:hover .nav-link-submenu button, #nav-link-container .dropdown:hover .nav-link-submenu a, #nav-link-container .dropdown:hover .nav-link-submenu li {
+    background-color: $npnlight-lightgrey !important;
+}
+
+span.menu-title {
+    background-color: $npnlight-blue !important;
+}
+
+span.menu-title {
+    color: $npnlight-white !important;
+}
+
+#nav-link-container .dropdown a, #nav-link-container .dropdown button {
+    color: $npnlight-text !important;
+}
+
+#nav-link-container .dropdown:hover .nav-link-submenu {
+    border: solid 1px $npnlight-darkgrey !important;
+}
+
+.iconic-user-fields .fa {
+    color: $npnlight-blue !important;
+}
+
+.suggested-topics-wrapper {
+    background: $npnlight-lightgrey;
+}
+
+body.category-f-stop-collaborate-listen, body.category-landscape-photography-show {
+    background-image: none;
+}
+
+#banner .close .d-icon {
+    color: #32343B;
+}
+
+#banner {
+    background-color: #F5F5F5;
+}
+
