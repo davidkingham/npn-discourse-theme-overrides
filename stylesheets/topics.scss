@@ -188,6 +188,12 @@ pre > code {
   font-size: 1em;
 }
 
+// The word "Edited" beside the date, for people who can't open the post's history. It's
+// from npn-edited.gjs. The others have a pencil there.
+.npn-edited {
+  color: var(--primary-high);
+}
+
 // A notice above a post, for example that someone is new here or came back after a
 // while. The arrow points down at the post. On the first post it's a dot in a circle.
 .post-notice {
