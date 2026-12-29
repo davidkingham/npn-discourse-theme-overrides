@@ -103,6 +103,15 @@ html.anon {
     }
   }
 
+  // So does Create Post on phones, where it's the last heading. Its menu ran off the
+  // right edge on small phones, and with larger text on every phone.
+  &.create-post .d-header-dropdown {
+    @include viewport.until(sm) {
+      left: auto;
+      right: 0;
+    }
+  }
+
   html:is(.text-size-larger, .text-size-largest)
     &:is([title="Inspiration"], [title="About"], [title="Account"])
     .d-header-dropdown {
@@ -165,6 +174,21 @@ html.anon {
     max-width: min(8em, 100%);
     object-fit: contain;
     object-position: left center;
+  }
+}
+
+// On the smallest phones, under 352px wide, the buttons leave too little room for the
+// whole logo, and it was tiny. There only its left end shows, which is the round mark.
+// The space at the sides of the header stays small too. It grew with the text, and
+// then the Log In button lay over the logo.
+@media (width < 22rem) {
+  .d-header .title #site-logo {
+    max-height: 2.2em;
+    object-fit: cover;
+  }
+
+  .d-header > .wrap {
+    padding-inline: 11px;
   }
 }
 
