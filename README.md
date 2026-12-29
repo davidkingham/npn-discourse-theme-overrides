@@ -54,6 +54,7 @@ The rest come from the forum's color settings for light and dark mode.
 | `npn-admin-account.gjs` | Notices when you're signed in as the site's own admin account |
 | `npn-dropped-connection.gjs` | Keeps what a member wrote when the connection drops as they press Reply. Its two helpers are in `lib/`. |
 | `npn-draft-after-a-drop.gjs` | Stops a false "Draft is being edited in another window" after that |
+| `npn-edited.gjs` | Says "Edited" on a post in place of the pencil, for people who can't open the post's history |
 | `npn-message-over-reply.gjs` | Keeps an iPhone or iPad from standing still when a message comes over the reply box |
 | `npn-plain-box.gjs` | Opens the reply box with the plain editor, and a line that says so, when the usual one didn't load |
 | `npn-message-aloud.gjs` | Has a message window read aloud as it opens, for members who listen to the forum |
@@ -66,7 +67,8 @@ If one of them breaks after a Discourse update, the others and the forum carry o
 and admins see a notice at the top of the page.
 
 **The words** on the Create Post menu and the light bulb, the message after a dropped
-connection, and the line above the plain editor are in `locales/en.yml`.
+connection, the line above the plain editor, and "Edited" on a post are in
+`locales/en.yml`.
 
 **Two settings** are on the component's page in the forum's admin: `create_post_menu`
 turns the Create Post menu on, and `admin_account` is the username that gets the red
