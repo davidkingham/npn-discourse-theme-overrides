@@ -221,10 +221,34 @@ pre > code {
 // The buttons under a post, and the reactions
 // ---------------------------------------------------------------------------
 
+// The icons are a soft grey, and the numbers beside them are as easy to read as a
+// date. The third one is for buttons that are only an icon elsewhere, for example in
+// the window for a critique.
+:root {
+  --d-post-control-icon-color: var(--npn-soft-line);
+  --d-post-control-text-color: var(--primary-medium);
+  --d-button-flat-icon-color: var(--npn-soft-line);
+}
+
+// The award that someone gave a critique. Discourse fades every button that you can't
+// press, and the name of the award with it.
+.npn-award-chips__award.--given[disabled] {
+  opacity: 1 !important;
+}
+
+.discourse-reactions-counter .reactions-counter {
+  color: var(--primary-medium);
+}
+
+// Discourse fades Reply until the mouse is over the post. Here it's always clear.
+.discourse-no-touch nav.post-controls .fade-out {
+  opacity: 1;
+}
+
 // A button in the row under a post, after you press it or reach it with the keyboard.
 nav.post-controls .actions button:focus,
 nav.post-controls .actions button:active {
-  background: var(--primary-medium);
+  background: var(--primary-600);
 }
 
 .discourse-no-touch .topic-body .actions .fade-out {

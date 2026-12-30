@@ -24,6 +24,43 @@
   --npn-new-blue: #4d9cc6;
   --npn-new-blue-dark: color-mix(in srgb, var(--npn-new-blue) 75%, #000);
 
+  // Small grey words in light mode, like dates, hints and the help under a field.
+  // Discourse mixes a grey for them that's too pale on our background (2.8 to 1).
+  // This is the grey that the main site has for the same words (4.9 to 1). Dark
+  // mode keeps the grey it had.
+  --primary-medium: #{dark-light-choose(
+      var(--primary-high),
+      var(--primary-600)
+    )};
+
+  // Discourse has the same grey under two more names, for example for the dates
+  // beside a topic.
+  --primary-med-or-secondary-med: var(--primary-medium);
+  --primary-med-or-secondary-high: var(--primary-medium);
+
+  // And the one in the header, for the category and tags of the topic you're in.
+  --header_primary-high: #{dark-light-choose(
+      var(--primary-high),
+      $header_primary-high
+    )};
+
+  // The edges of fields on a form, and icons without words, like the heart under a
+  // post. They need less than words do (3 to 1). In light mode it's the grey that
+  // the main site has around its fields. The last line is for the two icons on a
+  // quote.
+  --npn-soft-line: #{dark-light-choose(#8d8b85, var(--primary-low-mid))};
+  --primary-low-mid-or-secondary-high: var(--npn-soft-line);
+
+  // The icons in the header, a little stronger in dark mode, as they were.
+  --npn-header-icon: #{dark-light-choose(#8d8b85, var(--primary-600))};
+
+  // Red words on a form, for what's missing or went wrong. It's the forum's red,
+  // darker in light mode and lighter in dark mode, so the words can be read.
+  --npn-error-text: #{dark-light-choose(
+      color-mix(in srgb, var(--danger) 82%, #000),
+      color-mix(in srgb, var(--danger) 75%, #fff)
+    )};
+
   // The line above each category on the page Categories, on phones.
   --npn-category-line: #485769;
 

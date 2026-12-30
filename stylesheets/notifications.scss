@@ -9,30 +9,19 @@
     box-shadow: inset 3px 0 0 var(--tertiary);
   }
 
-  // Read: the whole row is faded, so the unread ones stand out.
+  // Read: grey words and no background, so the unread ones stand out.
   li:not(.unread):not(.pending) {
-    opacity: 0.55;
-    transition: opacity 0.15s ease;
-
-    .item-label {
+    :is(.item-label, .item-description) {
       color: var(--primary-medium);
       font-weight: 400;
-    }
-
-    // It comes back to full strength under the mouse or with the keyboard.
-    &:hover,
-    &:focus-within {
-      opacity: 1;
     }
   }
 }
 
 // The account menu and the bookmarks have no read or unread rows. Without this,
-// everything in them would be faded.
+// everything in them would be grey.
 .user-menu :is(#quick-access-profile, #quick-access-bookmarks) li:not(.unread) {
-  opacity: 1;
-
-  .item-label {
+  :is(.item-label, .item-description) {
     color: var(--primary);
   }
 }

@@ -99,3 +99,8 @@
     pointer-events: auto;
   }
 }
+
+// The words that say a draft wasn't saved, in a red that can be read.
+.draft-error {
+  color: var(--npn-error-text);
+}
