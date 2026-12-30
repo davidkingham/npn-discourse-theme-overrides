@@ -1,0 +1,57 @@
+// Larger photographs in the first post of a topic, in a wide window. The script
+// npn-large-photographs works out how wide each one gets, and marks the page when
+// one needs more room than the words. Phones, most laptops and replies don't get them.
+
+// The photograph starts where the words start and grows to the right. The timeline, or
+// an article's table of contents, moves out of its way. "translate" leaves everything
+// else on the page where it is. That column has empty room at its right side, and
+// "start" and the largest width leave it out, so that it can't make the page scroll
+// sideways.
+@mixin room-for-a-photograph($column) {
+  #post_1 .cooked {
+    display: flow-root;
+    overflow: visible;
+  }
+
+  #post_1 .npn-large-photograph {
+    max-width: none;
+  }
+
+  .topic-navigation {
+    justify-self: start;
+    max-width: $column;
+    translate: 290px;
+  }
+}
+
+// The same window as in the script. Most laptops are narrower. Some aren't, like a
+// 16-inch MacBook Pro with its window at full width.
+@media (width >= 1680px) and (height >= 760px) {
+  #post_1 .npn-large-photograph {
+    width: var(--npn-photograph-width);
+    max-width: 100%;
+
+    .lightbox,
+    img {
+      display: block;
+      width: 100%;
+    }
+
+    img {
+      max-width: none;
+      height: auto;
+      max-height: none;
+    }
+  }
+
+  body.npn-wide-photograph:not(.has-sidebar-page) {
+    @include room-for-a-photograph(220px);
+  }
+}
+
+// With the menu at the left open, the page needs a wider window.
+@media (width >= 1900px) and (height >= 760px) {
+  body.npn-wide-photograph.has-sidebar-page {
+    @include room-for-a-photograph(170px);
+  }
+}

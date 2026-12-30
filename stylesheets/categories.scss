@@ -10,7 +10,7 @@
 // Names are green on Categories, and icons are dark grey everywhere. Discourse gives
 // each icon the color of its category.
 .category-name {
-  color: var(--tertiary);
+  color: var(--npn-green-words);
 }
 
 .badge-category__wrapper .badge-category .d-icon,
@@ -49,7 +49,7 @@ div[class^="category-title-header"] {
 
   // Links in the description are green, without a line under them.
   .category-title-description a {
-    color: var(--tertiary) !important;
+    color: var(--npn-green-words) !important;
     text-decoration: none;
   }
 }
@@ -105,7 +105,7 @@ div[class^="category-title-header"] {
 
   h3 {
     margin-bottom: 0.8em;
-    color: var(--tertiary);
+    color: var(--npn-green-words);
   }
 }
 
@@ -127,7 +127,7 @@ body.navigation-categories ol.category-breadcrumb {
 .category-list {
   // The headings "Category", "Topics" and "Latest": green and larger.
   th {
-    color: var(--tertiary);
+    color: var(--npn-green-words);
     font-size: var(--font-up-1);
   }
 
@@ -140,7 +140,7 @@ body.navigation-categories ol.category-breadcrumb {
 // The heading above the latest topics, at the right of that page.
 .latest-topic-list .table-heading,
 .top-topic-list .table-heading {
-  color: var(--tertiary);
+  color: var(--npn-green-words);
 }
 
 // The number of replies isn't shown there.

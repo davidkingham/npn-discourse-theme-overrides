@@ -202,7 +202,7 @@ pre > code {
 
   p::before {
     margin-right: 0.5rem;
-    color: var(--tertiary);
+    color: var(--npn-green-words);
     content: "\2B07\FE0E";
   }
 }
@@ -287,19 +287,20 @@ nav.post-controls .actions button:active {
   margin-top: -20px;
 }
 
-// The Next Topic button, from the component "Topic Next Button": green, with pale
+// The Next Topic button, from the component "Topic Next Button": green, with white
 // words. Phones don't get it.
-.topic-next-button {
+.topic-next-button.btn {
   border-radius: 5px;
-  background-color: var(--tertiary) !important;
-  color: var(--primary-very-low) !important;
+  background-color: var(--npn-main-button) !important;
+  color: var(--npn-button-text) !important;
 
-  &.btn .d-icon {
-    background-color: var(--tertiary) !important;
+  .d-icon {
+    background-color: transparent !important;
+    color: var(--npn-button-text) !important;
   }
 
-  .d-icon-chevron-right {
-    color: var(--secondary) !important;
+  &:hover {
+    background-color: var(--npn-main-button-hover) !important;
   }
 }
 
@@ -322,7 +323,7 @@ nav.post-controls .actions button:active {
   border-bottom: 1px solid var(--tertiary);
 
   .topic-post-visited-message {
-    color: var(--tertiary);
+    color: var(--npn-green-words);
   }
 }
 
@@ -358,7 +359,7 @@ nav.post-controls .actions button:active {
 .discourse-post-event {
   // The month above the day, in green.
   .event-date .month {
-    color: var(--tertiary);
+    color: var(--npn-green-words);
   }
 
   // Who's coming, and the buttons Going and Interested, aren't shown.
